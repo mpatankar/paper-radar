@@ -5,8 +5,52 @@
     <atom:link href="https://example.github.io/paper-radar/feeds_out/alignment-safety.xml" rel="self" type="application/rss+xml" />
     <link>https://example.github.io/paper-radar/feeds_out</link>
     <description>RLHF, interpretability, evaluations, red-teaming, model behavior.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 14:47:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:08:23 GMT</lastBuildDate>
     <generator>paper-radar 0.1</generator>
+    <item>
+      <title>GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion</title>
+      <link>https://huggingface.co/papers/2611.41506</link>
+      <guid isPermaLink="false">arxiv:2611.41506</guid>
+      <pubDate>Tue, 01 Dec 2026 22:08:23 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Andrey Chugunov, Maksim Nakhodnov, Aibek Alanov, Hugging Face Daily Papers (curated)</p>
+<p>Recent studies have demonstrated that pretrained visual encoders such as DINO can help to improve latent spaces for diffusion modeling. However, these approaches depend on an external representation model. We investigate whether diffusion transformers (DiTs) themselves can provide supervision for learning better latent spaces through VAE tuning. Prior work has shown that classifier-free guidance (CFG) can enhance internal DiT features, making them effective targets for representation alignment during training. We introduce GuaVAE, an end-to-end VAE tuning method that extends this objective to the VAE encoder. To encourage the VAE to learn a more generation-friendly latent space, we align a trainable DiT&#x27;s features with CFG-enhanced features obtained at low noise levels from a frozen pretrained DiT. We backpropagate the alignment loss through the trainable DiT to the VAE encoder. Experiments show that the tuned VAE improves generation quality across DiT backbone sizes, achieving performance competitive with DINO-supervised VAEs. We also observe better generation quality when using VAEs tuned with larger DiTs, supporting diffusion representations as a scalable source of supervision. A DiT trained with the tuned VAE and CFG-enhanced feature alignment achieves a gFID of 3.73 on ImageNet 256 times 256 without CFG, outperforming self-contained representation alignment baselines as well as DINO-guided REPA. With CFG, it achieves a competitive gFID of 1.43.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-30 · <a href='https://huggingface.co/papers/2611.41506'>page</a> · <a href='https://arxiv.org/pdf/2611.41506'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Progress-Aware On-Policy Distillation for Multimodal Agents</title>
+      <link>https://huggingface.co/papers/2611.40952</link>
+      <guid isPermaLink="false">arxiv:2611.40952</guid>
+      <pubDate>Tue, 01 Dec 2026 22:08:23 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Meng Yang, Rongxue Li, Shurui Li, Hao Zhou, Yongliang Tao, Lulu Hu, Bin Yang, Zhao Xu, … <i>(+3 more)</i></p>
+<p>Standard on-policy distillation (OPD) applies a uniform objective across student-visited states. In long-horizon multimodal tasks, however, local teacher alignment can become decoupled from realized student progress. We identify low-progress continuation, where compact agents continue searching or invoking tools without meaningfully updating their answer state. We present Δ-OPD, a progress-aware distillation method that conditions teacher supervision on the student&#x27;s realized progress. We quantify progress through the magnitude of the step-wise change in answer readiness, which measures the student&#x27;s support for the reference answer at its current state. Δ-OPD retains reverse KL for progressing interactions and applies forward KL to low-progress interactions to strengthen supervision on teacher-supported alternatives. For verified-success trajectories, it masks low-progress continuation losses when readiness exceeds the trajectory-specific successful-answer reference. The method operates entirely on student-generated trajectories, requires no additional rollouts, and introduces no inference-time overhead. Experiments on OmniGAIA, VideoDR, and VisualSimpleQA show improved average accuracy for both Qwen3.5-4B and Qwen3.5-2B students. On OmniGAIA, Δ-OPD improves Qwen3.5-4B accuracy from 40.8\% under standard OPD to 45.4\%, while reducing the budget-exhaustion rate from 15.3\% to 9.8\%, a relative reduction of 35.9\%. Ablation studies show that selecting where to apply forward KL matters beyond its overall frequency, while readiness-based masking provides further gains. Code is provided in the supplementary material.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-30 · <a href='https://huggingface.co/papers/2611.40952'>page</a> · <a href='https://arxiv.org/pdf/2611.40952'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation</title>
+      <link>https://huggingface.co/papers/2611.41846</link>
+      <guid isPermaLink="false">arxiv:2611.41846</guid>
+      <pubDate>Tue, 01 Dec 2026 22:08:23 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Zekai Li, Jiayi Yu, Jinlu Zhang, Leyao Wei, Xinze Liu, Zekun Qi, Yuxuan Wan, Luyang Niu, … <i>(+11 more)</i></p>
+<p>Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, programs, and skill libraries around fixed models and generic tools, but what fine-grained tasks lack cannot be written: perception precise to the millimeter, and control fast and reliable enough for contact. These capabilities must be trained, and training them for each task is still human engineering. We present Harness^2, in which a coding agent takes over this engineering. In simulation, the agent builds the harness that a VLM deploys: it trains a visuomotor skill for each stage of the task that the VLM cannot control, and a visual localizer for each stage that it cannot perceive precisely. The skills learn from experts trained with reinforcement learning, and the agent is used off the shelf with a method note that is the same for every task. On eight fine-grained RoboDojo tasks, Harness^2 raises average success to 69.0% from 38.5% for the best previous performance per task; on a real dual-arm robot, without real-robot demonstrations, it outperforms a VLA trained on 100 real demonstrations per task on both insertion tasks.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-30 · <a href='https://huggingface.co/papers/2611.41846'>page</a> · <a href='https://arxiv.org/pdf/2611.41846'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression</title>
+      <link>https://huggingface.co/papers/2611.41446</link>
+      <guid isPermaLink="false">arxiv:2611.41446</guid>
+      <pubDate>Tue, 01 Dec 2026 22:08:23 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Daehyeon Choi, Sangwoo Youn, Chanho Park, Jaihoon Kim, Phillip Y. Lee, Byung-Kwan Lee, Minhyuk Sung, Hugging Face Daily Papers (curated)</p>
+<p>Streaming video understanding requires multimodal large language models (MLLMs) to compress growing KV caches before future questions are known, risking the loss of relevant information. We introduce ReSQue (Representative Surrogate Query), which directly learns reusable queries to preserve information needed by future questions. We define oracle attention as the attention averaged over possible future questions, whose highest-scoring tokens maximize expected attention retention for a fixed cache. Since this oracle is unavailable, ReSQue constructs target attention by averaging question attention for each calibration video and directly optimizes head-level query vectors to match its distribution. Once learned, these queries are reused across videos and compression rounds, scoring cached keys without additional model or scorer-network forward passes. We evaluate ReSQue on three MLLM backbones and four video QA benchmarks. ReSQue achieves the best or tied-best accuracy in 25 of 27 long-video settings. Further analyses demonstrate closer alignment with future-question attention and efficient streaming compression with low recurring computational overhead.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-30 · <a href='https://huggingface.co/papers/2611.41446'>page</a> · <a href='https://arxiv.org/pdf/2611.41446'>pdf</a></p>]]></description>
+    </item>
     <item>
       <title>EponaX: Recipes for Training and Deploying World-Action Models in the Real World</title>
       <link>https://huggingface.co/papers/2611.35081</link>
@@ -2295,52 +2339,6 @@
 <p><b>Authors:</b> Cheng-De Fan, Chun-Wei Tuan Mu, Chen-Wei Chang, Chin-Yang Lin, Kun-Ru Wu, Yu-Chee Tseng, Yu-Lun Liu, Hugging Face Daily Papers (curated)</p>
 <p>Recovering high-quality video from sparse event streams is a challenging task. Regression methods often blur textures, while existing generative models struggle with long-term stability. We propose LongE2V, a novel approach that leverages pre-trained video diffusion priors to jointly handle event-based video reconstruction, prediction, and frame interpolation. By fine-tuning a foundational video model, our approach achieves high data efficiency and superior perceptual quality. We introduce Autoregressive Unrolling and Adaptive Context Switching to mitigate temporal drift in extremely long sequences. We also propose Reencoding Alignment with Cross Residual Correction to ensure precise bidirectional consistency during frame interpolation. Furthermore, Event Voxel Density Augmentation ensures robustness across varying sensor resolutions. Extensive experiments on real-world benchmarks demonstrate that LongE2V outperforms state-of-the-art methods across all three tasks, exhibiting exceptional temporal coherence and zero-shot generalization. Project page: https://cdfan0627.github.io/LongE2V-page/</p>
 <p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-07-09 · <a href='https://huggingface.co/papers/2607.08770'>page</a> · <a href='https://arxiv.org/pdf/2607.08770'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>LLM-as-a-Tutor: Policy-Aware Prompt Adaptation for Non-Verifiable RL</title>
-      <link>https://huggingface.co/papers/2607.04412</link>
-      <guid isPermaLink="false">arxiv:2607.04412</guid>
-      <pubDate>Fri, 10 Jul 2026 07:29:59 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Yujin Kim, Namgyu Ho, Sangmin Hwang, Joonkee Kim, Yongjin Yang, Sangmin Bae, Seungone Kim, Jaehun Jung, … <i>(+3 more)</i></p>
-<p>Reinforcement learning (RL) for non-verifiable instruction following increasingly relies on LLM judges with prompt-specific rubrics as reward signals. While recent methods adapt these rubrics to the evolving policy during training, the training prompts themselves remain static, drawn from fixed corpora. This static approach often results in a critical misalignment between prompt difficulty and policy capability, leaving the judge unable to recover a discriminative reward signal when prompts fail to elicit quality variance among rollouts. To address this misalignment, we introduce LLM-as-a-Tutor, a framework that extends the LLM&#x27;s role from judge to tutor: a single model serves as an examiner that pairwise-compares policy rollouts to detect non-challenging prompts, and as a generator that appends atomic constraints to them. This append-only design monotonically raises difficulty in step with the policy&#x27;s capability, producing a self-calibrating training signal without external difficulty schedules. On three complex instruction-following benchmarks, our method consistently outperforms both policy-unaware baselines and prior policy-adaptive methods that adapt rubrics or rewrite prompts, suggesting prompt adaptation as a missing axis of policy-awareness in non-verifiable RL.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-07-05 · <a href='https://huggingface.co/papers/2607.04412'>page</a> · <a href='https://arxiv.org/pdf/2607.04412'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>MLLM-LLaVA-FL: Multimodal Large Language Model Assisted Federated Learning</title>
-      <link>https://arxiv.org/abs/2409.06067</link>
-      <guid isPermaLink="false">arxiv:2409.06067</guid>
-      <pubDate>Wed, 08 Jul 2026 06:24:07 GMT</pubDate>
-      <category>cs.AI</category>
-      <category>cs.CL</category>
-      <category>cs.LG</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> Cornell, HKUST, Harvard, NYU, Tsinghua, U Michigan — Jianyi Zhang</p>
-<p><b>Authors:</b> Jianyi Zhang, Hao Frank Yang, Ang Li, Xin Guo, Pu Wang, Haiming Wang, Yiran Chen, Hai Li</p>
-<p>Previous studies on federated learning (FL) often encounter performance degradation due to data heterogeneity among different clients. In light of the recent advances in multimodal large language models (MLLMs), such as GPT-4v and LLaVA, which demonstrate their exceptional proficiency in multimodal tasks, such as image captioning and multimodal question answering. We introduce a novel federated learning framework, named Multimodal Large Language Model Assisted Federated Learning (MLLM-LLaVA-FL), which employs powerful MLLMs at the server end to address the heterogeneous and long-tailed challenges. Owing to the advanced cross-modality representation capabilities and the extensive open-vocabulary prior knowledge of MLLMs, our framework is adept at harnessing the extensive, yet previously underexploited, open-source data accessible from websites and powerful server-side computational resources. Hence, the MLLM-LLaVA-FL not only enhances the performance but also avoids increasing the risk of privacy leakage and the computational burden on local devices, distinguishing it from prior methodologies. Our framework has three key stages. Initially, we conduct global visual-text pretraining of the model. This pretraining is facilitated by utilizing the extensive open-source data available online, with the assistance of MLLMs. Subsequently, the pretrained model is distributed among various clients for local training. Finally, once the locally trained models are transmitted back to the server, a global alignment is carried out under the supervision of MLLMs to further enhance the performance. Experimental evaluations on established benchmarks, show that our framework delivers promising performance in the typical scenarios with data heterogeneity and long-tail distribution across different clients in FL.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI, cs.CL, cs.LG · <b>arXiv submitted:</b> 2026-07-06 · <a href='https://arxiv.org/abs/2409.06067'>page</a> · <a href='https://arxiv.org/pdf/2409.06067'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Light-Omni: Reflex over Reasoning in Agentic Video Understanding with Long-Term Memory</title>
-      <link>https://huggingface.co/papers/2607.05511</link>
-      <guid isPermaLink="false">arxiv:2607.05511</guid>
-      <pubDate>Wed, 08 Jul 2026 06:24:07 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Chang Nie, Jiaju Wei, Junlan Feng, Chaoyou Fu, Caifeng Shan, Hugging Face Daily Papers (curated)</p>
-<p>Agentic video understanding equips models with long-term memory to autonomously process and respond to continuous, long-horizon multimodal streams. However, advanced video agents often rely on ``detective-style&#x27;&#x27; iterative reasoning for action control (e.g., search) and evidence aggregation, incurring prohibitive costs and latency. We argue that such heavy reasoning primarily compensates for the lack of global context and semantic misalignment in retrieval. This paper introduces Light-Omni, a multimodal agent framework for reflexive and lightweight video understanding. It achieves this through dual contextual states that instantly build the required context in a single forward pass. First, we maintain a global state, a finite-sized multimodal script continuously consolidated from episodic memory, serving as the global context for Light-Omni. Through hierarchical merging, it preserves recent details while summarizing past events. Second, conditioned on this global context, we generate a parametric latent state that directly drives autonomous actions and produces retrieval embeddings, with minimal latency. Benefiting from this coupled design, Light-Omni achieves semantically aligned retrieval and reflexive responses while avoiding iterative reasoning. Extensive experiments validate the effectiveness of Light-Omni across multiple video benchmarks. Notably, it outperforms M3-Agent with an average 2.4% accuracy gain, a 12.1times speedup, and a 2.6times improvement in GPU memory efficiency. Furthermore, it serves as a memory system to enhance both the performance and efficiency of existing MLLMs. Project page: https://clare-nie.github.io/Light-Omni.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-07-06 · <a href='https://huggingface.co/papers/2607.05511'>page</a> · <a href='https://arxiv.org/pdf/2607.05511'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>DynaMiCS: Fine-Tuning LLMs with Performance Constraints Using Dynamic Mixtures</title>
-      <link>https://machinelearning.apple.com/research/dynamics-fine-tuning-llms</link>
-      <guid isPermaLink="false">apple_ml:2182d4f4bb</guid>
-      <pubDate>Wed, 08 Jul 2026 06:24:07 GMT</pubDate>
-      <category>blog</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Apple ML Research</p>
-<p><b>Authors:</b> Apple ML Research</p>
-<p>Multi-domain fine-tuning of large language models requires improving performance on target domains while preserving performance on constrained domains, such as general knowledge, instruction following, or safety evaluations. Existing data mixing strategies rely on fixed heuristics or adaptive rules that cannot explicitly enforce preservation of such capabilities. We propose DynaMiCS, a dynamic mixture optimizer that casts multi-domain fine-tuning as a constrained optimization problem. At each update, DynaMiCS performs short domain-specific probing runs to estimate a slope matrix of localâ¦</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <b>arXiv submitted:</b> 2026-07-07 · <a href='https://machinelearning.apple.com/research/dynamics-fine-tuning-llms'>page</a></p>]]></description>
     </item>
   </channel>
 </rss>
