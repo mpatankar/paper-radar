@@ -5,8 +5,174 @@
     <atom:link href="https://example.github.io/paper-radar/feeds_out/frontier-llm.xml" rel="self" type="application/rss+xml" />
     <link>https://example.github.io/paper-radar/feeds_out</link>
     <description>New foundation models, scaling, training methods, reasoning advances.</description>
-    <lastBuildDate>Tue, 01 Dec 2026 22:08:23 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:21:52 GMT</lastBuildDate>
     <generator>paper-radar 0.1</generator>
+    <item>
+      <title>Are Large Language Models Sensitive to the Motives Behind Communication?</title>
+      <link>https://arxiv.org/abs/2510.19687</link>
+      <guid isPermaLink="false">arxiv:2510.19687</guid>
+      <pubDate>Thu, 03 Dec 2026 03:21:52 GMT</pubDate>
+      <category>cs.CL</category>
+      <category>cs.AI</category>
+      <category>cs.LG</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Anthropic · <b>Tier-2 senior:</b> Princeton — Thomas L. Griffiths</p>
+<p><b>Authors:</b> Addison J. Wu, Ryan Liu, Kerem Oktar, Theodore R. Sumers, Thomas L. Griffiths</p>
+<p>Human communication is motivated: people speak, write, and create content with a particular communicative intent in mind. As a result, information that large language models (LLMs) and AI agents process is inherently framed by humans&#x27; intentions and incentives. People are adept at navigating such nuanced information: we routinely identify benevolent or self-serving motives in order to decide what statements to trust. For LLMs to be effective in the real world, they too must critically evaluate content by factoring in the motivations of the source -- for instance, weighing the credibility of claims made in a sales pitch. In this paper, we undertake a comprehensive study of whether LLMs have this capacity for motivational vigilance. We first employ controlled experiments from cognitive science to verify that LLMs&#x27; behavior is consistent with rational models of learning from motivated testimony, and find they successfully discount information from biased sources in a human-like manner. We then extend our evaluation to sponsored online adverts, a more naturalistic reflection of LLM agents&#x27; information ecosystems. In these settings, we find that LLMs&#x27; inferences do not track the rational models&#x27; predictions nearly as closely -- partly due to additional information that distracts them from vigilance-relevant considerations. However, a simple steering intervention that boosts the salience of intentions and incentives substantially increases the correspondence between LLMs and the rational model. These results suggest that LLMs possess a basic sensitivity to the motivations of others, but generalizing to novel real-world settings will require further improvements to these models.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CL, cs.AI, cs.LG · <b>arXiv submitted:</b> 2026-11-30 · <a href='https://arxiv.org/abs/2510.19687'>page</a> · <a href='https://arxiv.org/pdf/2510.19687'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>The Harm Audits Can&#x27;t See: How Reward-Model Bias Reaches Users</title>
+      <link>https://arxiv.org/abs/2612.02240</link>
+      <guid isPermaLink="false">arxiv:2612.02240</guid>
+      <pubDate>Thu, 03 Dec 2026 03:21:52 GMT</pubDate>
+      <category>cs.AI</category>
+      <category>cs.CL</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> Peking U, UC Berkeley — Christopher C. Yang</p>
+<p><b>Authors:</b> Xiaoyang Wang, Tianrui Wang, Christopher C. Yang</p>
+<p>Reward models decide which answers language-model users receive, at deployment and through post-training. While fairness audits of reward models compare score levels across groups or accuracy on fixed, synthetically rewritten preference pairs, they do not test whether group differences change the answers each group receives. We propose PickGap, an audit protocol that moves fairness auditing from the scores a reward model assigns to the answers it picks for each group. PickGap compares best-of-N accuracy on the policy&#x27;s own responses to each group&#x27;s version of a question, swapping only the version the reward model reads to attribute the gap to it. We further propose SameSay, a label-free ranking distillation that trains the reward model, on a few hundred pairs, to rank responses to one group&#x27;s version of a question as it ranks them for the other. In a case study of African American Vernacular English (AAVE) on three tasks and five reward models, PickGap shows AAVE speakers receiving worse answers in all 15 settings, including 12 where score audits judge the reward model favorable to AAVE. Across eight reward models, a published dialect audit is uncorrelated with this harm. SameSay improves these answers in 13 of 15 settings, whereas counterfactual data augmentation raises the audit metric without improving them.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI, cs.CL · <b>arXiv submitted:</b> 2026-12-01 · <a href='https://arxiv.org/abs/2612.02240'>page</a> · <a href='https://arxiv.org/pdf/2612.02240'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>BitState: Language Modeling with Binary Parameters and Discrete States</title>
+      <link>https://arxiv.org/abs/2612.01664</link>
+      <guid isPermaLink="false">arxiv:2612.01664</guid>
+      <pubDate>Thu, 03 Dec 2026 03:21:52 GMT</pubDate>
+      <category>cs.LG</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> Tsinghua — Quanming Yao</p>
+<p><b>Authors:</b> Shiguang Wu, Quanming Yao</p>
+<p>How far can a language model be simplified? Low-bit language models reduce storage and computation but retain floating-point scaling or approximations to continuous nonlinearities. Departing from real-valued numerical representations, we treat information bits directly as learned discrete features over finite discrete states. We introduce BitState, an autoregressive finite-state language model whose every learned parameter is strictly 1-bit, built from a binary token codebook, binary transition matrices, and finite discrete memory. This architecture processes sequences in linear time, and its entire forward pass from token lookup to vocabulary scoring executes solely via bitwise logic and integer arithmetic, without floating-point operations or activation functions. Although non-differentiable, BitState is trained end-to-end on the autoregressive objective via straight-through estimation (STE). Across matched storage budgets and datasets, BitState simultaneously achieves the lowest validation loss and estimated arithmetic energy compared with existing baselines, establishing a clear Pareto frontier in predictive quality and computation cost. Mechanistic analyses show that its binary codebook and gated discrete states learn structured lexical representations and selectively retain context in sparse state coordinates.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.LG · <b>arXiv submitted:</b> 2026-12-01 · <a href='https://arxiv.org/abs/2612.01664'>page</a> · <a href='https://arxiv.org/pdf/2612.01664'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>EngineeringGLM-5.4 is now available on Mistral Cloud, on day zero.Mistral Cloud now offers GLM-5.4, Z.ai’s flagship coding and agentic model, featuring advanced reasoning, image input support, and a 1M-token context window.December 2, 2026By Mistral</title>
+      <link>https://mistral.ai/news/glm-5-4/</link>
+      <guid isPermaLink="false">mistral:acaf4ff00d</guid>
+      <pubDate>Thu, 03 Dec 2026 03:21:52 GMT</pubDate>
+      <category>blog</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Mistral AI</p>
+<p><b>Authors:</b> Mistral AI</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <a href='https://mistral.ai/news/glm-5-4/'>page</a></p>]]></description>
+    </item>
+    <item>
+      <title>Freehand: The Bitter Lesson Comes to Agent Harnesses</title>
+      <link>https://huggingface.co/papers/2612.02442</link>
+      <guid isPermaLink="false">arxiv:2612.02442</guid>
+      <pubDate>Thu, 03 Dec 2026 03:21:52 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Bohan Zhuang, … <i>(+3 more)</i></p>
+<p>The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model&#x27;s behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-01 · <a href='https://huggingface.co/papers/2612.02442'>page</a> · <a href='https://arxiv.org/pdf/2612.02442'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem</title>
+      <link>https://huggingface.co/papers/2612.02356</link>
+      <guid isPermaLink="false">arxiv:2612.02356</guid>
+      <pubDate>Thu, 03 Dec 2026 03:21:52 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Jiashi Lin, Jianghan Shen, Chenyu Wang, Jie Huang, Yiling Zhou, Junzhi Ning, Lu Lu, Mouxiao Bian, … <i>(+27 more)</i></p>
+<p>Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-Harness, an open framework that builds medical agents on demand by pairing a unified component ecosystem with a co-evolving harness composer. The ecosystem standardizes over 10,000 medical components, combining open-source domain resources with runtime controls extracted from published studies. It audits each component for runnability and safety, and links dependencies, compatibility, and alternatives in a relation graph. For each task, the composer queries this graph to assemble a candidate agent, and an independent evaluator reviews trial runs to guide revisions before verified configurations return to the ecosystem for reuse. We applied Sage-Med-Harness in five case studies spanning cancer target prioritization, clinical trial analysis, viral genomics, clinical diagnosis, and digital pathology. Notably, assembled agents surpassed the per-rank best of 74 nucleotide foundation models across all five viral taxonomic ranks on ViroBench (85.8% versus 76.0% Macro-F1), and reproduced AI-based PD-L1 whole-slide scoring with 0.930 intraclass correlation against pathologist scores. More broadly, Sage-Med-Harness turns community-wide biomedical advances and verified workflows into an open, continually evolving foundation for generalist medical AI.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-01 · <a href='https://huggingface.co/papers/2612.02356'>page</a> · <a href='https://arxiv.org/pdf/2612.02356'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>EZCAM: Data, Benchmark, and Policy for Embodied Photography</title>
+      <link>https://huggingface.co/papers/2611.40699</link>
+      <guid isPermaLink="false">arxiv:2611.40699</guid>
+      <pubDate>Thu, 03 Dec 2026 03:21:52 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Guanzhou Lan, Xukun Qin, Pingrui Zhang, Yuqi Yang, Zhigang Wang, Bin Zhao, Hugging Face Daily Papers (curated)</p>
+<p>Photography represents one of the largest consumer markets worldwide. However, capturing compelling photographs has long relied on human judgment to actively adjust 3D viewpoints and framing, giving rise to professional photographers. We introduce Embodied Photography, which delegates this decision-making processtoAI:anagentobservesego-centricRGBviewsandexecutescontinuous6-DoFactionsin3Dspacetoseek stronger compositions. Lacking interactive testbeds and aligned trajectory data, prior work relies on 2D edits, open-loop generation, or per-scene search rather than generalizable 3D policies. We build EZCAM: (1) Data: Automated curation and graph search across Internet videos, game engines, and 3D Gaussian Splatting (3DGS) yield 443,811 score-ascending records (347,111 Internet clips, 61,000 game, and 35,700 3DGS trajectories) pairing RGB streams with 6-DoF motions. (2) Benchmark: A 49-scene 3DGS interactive benchmark enables free 6-DoF capture under continuous-path 3D collision checking and unified step budgets. (3) Policy and Insights: We train EZCAM-Policy, a flow-matching Diffusion Transformer with an aesthetic-pretrained encoder and score conditioning that predicts 32-step 6-DoF action chunks for closed-loop control with dynamic onboard top-K shutter selection. Its design reflects two insights: (i) intermediate transitions have locally non-monotonic aesthetics, making long-horizon chunk prediction essential; and (ii) aesthetic pretraining and score features supply compositional priors absent in navigation backbones. EZCAM-Policy outperforms baselines across unseen aesthetic scorers on our benchmark, wins 93.8% of 1,590 blinded human preferences (N= 106) over per-scene best baselines, and transfers zero-shot to live game engines and a DJI Matrice 30T drone with NVIDIA Orin NX.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-30 · <a href='https://huggingface.co/papers/2611.40699'>page</a> · <a href='https://arxiv.org/pdf/2611.40699'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents</title>
+      <link>https://huggingface.co/papers/2612.01681</link>
+      <guid isPermaLink="false">arxiv:2612.01681</guid>
+      <pubDate>Thu, 03 Dec 2026 03:21:52 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Ziheng Wang, Chengyi Yang, Renxu Bao, Zhishang Xiang, Chengsong Huang, Wenhao Li, Junnan Zhu, Delai Qiu, … <i>(+4 more)</i></p>
+<p>Effective context management is essential for long-horizon agents because context is a finite resource, and context windows of any size remain subject to context pollution and information relevance concerns. However, existing approaches assume that keeping critical findings in the interaction history is sufficient for later decisions and struggle with accumulating context noise and irreversible context compaction. To address these challenges, we propose Self-Context, a graph-based plug-and-play framework between the LLM and its native harness. It allows the LLM to take over context management through two components: graph management for structured exploration and history management for preserving critical interaction details. Graph management records exploration attempts and their findings in an editable working graph. History management uses fold and unfold to replace interaction history with summary notes and restore the original history when needed. Extensive experiments on three agent tasks show that Self-Context improves both task performance and interaction efficiency by keeping critical findings available for later decisions and maintaining exploration coherence.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-01 · <a href='https://huggingface.co/papers/2612.01681'>page</a> · <a href='https://arxiv.org/pdf/2612.01681'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors</title>
+      <link>https://huggingface.co/papers/2612.01153</link>
+      <guid isPermaLink="false">arxiv:2612.01153</guid>
+      <pubDate>Thu, 03 Dec 2026 03:21:52 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Heng-Zhuang Li, Zhen Xu, Hao-Run Cai, Si-Yang Liu, Jun-Peng Jiang, Han-Jia Ye, Hugging Face Daily Papers (curated)</p>
+<p>Interactive visual environments such as games and embodied control require decisions over high-dimensional visual observations and long decision horizons, making policies costly to train and tune for each new task. In-context reinforcement learning avoids per-task training by conditioning a pretrained model on past interactions. Several methods rely on domain-specific pretraining or label historical interactions using repeated value updates or a trained teacher. We show that neither is necessary for high-dimensional visual tasks and introduce Visual In-context Monte Carlo (VIMC) reinforcement learning, a simple baseline that utilizes Monte Carlo returns from completed episodes as labels. Starting with an empty first-in, first-out (FIFO) buffer, VIMC learns competitive visual policies by conditioning a general-purpose pretrained regressor on these examples as they accumulate. Analyzing the FIFO mechanism reveals that repetitive visual observations can fill the buffer and crowd out rare informative examples. We therefore propose VIMC-Pro, a prioritized context curation strategy which preserves diverse and informative historical transitions at negligible overhead from lengthy visual interactions, via grouping experiences by visual similarity and allocating context slots according to each group&#x27;s prediction bias. Our methods outperform competitive baselines across diverse visual tasks. Further analysis shows their strong generalizability and potential for scalability. Code is available at https://github.com/Fir-lat/VIMC</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-01 · <a href='https://huggingface.co/papers/2612.01153'>page</a> · <a href='https://arxiv.org/pdf/2612.01153'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>3AGameFactory-GameBench: A Benchmark for Evaluating LLMs&#x27; Real-World Game Development Capabilities</title>
+      <link>https://huggingface.co/papers/2612.01413</link>
+      <guid isPermaLink="false">arxiv:2612.01413</guid>
+      <pubDate>Thu, 03 Dec 2026 03:21:52 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Yifan Yang, Bohan Zeng, Kaixin Zhu, Tianqi Xiao, Yuanyi Yan, Jinhang Liu, Dongge Yu, Zhou Liu, … <i>(+25 more)</i></p>
+<p>Recent advances in large language models (LLMs) and multimodal generative models have made automated game creation increasingly promising. However, whether current systems can build a complete, complex game remains unclear, as the long production pipeline makes end-to-end evaluation difficult and existing benchmarks cover only short or narrowly scoped game-generation tasks. We present 3AGameFactory-GameBench, a full-cycle game benchmark and, to our knowledge, the first to evaluate the capability of current models to build games across the entire production pipeline. Rather than judging only the final outcome, 3AGameFactory-GameBench decomposes game production into three stages: white-box construction, standalone asset generation, and playtesting with refinement. This design enables stage-level diagnosis while retaining the final integrated game as the ultimate evaluation target. We construct multiple complex game-production cases that cover a wide range of assets and refinement tests, and evaluate LLM-based agents and state-of-the-art generative models at each stage. Our results show that current systems remain far from reliably producing complete games: reference consistency remains generally weak, while white-box quality varies substantially across models. Moreover, high-quality standalone assets do not guarantee successful integration into a playable game. We hope 3AGameFactory-GameBench provides a foundation for diagnosing bottlenecks and guiding future research on full-cycle game generation.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-01 · <a href='https://huggingface.co/papers/2612.01413'>page</a> · <a href='https://arxiv.org/pdf/2612.01413'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>On Evaluating User Simulators for Interactive Agents</title>
+      <link>https://huggingface.co/papers/2611.24892</link>
+      <guid isPermaLink="false">arxiv:2611.24892</guid>
+      <pubDate>Thu, 03 Dec 2026 03:21:52 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Hengguang Zhou, I-Hung Hsu, Li Chen, Priyanshi Shrivastava, Anastasios Angelopoulos, Wei-Lin Chiang, Ion Stoica, Cho-Jui Hsieh, … <i>(+1 more)</i></p>
+<p>User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplored. In particular, it is unclear whether existing user simulator evaluation frameworks reliably detect meaningful failures in simulated user behavior. This uncertainty makes it difficult to interpret simulator evaluation. To understand what a high benchmark score tells us about simulator quality, we (meta-)evaluate the metrics themselves. To instantiate this meta-evaluation, we deliberately perturb simulated replays to induce failures such as altered goals, omitted constraints, premature stopping, and acceptance of broken work, then test whether the metrics penalize these failures. Evaluation methods from three prior studies detect only 5-6 of the 10 perturbations; their combined scores even favor populations instructed to accept broken work over unmodified controls. Motivated by these gaps, we propose a new evaluation suite that combines utility of user simulators for evaluating agents and two measures of fidelity to real users: population-level fidelity assesses collective interaction patterns, while trace-level fidelity assesses the preservation of individual users&#x27; goals, constraints, and persona. Under the same detection criterion, our evaluation suite detects all 10 perturbations. Evaluating six user simulators on 351 real multi-turn sessions in which 348 distinct users across 23 languages and agents work together to create and refine artifacts such as full-stack web apps, games, design assets, and automated workflows, we find that population-level measures can miss when a simulated user pursues the wrong goal, ignores a constraint, or behaves out of character, highlighting the need to assess fidelity at comprehensive granularities.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-18 · <a href='https://huggingface.co/papers/2611.24892'>page</a> · <a href='https://arxiv.org/pdf/2611.24892'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Agentic Group Evolution For Frontier Scientific Discovery</title>
+      <link>https://huggingface.co/papers/2612.00750</link>
+      <guid isPermaLink="false">arxiv:2612.00750</guid>
+      <pubDate>Thu, 03 Dec 2026 03:21:52 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Sixue Xing, Kerui Wu, Haoyu He, Yipin Guo, Yiyu Shi, Hugging Face Daily Papers (curated)</p>
+<p>We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers&#x27;, and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it shows; an objection backed by checkable evidence blocks it, and accepted results enter a library that every agent builds on. With ten agents on a model available through a public API, Group Evolution ranks first on TCSExam-Lite, a benchmark of theoretical computer science research, and finds a transaction scheduling program whose makespan is below the best published result. Beyond benchmarks, Group Evolution designed an algorithm for adversarial bandits with polylogarithmic memory with an optimal (up to a polylogarithmic factor) expected regret of mathcal{O}(nT) and passed the Lean kernel check. This directly resolves a frontier learning theory open problem listed by from SODA 2026, demonstrating the potential of advancing the frontier of real-world scientific discovery. Compared with baselines, our system resolves this open problem in one 15.6-hour run, while no baseline, including frontier agents like GPT-6 Astra with Codex, reaches this bound within 24 hours. The code of this paper is available at https://github.com/xingsixue123/Group-Evolution</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-01 · <a href='https://huggingface.co/papers/2612.00750'>page</a> · <a href='https://arxiv.org/pdf/2612.00750'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</title>
+      <link>https://allenai.org/blog/molmoweb2</link>
+      <guid isPermaLink="false">ai2:3833997be9</guid>
+      <pubDate>Thu, 03 Dec 2026 03:21:52 GMT</pubDate>
+      <category>blog</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Allen Institute for AI</p>
+<p><b>Authors:</b> Allen Institute for AI</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <a href='https://allenai.org/blog/molmoweb2'>page</a></p>]]></description>
+    </item>
+    <item>
+      <title>On the Efficiency of Structured Pruning in Small Language Model Pretraining</title>
+      <link>https://machinelearning.apple.com/research/efficiency-structured-pruning</link>
+      <guid isPermaLink="false">apple_ml:7bede08253</guid>
+      <pubDate>Thu, 03 Dec 2026 03:21:52 GMT</pubDate>
+      <category>blog</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Apple ML Research</p>
+<p><b>Authors:</b> Apple ML Research</p>
+<p>Companies that deploy generative language models on edge devices often need to train small models from scratch due to legal, data-governance, or product-customization requirements. An alternative approach is to train an enlarged model and compress it to the target size via structured pruning, but this advantage becomes unclear once the cost of pretraining the enlarged model is included. We introduce the enlarge-and-prune framework to study this question under full-cost accounting, and show that conventional enlarge-and-prune pipelinesâwhich train the enlarged model, prune it, and recover inâ¦</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <b>arXiv submitted:</b> 2026-11-30 · <a href='https://machinelearning.apple.com/research/efficiency-structured-pruning'>page</a></p>]]></description>
+    </item>
+    <item>
+      <title>TIDE: Every Layer Knows the Token Beneath the Context</title>
+      <link>https://machinelearning.apple.com/research/tide-token-embedding</link>
+      <guid isPermaLink="false">apple_ml:9d092eff14</guid>
+      <pubDate>Thu, 03 Dec 2026 03:21:52 GMT</pubDate>
+      <category>blog</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Apple ML Research</p>
+<p><b>Authors:</b> Apple ML Research</p>
+<p>We revisit a universally accepted but under-examined design choice in every modern LLM: a token index is looked up once at the input embedding layer and then permanently discarded. This single-injection assumption induces two structural failures: (i) the Rare Token Problem, where a Zipf-type distribution of vocabulary causes rare-token embeddings are chronically under-trained due to receiving a fraction of the cumulative gradient signal compared to common tokens; and (ii) the Contextual Collapse Problem, where limited parameters models map distributionally similar tokens to indistinguishableâ¦</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <b>arXiv submitted:</b> 2026-11-11 · <a href='https://machinelearning.apple.com/research/tide-token-embedding'>page</a></p>]]></description>
+    </item>
     <item>
       <title>TALES: Text Adventure Learning Environment Suite</title>
       <link>https://arxiv.org/abs/2504.14128</link>
@@ -2122,173 +2288,6 @@ We evaluate how good large language model (LLM) judges are for personalized writ
 <p><b>Authors:</b> Hao Fei, Hugging Face Daily Papers (curated)</p>
 <p>For a decade, progress in artificial intelligence has been measured by how much a machine can do on its own. Large foundation models now write code and run multistep tasks, and personal agents act on a person&#x27;s behalf. Yet people still forget what they once knew, miss what they are not looking at, fail to find the right words, and face hard choices without the benefit of their own history, because the machine that could help stands outside the situation. As AI moves into the physical world, attention has settled on one kind of intelligent individual, the embodied robot; we argue that the era of Physical AI holds a second kind of equal importance, the person augmented by AI. Alongside artificial general intelligence, which asks how intelligent a machine can be, stands AI-augmented human intelligence (AHI), which asks how much intelligence a machine can enable in a particular person. Realizing it calls for a new kind of system, a cognitive symbiont: a lifelong, embedded, real-time, private, low-friction, and proactive companion that senses what the person senses through external devices, keeps their context across years, models their situation and their mind, takes part in their thinking at the right moment, carries out everyday tasks with their context, and keeps learning the person as both change. We give the paradigm a conceptual core, the cognitive gap between what a person could bring to a situation and what they can hold in working memory, and organize its design space as a symbiosis loop of sensing, keeping, understanding, living alongside, acting for and thinking with the person, and growing, enclosed by a personal runtime and by trust. Because a symbiont changes what a person can do in front of others, it also raises risks of a new kind, from covert assistance in examinations to pressure on everyone to adopt it, and we treat their governance as part of the paradigm.</p>
 <p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-03 · <a href='https://huggingface.co/papers/2611.05376'>page</a> · <a href='https://arxiv.org/pdf/2611.05376'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Cognitive Foundations for Reasoning and Their Manifestation in LLMs</title>
-      <link>https://arxiv.org/abs/2511.16660</link>
-      <guid isPermaLink="false">arxiv:2511.16660</guid>
-      <pubDate>Sat, 07 Nov 2026 10:50:17 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Google DeepMind · <b>Tier-2 senior:</b> Harvard, Princeton, Technion, U Toronto, U Washington — Yulia Tsvetkov</p>
-<p><b>Authors:</b> Shuyue Stella Li, Priyanka Kargupta, Haocheng Wang, Jinu Lee, Dean Light, Shan Chen, Orevaoghene Ahia, Thomas L. Griffiths, … <i>(+4 more)</i></p>
-<p>Large language models (LLMs) solve complex problems yet fail on simpler variants, suggesting they achieve correct outputs through mechanisms fundamentally different from human reasoning. To understand this gap, we synthesize cognitive science research into a taxonomy of 28 cognitive elements spanning reasoning invariants, meta-cognitive controls, representations for organizing reasoning and knowledge, and transformation operations. We introduce a fine-grained evaluation framework and apply it to 192K traces from 18 models across text, vision, and audio, alongside 1,346 human think-aloud traces on a new, domain-agnostic dataset for human-model comparison. We find that models are able to deploy cognitive elements seen in human reasoning but differ in how they use them. Leveraging these patterns, we develop test-time reasoning guidance that automatically scaffolds successful reasoning topologies, improving the accuracy of the strongest models by 9.7 percentage points on ill-structured problems. Meta-analysis of 1.6K LLM reasoning papers reveals the research community concentrates on easily quantifiable elements but rarely targets self-awareness, whose use differs between human and model reasoning. By establishing a shared vocabulary between cognitive science and LLM research, our framework enables diagnosis of reasoning failures and principled development of models that reason through robust cognitive mechanisms rather than spurious shortcuts, while providing tools to test theories of human cognition at scale.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-05 · <a href='https://arxiv.org/abs/2511.16660'>page</a> · <a href='https://arxiv.org/pdf/2511.16660'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Self-Improving Training &amp; Thinking</title>
-      <link>https://arxiv.org/abs/2601.21343</link>
-      <guid isPermaLink="false">arxiv:2601.21343</guid>
-      <pubDate>Sat, 07 Nov 2026 10:50:17 GMT</pubDate>
-      <category>cs.CL</category>
-      <category>cs.AI</category>
-      <category>cs.LG</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> CMU, Columbia, ETH Zürich, Peking U, Princeton, U Washington — Ellen Xiaoqing Tan</p>
-<p><b>Authors:</b> Ellen Xiaoqing Tan, Jack Lanchantin, Zichun Yu, Polina Kirichenko, Shehzaad Dhuliawala, Danwei Li, Thao Nguyen, Jing Xu, … <i>(+6 more)</i></p>
-<p>Large language models are classically trained in stages: pretraining on raw text followed by post-training for instruction following and reasoning. However, this separation creates a fundamental limitation: many desirable behaviors such as safety, factuality, overall generation quality, and reasoning ability are only added at a late stage, even though the patterns learned earlier strongly shape a model&#x27;s capabilities. To tackle this issue, we introduce a new way to pretrain and mid-train models that incorporates these behaviors earlier. We utilize an existing strong, post-trained model to both rewrite data and to judge policy model rollouts, thus introducing thinking and reinforcement earlier in training. We further improve reasoning at all stages by introducing the concept of self-improving post-thinking: improving the model&#x27;s reasoning and self-judging ability by reasoning after generation. In our experiments, we show these approaches can give strong gains across multiple axes.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CL, cs.AI, cs.LG · <b>arXiv submitted:</b> 2026-11-05 · <a href='https://arxiv.org/abs/2601.21343'>page</a> · <a href='https://arxiv.org/pdf/2601.21343'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>The components of agent memory</title>
-      <link>https://www.anthropic.com/research/components-of-agent-memory</link>
-      <guid isPermaLink="false">anthropic:594105e3c5</guid>
-      <pubDate>Sat, 07 Nov 2026 10:50:17 GMT</pubDate>
-      <category>blog</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Anthropic</p>
-<p><b>Authors:</b> Anthropic</p>
-<p>For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <b>arXiv submitted:</b> 2026-11-06 · <a href='https://www.anthropic.com/research/components-of-agent-memory'>page</a></p>]]></description>
-    </item>
-    <item>
-      <title>Measuring how AI agents handle everyday wet-lab science</title>
-      <link>https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/</link>
-      <guid isPermaLink="false">openai:9384f133ba</guid>
-      <pubDate>Sat, 07 Nov 2026 10:50:17 GMT</pubDate>
-      <category>blog</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> OpenAI</p>
-<p><b>Authors:</b> OpenAI</p>
-<p>OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <a href='https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/'>page</a></p>]]></description>
-    </item>
-    <item>
-      <title>SLA: Scaling Spatial-Language-Action Model via Continual Pre-training</title>
-      <link>https://huggingface.co/papers/2611.08373</link>
-      <guid isPermaLink="false">arxiv:2611.08373</guid>
-      <pubDate>Sat, 07 Nov 2026 10:50:17 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Fuhao Li, Wenxuan Song, Qizhou Huang, Ziyang Zhou, Jingbo Wang, Junwu E, Pengwei Wang, Yan Wang, … <i>(+3 more)</i></p>
-<p>Reliable robotic manipulation requires both semantic understanding and precise control in three-dimensional space. However, vision-language-action (VLA) foundations largely inherit visual representations from 2D vision-language pre-training, while spatial supervision is often introduced only during task-specific adaptation. Developing spatial understanding as a transferable foundation-model capability therefore calls for learning from broader robot experience. We present SLA, a Spatial-Language-Action Model that scales implicit spatial alignment to continual pre-training and maintains it during downstream post-training. Initialized from a pretrained pi05 policy, SLA jointly optimizes action prediction and alignment between intermediate visual embeddings and spatial representations from a frozen 3D perception model. We curate and unify heterogeneous robot datasets to support spatial learning across diverse embodiments, tasks, and scenes. To accommodate this diversity, we introduce feature-dependent gates that adaptively aggregate visual embeddings from multiple VLA layers for spatial supervision. The teacher further exploits partially available depth and camera calibration alongside RGB observations, enabling effective use of heterogeneous geometric annotations. Probabilistic state dropout encourages reliance on visual cues and mitigates overfitting to demonstration trajectories. All auxiliary components are used only during training, allowing direct reuse of pretrained VLA weights and preserving the original inference architecture.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-05 · <a href='https://huggingface.co/papers/2611.08373'>page</a> · <a href='https://arxiv.org/pdf/2611.08373'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>EvoMemState: Evolving Memory State for Personal Agents</title>
-      <link>https://huggingface.co/papers/2611.03743</link>
-      <guid isPermaLink="false">arxiv:2611.03743</guid>
-      <pubDate>Sat, 07 Nov 2026 10:50:17 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Zhishang Xiang, Yunbo Tang, Zhongqiao Liu, Junkai Chen, Zerui Chen, Qingguo Hu, Yuxuan Zhang, William Grant, … <i>(+3 more)</i></p>
-<p>Long-term memory enables large language model (LLM) agents to provide continuous personalized assistance by retaining user information across interactions. Existing systems support this process through fact extraction, organization, updating, and retrieval, but largely maintain memories as independent facts. This fact-centric paradigm may overlook how new facts update, constrain, or conflict with earlier ones, while leaving their applicability, role, and priority for the current request implicit. In this paper, we introduce EvoMemState, a state-centric framework that augments persistent facts with two complementary states: Relational States that capture how facts remain valid and relate to one another as memory evolves, and a Reasoning State that determines how these facts should be applied to the current request. Specifically, EvoMemState consists of three key components: (i) Ontology-Guided Memory State Induction extracts Persistent Facts and constructs Relational States that maintain their validity, scope, and evolving relations. (ii) RL-Based State Evolution internalizes memory-use experience into a policy through reinforcement learning to generate a request-specific Reasoning State. (iii) State-Aware Reasoning then combines the relevant facts with their Relational States and the generated Reasoning State to guide the personal agent. Extensive experiments on long-term dialogue and memory-use benchmarks demonstrate consistent improvements over existing memory systems in retrieval completeness and memory-grounded response accuracy. Our code and implementation details are available at https://github.com/XMUDeepLIT/EvoMemState.git.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-02 · <a href='https://huggingface.co/papers/2611.03743'>page</a> · <a href='https://arxiv.org/pdf/2611.03743'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Towards Foundation Decision Models: Drex</title>
-      <link>https://huggingface.co/papers/2611.07854</link>
-      <guid isPermaLink="false">arxiv:2611.07854</guid>
-      <pubDate>Sat, 07 Nov 2026 10:50:17 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Nischay Dhankhar, Alisher Amantay, Zhanibek Datbayev, Darkhan Akhmetov, Yash Shah, Nurmukhamed Ubaidullayev, Raman Saparkhan, Dos Baha, … <i>(+2 more)</i></p>
-<p>Autoregressive approaches with large language models, such as long chain-of-thought reasoning, have become the default for new AI applications because they reach higher accuracy on a wide range of tasks. In production, however, they give inconsistent answers, require parsing of outputs, and add cost and latency. Decision models address this: given a question and a set of options supplied by the user, they return a probability distribution over the options without autoregressive decoding. We present Drex, a family of four open decision models with 8B (DLM), 9B (v1.5), 35B with 3B active (v2.0), and 27B (Max) parameters. Each request consists of a state (a document, record, or agent context, optionally with images) and questions about it, each asking for a choice among options, a yes/no judgment, or a score on an ordered scale. Training combines supervised fine-tuning with reinforcement learning from adjusted feedback (RLAF), plus vision tuning for Max. Ablations show that RLAF improves accuracy and that consistency losses improve robustness to option order. On Decision Index 0.4.1, Max sets a new state of the art among the decision models we compare (67.52 on the public suite vs. 60.70 for Jev 1.14.0). On Decision Bench v4, it is statistically tied with d3-turbo and GPT-6 Sol and trails Claude Opus 5.5 by 1.6 points, and it has the highest accuracy among decision models on DecideBench. Max answers a typical request in 183 ms, against about 2.0 s for GPT-6 Sol and 3.5 s for Claude Opus 5.5, and its outputs are stable under option reordering. All four models are open source: https://github.com/nace-ai/drex-decision-models</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-05 · <a href='https://huggingface.co/papers/2611.07854'>page</a> · <a href='https://arxiv.org/pdf/2611.07854'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>ProductLe Chonk brings the brains. Studio puts it to work.Build and deploy enterprise agents, workflows and apps faster, with control over your models, data and infrastructure.November 5, 2026By Mistral</title>
-      <link>https://mistral.ai/news/build-with-studio/</link>
-      <guid isPermaLink="false">mistral:927cb40042</guid>
-      <pubDate>Fri, 06 Nov 2026 12:48:21 GMT</pubDate>
-      <category>blog</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Mistral AI</p>
-<p><b>Authors:</b> Mistral AI</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <a href='https://mistral.ai/news/build-with-studio/'>page</a></p>]]></description>
-    </item>
-    <item>
-      <title>Formally verifying agent-written full-stack web apps with PDD Kit</title>
-      <link>https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/</link>
-      <guid isPermaLink="false">microsoft_research:7ab25c6dd2</guid>
-      <pubDate>Fri, 06 Nov 2026 12:48:21 GMT</pubDate>
-      <category>blog</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Microsoft Research</p>
-<p><b>Authors:</b> Alex Lavaee, Matthai Philipose</p>
-<p>&lt;p&gt;AI agents can generate code at a scale that’s hard for humans to review line-by-line. PDD Kit helps ensure the code is doing what the developer intended by creating formal specifications and testing against them. It converts developer intent into a Verus specification, proves AI-generated code meets it for every input, and uses tests where proofs aren&#x27;t practical. Developers review intent, not every line. &lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/&quot;&gt;Formally verifying agent-written full-stack web apps with PDD Kit&lt;/a&gt; appeared first on &lt;a href=&quot;https://www.microsoft.com/en-us/research&quot;&gt;Microsoft Research&lt;/a&gt;.&lt;/p&gt;</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <b>arXiv submitted:</b> 2026-11-05 · <a href='https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/'>page</a></p>]]></description>
-    </item>
-    <item>
-      <title>Decoupled Predictive Decision Making: A Shared Conditional Predictor for Agents</title>
-      <link>https://huggingface.co/papers/2611.02075</link>
-      <guid isPermaLink="false">arxiv:2611.02075</guid>
-      <pubDate>Fri, 06 Nov 2026 12:48:21 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers · <b>Tier-2 senior:</b> Peking U — (senior)</p>
-<p><b>Authors:</b> Lang Mo, Xingxuan Zhang, Qi Wang, Mingchao Hao, Hao Yuan, Chunjing Gan, Wang Lu, Peng Cui, … <i>(+1 more)</i></p>
-<p>Agent decisions depend on empirical relationships that deployment observations reveal and task descriptions alone may leave unresolved. We introduce Decoupled Predictive Decision Making (DPDM), an architecture that formulates heterogeneous agent decisions as conditional prediction with a shared pretrained learner. Language models provide semantic representations of current and historical records, while a general-purpose conditional predictor predicts task-defined targets from the represented evidence. Pretraining supplies reusable inference capability; deployment evidence instantiates problem-specific predictions without updating either model&#x27;s neural parameters. Tool judgments, candidate preferences, and reasoning assessments share an evidence-and-query interface, with predictions mapped to choices by a decision rule. This architecture establishes complementary sources of agent capability: semantic knowledge acquired through language pretraining and empirical inference acquired through structured-data pretraining. A single frozen LimiX-2 predictor serves all five task categories. With Qwen3.5-27B as the semantic encoder, DPDM raises mean accuracy across 50 benchmarks from 78.80% with few-shot prompting to 84.92% under their respective evaluated history budgets, and reaches 82.33% with identical histories and queries. On ToolPRMBench&#x27;s BFCL and ToolSandbox tasks, absolute accuracy gains are 34.26% and 28.87%, respectively, at the methods&#x27; respective evaluated history budgets. Accuracy improves as history grows. With identical imbalanced histories, mean balanced accuracy improves by an absolute 14.51% across five reasoning-step assessment tasks and four encoders. DPDM makes learning from experience an independently improvable foundation-model capability, creating a shared route for advances in conditional prediction to improve decisions across agent tasks.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-01 · <a href='https://huggingface.co/papers/2611.02075'>page</a> · <a href='https://arxiv.org/pdf/2611.02075'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding</title>
-      <link>https://huggingface.co/papers/2611.08449</link>
-      <guid isPermaLink="false">arxiv:2611.08449</guid>
-      <pubDate>Fri, 06 Nov 2026 12:48:21 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers, NVIDIA Research · <b>Tier-2 senior:</b> CMU, Georgia Tech, Tsinghua, U Cambridge — (senior)</p>
-<p><b>Authors:</b> Yu-Cheng Chou, Shihao Wang, Jin Huang, Chi-Pin Huang, Chiao-An Yang, Xianzhe Fan, Jing Wang, Zhiqi Li, … <i>(+12 more)</i></p>
-<p>Models for physical AI tasks, such as robotics and autonomous driving, need not reason solely in language. They can use visual plans--points, bounding boxes, and trajectories--to represent spatial goals and anticipate motion. However, autoregressive vision-language models generate these plans one coordinate token at a time, making richer predictions increasingly costly. We introduce VFlash, a method for fast, accurate visual planning through Flash Primitive Decoding. VFlash exploits the known structure of visual primitives to predict their coordinates jointly, using a lightweight drafter that generates an entire primitive in one forward pass. The layout adapts to the primitive&#x27;s type, dimensionality, and length, supporting compact boxes and long, variable-length trajectories. Crucially, spatial accuracy need not require reproducing an autoregressive model&#x27;s exact token sequence. VFlash therefore trains on annotated primitives and directly accepts structurally valid predictions without target-token agreement. Across the evaluated 2D and 3D robot trajectory tasks, VFlash consistently reduces prediction errors relative to autoregressive decoding. Preliminary single-rollout measurements indicate approximately 25x faster generation for 3D point motion forecasting. A world action model conditioned on VFlash plans achieves 70.2% average success across four MolmoSpaces task suites, compared with 62.6% for the baseline.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-05 · <a href='https://huggingface.co/papers/2611.08449'>page</a> · <a href='https://arxiv.org/pdf/2611.08449'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Harness-S: Learning from Sibling Harnesses for Generalizable Agent Training</title>
-      <link>https://huggingface.co/papers/2611.04277</link>
-      <guid isPermaLink="false">arxiv:2611.04277</guid>
-      <pubDate>Fri, 06 Nov 2026 12:48:21 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Alibaba Qwen / DAMO, Hugging Face Daily Papers, Shanghai AI Lab, Tencent AI Lab · <b>Tier-2 senior:</b> NUS, Peking U, Tsinghua — (senior)</p>
-<p><b>Authors:</b> Kangning Zhang, Wenxiang Jiao, Bowen Fang, Shuai Shao, Jiachen Zhu, Rong Shan, Shijian Wang, Hao Wang, … <i>(+4 more)</i></p>
-<p>Harness evolution from a common base exhibits Locality, Complementarity, and Nonstationarity: variants repair different failures, and their utility changes as the policy learns. Rather than seeking a universally superior harness, we introduce Harness-S to selectively rescue failures of a base execution system through sibling harnesses and transfer the resulting capabilities into a single policy that remains effective under the original harness. Directional Harness Evolution develops specialized sibling harnesses along distinct repair directions, forming a reusable Sibling Harness Pool that remains fixed during policy training. Complementary Harness Rescue Training invokes this pool only when all initial attempts under the base harness fail. The same policy generates fresh rollouts under selected auxiliary harnesses, and these trajectories replace the failed group for reinforcement learning. An Adaptive Harness Router selects the Top-k variants using Harness Behavior Profiles and voting across multiple LLMs. Policy-aware profile re-anchoring refreshes this evidence as the policy learns. Across AppWorld, SWE-Gym, and DBBench, the trained policy substantially outperforms policy-only training when returned to the original base harness. Behavioral analyses and held-out cases support the transfer of harness-elicited behaviors into the policy itself. Reusing the router for Rank-1 inference provides additional gains at the same executor rollout count.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-03 · <a href='https://huggingface.co/papers/2611.04277'>page</a> · <a href='https://arxiv.org/pdf/2611.04277'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Random Is Almost Enough? Stable and Low-Cost Benchmark Compression via BestRand</title>
-      <link>https://huggingface.co/papers/2611.00883</link>
-      <guid isPermaLink="false">arxiv:2611.00883</guid>
-      <pubDate>Fri, 06 Nov 2026 12:48:21 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> George Ling, Shanshan Zhong, Lijin Yang, Hao Yang, Nanxiang Li, Zhongzhan Huang, Hugging Face Daily Papers (curated)</p>
-<p>Benchmark compression reduces the often prohibitive time and cost of model evaluation by evaluating models on a small benchmark subset that closely matches full-benchmark results. To quantify estimation error, we derive an accurate analytical approximation to the error distribution when estimating full-benchmark scores from a subset, showing that most subsets yield small errors, while a few produce much larger errors, resulting in a long-tailed distribution. This means random sampling alone can achieve surprisingly strong performance with high probability, but remains unstable due to rare large errors. We further show that this instability is inherent to modern foundation models and persists even as more models are evaluated. Based on these findings, we introduce BestRand, a stable and low-cost benchmark compression method that preserves the efficiency of random sampling while substantially reducing its high-error tail. We validate BestRand on 70+ text, multimodal, and agent benchmarks, and further extend it to VLA evaluation. Compared with competitive methods, BestRand reduces high-error risk by 50.2% and estimation error by 16.4% on average, while requiring only 51.3% of the construction cost. It further reduces OOD estimation error by 21.8% on average across score-range, model-family, and temporal shifts. Together, our theory provides practical guidance for understanding and predicting the accuracy and reliability of benchmark compression, while BestRand enables stable and accurate compression at low cost. The code and data are publicly available onhttps://github.com/George-Ling3/BestRand.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-10-31 · <a href='https://huggingface.co/papers/2611.00883'>page</a> · <a href='https://arxiv.org/pdf/2611.00883'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>WeLM-Image: A Unified Image Generation Model towards Visual Intelligence</title>
-      <link>https://huggingface.co/papers/2611.07392</link>
-      <guid isPermaLink="false">arxiv:2611.07392</guid>
-      <pubDate>Fri, 06 Nov 2026 12:48:21 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers, Tencent AI Lab · <b>Tier-2 senior:</b> Tsinghua — (senior)</p>
-<p><b>Authors:</b> Canmiao Fu, Chen Li, Guohui Zhang, Hao Lu, Hongyang Wei, Huadong Wu, Huaisong Zhang, Hubery Yin, … <i>(+9 more)</i></p>
-<p>We present WeLM-Image, a unified image foundation model that integrates multimodal understanding into text-to-image generation, instruction-guided editing, and multi-reference synthesis. Designed for single-GPU deployment in WeChat&#x27;s large-scale consumer applications, the model processes text, reference images, and target latents as one interleaved sequence. A Mixture-of-Transformers (MoT) backbone combines shared attention with independent understanding and generation parameters to limit optimization interference. Equipping each path with Mixture-of-Experts (MoE) modules provides sparse capacity, with 31.7B stored parameters and approximately 5.4B generation parameters activated per target latent token. A generation-oriented data engine combines a knowledge-grounded visual vocabulary with large-scale visual clustering to balance semantic coverage and editing tasks, while training-time evaluation guides iterative data refinement. Bilingual annotations and verified editing supervision support progressive training up to native 1.5K resolution. We optimize generation and editing separately with rubric- and checklist-based rewards, then consolidate the specialized policies through noise-aware on-policy distillation. In the reported overall comparisons, the 1536-resolution model ranks first among the evaluated open-source models on PRISM-Bench, Qwen-Image-Bench, and UnicBench. MeanFlow-based few-step distillation yields WeLM-Image-Turbo, which generates a 1024times1024 image in 4.98\,s on a single NVIDIA H20 GPU using eight guidance-free steps.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-05 · <a href='https://huggingface.co/papers/2611.07392'>page</a> · <a href='https://arxiv.org/pdf/2611.07392'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Think Less, Locally: Local Preference Learning for Reasoning Compression</title>
-      <link>https://huggingface.co/papers/2611.04814</link>
-      <guid isPermaLink="false">arxiv:2611.04814</guid>
-      <pubDate>Thu, 05 Nov 2026 12:47:28 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers · <b>Tier-2 senior:</b> Tsinghua — (senior)</p>
-<p><b>Authors:</b> Muyao Yuan, Liyan Xu, Weizhan Zhang, Muyan Jiao, Jiangnan Li, Jinchao Zhang, Jie Zhou, Hugging Face Daily Papers (curated)</p>
-<p>Large reasoning models achieve strong performance on challenging tasks, but their long chain-of-thought often incurs substantial inference costs by continuing to deliberate after sufficient information has been obtained. Existing reasoning compression methods primarily operate on reasoning trajectories, paying less attention to the local decision of whether further reasoning is necessary given the current state. We propose LoCo, a local preference learning method for reasoning compression. LoCo detects candidate overthinking states from the model&#x27;s own traces, freezes the corresponding reasoning prefixes, regenerates shorter verified continuations from the same states, and trains on the resulting state-conditioned preference pairs with DPO. This formulation teaches the model when to continue reasoning and when to conclude, rather than simply encouraging shorter trajectories overall. We construct training data entirely from self-generated mathematical traces and evaluate LoCo on five mathematical and three code generation benchmarks. LoCo reduces completion length by 41.7\%--45.4\% on mathematics and 23.4\%--36.3\% on code, while maintaining or improving accuracy and achieving the best AUC across all code benchmarks. LoCo consistently improves the accuracy-efficiency trade-off on mathematics and transfers effectively to code generation despite math-only training, demonstrating the cross-domain generality of local preference learning for reasoning compression. The code and model will be publicly released at https://github.com/MuyaoYuan/LoCo.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-03 · <a href='https://huggingface.co/papers/2611.04814'>page</a> · <a href='https://arxiv.org/pdf/2611.04814'>pdf</a></p>]]></description>
     </item>
   </channel>
 </rss>

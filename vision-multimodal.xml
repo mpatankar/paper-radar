@@ -5,8 +5,20 @@
     <atom:link href="https://example.github.io/paper-radar/feeds_out/vision-multimodal.xml" rel="self" type="application/rss+xml" />
     <link>https://example.github.io/paper-radar/feeds_out</link>
     <description>VLMs, diffusion, video gen, 3D, perception.</description>
-    <lastBuildDate>Tue, 01 Dec 2026 22:08:23 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:21:52 GMT</lastBuildDate>
     <generator>paper-radar 0.1</generator>
+    <item>
+      <title>CoDA: Frequency-Asymmetric Co-Design for Adaptive Quantized Edge CNNs</title>
+      <link>https://arxiv.org/abs/2505.20890</link>
+      <guid isPermaLink="false">arxiv:2505.20890</guid>
+      <pubDate>Thu, 03 Dec 2026 03:21:52 GMT</pubDate>
+      <category>cs.CV</category>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Google DeepMind</p>
+<p><b>Authors:</b> Yoojin Kwon, Hongjun Suh, Wooseok Lee, Taesik Gong, Songyi Han, Hyung-Sin Kim</p>
+<p>Edge vision models must be both compact and adaptive: they are compressed before deployment, yet operate in sensing environments that shift after deployment. Quantization-aware training enables efficient inference but usually produces a static source-domain model, while test-time adaptation improves robustness but often requires backpropagation, mutable full-precision weights, or extra memory. We present CoDA, a frequency-asymmetric co-design for quantized, batch-normalized edge convolutional neural networks (CNNs). During training, CoDA performs QAT on low-frequency reconstructions, encouraging low-bit models to learn domain-stable visual structure. During deployment, CoDA performs Frequency-Aware Batch Normalization, a forward-only adaptation method that updates only normalization statistics from unlabeled target inputs, using high-frequency target cues to capture current sensing conditions. CoDA requires no source data, labels, backpropagation, optimizer state, or weight updates. Across corruption and rendition shifts, bit-widths, QAT methods, and CNN backbones, CoDA improves accuracy by up to 8.63 pp on CIFAR10-C and 6.99 pp on ImageNet-C over forward-only TTA baselines. Beyond accuracy gains, CoDA improves the accuracy-efficiency tradeoff with INT8 execution of compute-heavy layers on edge platforms.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV, cs.AI · <b>arXiv submitted:</b> 2026-12-01 · <a href='https://arxiv.org/abs/2505.20890'>page</a> · <a href='https://arxiv.org/pdf/2505.20890'>pdf</a></p>]]></description>
+    </item>
     <item>
       <title>ShapeICP: Iterative Category-level Object Pose and Shape Estimation from Depth</title>
       <link>https://arxiv.org/abs/2408.13147</link>
@@ -2567,20 +2579,6 @@
 <p><b>Authors:</b> Dazhao Du, Liao Duan, Jian Liu, Tao Han, Yujia Zhang, Eric Liu, Xi Chen, Song Guo</p>
 <p>Video temporal grounding (VTG), which localizes the start and end times of a queried event in an untrimmed video, is a key test of whether multimodal large language models (MLLMs) understand not only what happens but also when it happens. Although modern MLLMs describe video content fluently, their timestamp predictions remain unreliable, while existing remedies either require costly post-training on temporal annotations or rely on coarse training-free heuristics. In this work, we probe the cross-modal attention of MLLMs and uncover a perception-generation gap. Our key finding is that MLLMs often know the target interval during prefill, but lose this signal when generating the final answer. In the prefill stage, a sparse set of attention heads, which we call \emph{Temporal Grounding Heads} (TG-Heads), concentrates query-to-video attention on the ground-truth interval. During autoregressive decoding, however, the answer tokens shift attention away from this interval toward visually salient but query-irrelevant segments. This observation motivates an inference-time read-then-regenerate framework. We first convert TG-Head prefill attention into a debiased frame-level relevance signal and extract the high-attention interval it highlights. We then re-invoke the MLLM with visual context restricted to this interval, using video cropping or attention masking to suppress distractors. Without parameter updates and architectural changes, our framework consistently improves MiMo-VL-7B, Qwen3-VL-8B, and TimeLens-8B on three VTG benchmarks, with gains of up to +3.5 mIoU. The project website can be found at https://ddz16.github.io/mllmsknowwhen.github.io/.</p>
 <p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV, cs.AI · <b>arXiv submitted:</b> 2026-05-21 · <a href='https://arxiv.org/abs/2605.21954'>page</a> · <a href='https://arxiv.org/pdf/2605.21954'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>JanusCoder: Towards a Foundational Visual-Programmatic Interface for Code Intelligence</title>
-      <link>https://arxiv.org/abs/2510.23538</link>
-      <guid isPermaLink="false">arxiv:2510.23538</guid>
-      <pubDate>Thu, 21 May 2026 05:26:44 GMT</pubDate>
-      <category>cs.AI</category>
-      <category>cs.CL</category>
-      <category>cs.CV</category>
-      <category>cs.SE</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Shanghai AI Lab · <b>Tier-2 senior:</b> Tsinghua — (senior)</p>
-<p><b>Authors:</b> Qiushi Sun, Jingyang Gong, Yang Liu, Qiaosheng Chen, Lei Li, Kai Chen, Qipeng Guo, Ben Kao, … <i>(+1 more)</i></p>
-<p>The scope of neural code intelligence is rapidly expanding beyond text-based source code to encompass the rich visual outputs that programs generate. This visual dimension is critical for advanced applications like flexible content generation and precise, program-driven editing of visualizations. However, progress has been impeded by the scarcity of high-quality multimodal code data, a bottleneck stemming from challenges in synthesis and quality assessment. To address these challenges, we make contributions from both a data and modeling perspective. We first introduce a complete synthesis toolkit that leverages reciprocal synergies between data modalities to efficiently produce a large-scale, high-quality corpus spanning from standard charts to complex interactive web UIs and code-driven animations. Leveraging this toolkit, we construct JanusCode-800K, the largest multimodal code corpus to date. This powers the training of our models, JanusCoder and JanusCoderV, which establish a visual-programmatic interface for generating code from textual instructions, visual inputs, or a combination of both. Our unified model is a departure from existing approaches that build specialized models for isolated tasks. Extensive experiments on both text-centric and vision-centric coding tasks demonstrate the superior performance of the JanusCoder series, with our 7B to 14B scale models approaching or even exceeding the performance of commercial models. Furthermore, extensive analysis provides key insights into harmonizing programmatic logic with its visual expression. Our code and checkpoints are available at https://github.com/InternLM/JanusCoder.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI, cs.CL, cs.CV, cs.SE · <b>arXiv submitted:</b> 2026-05-20 · <a href='https://arxiv.org/abs/2510.23538'>page</a> · <a href='https://arxiv.org/pdf/2510.23538'>pdf</a></p>]]></description>
     </item>
   </channel>
 </rss>
