@@ -5,8 +5,30 @@
     <atom:link href="https://example.github.io/paper-radar/feeds_out/alignment-safety.xml" rel="self" type="application/rss+xml" />
     <link>https://example.github.io/paper-radar/feeds_out</link>
     <description>RLHF, interpretability, evaluations, red-teaming, model behavior.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 12:48:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:32:13 GMT</lastBuildDate>
     <generator>paper-radar 0.1</generator>
+    <item>
+      <title>Toward General-Purpose AI: Beyond Next-Token Prediction to Cognitive Architectures</title>
+      <link>https://arxiv.org/abs/2507.00951</link>
+      <guid isPermaLink="false">arxiv:2507.00951</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Apple ML Research, Google DeepMind · <b>Tier-2 senior:</b> Cornell, Harvard, MILA, Stanford, Tsinghua, U Toronto — Rizwan Qureshi</p>
+<p><b>Authors:</b> Rizwan Qureshi, Ranjan Sapkota, Abbas Shah, Amgad Muneer, Mohammed Alnemari, Anas Zafar, Ashmal Vayani, Maged Shoman, … <i>(+19 more)</i></p>
+<p>Can machines truly think, reason, and adapt beyond pattern imitation? Recent foundation models, including agentic systems and inference-time reasoning extensions, perform strongly on language, vision, and multi-modal tasks, yet most remain grounded in token-level prediction within autoregressive frameworks. On cognitively demanding benchmarks (BIG-Bench, ARC-AGI, GPQA), the systems we examine continue to show gaps in abstraction, compositional reasoning, and out-of-distribution generalization, and in common deployment settings they do not automatically carry interaction outcomes into durable state across episodes. In this perspective-oriented synthesis, we interpret these gaps through a working hypothesis: that a central bottleneck is the coordination of specialized functions over time, not model scale alone. We examine this hypothesis by analyzing current model paradigms against cognitive-science and neuroscience accounts of how perception, memory, reasoning, and control interact, and we trace how four emerging directions (agentic AI systems, modular and multi-agent architectures, neuro-symbolic methods, and biologically inspired models) each take a different bet on what coordination requires. We also discuss the strongest competing accounts, namely scaling laws, emergent abilities, and test-time compute, and where they weaken our argument. We do not propose a unified architecture; we argue that the benchmarks we review are too narrow to settle which coordination primitive will scale (Section 6.3). Our conclusions concern the systems, benchmarks, and literature we examined rather than the field as a whole. Reliability, interpretability, and governance implications follow from this framing. The accompanying project repository is available at: https://github.com/rizwanqureshi123/general-purpose-ai-cognitive-architectures.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-03 · <a href='https://arxiv.org/abs/2507.00951'>page</a> · <a href='https://arxiv.org/pdf/2507.00951'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>CodeV: Taming Video Generation via Agentic Coding</title>
+      <link>https://huggingface.co/papers/2612.07890</link>
+      <guid isPermaLink="false">arxiv:2612.07890</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Longbin Ji, Wenxue Li, Kaifei Wang, Yujia Zhang, Jiaqi Xu, Songlian Li, Xiaodi Li, Le Wang, … <i>(+3 more)</i></p>
+<p>Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generation with diffusion-based photorealistic video synthesis. To construct accurate proxies under intricate constraints, we develop Hierarchical Agent Orchestration for coordinated constraint interpretation, spatiotemporal planning, adaptive motion modeling, and code generation, together with Constraint-Aware Adaptive Refinement for execution-based verification and targeted iterative correction. We further introduce a Generalized Proxy Renderer that combines Cross-Granularity Proxy Training with proxy-prompt alignment, enabling precise spatiotemporal control and robust generalization across proxies of varying geometric complexity. Its versatility extends beyond agentic coding to broader 3D content creation and animation workflows. Furthermore, we introduce CodeVid-Bench, a comprehensive benchmark featuring intertwined action, camera, and scene-state constraints. Extensive experiments on CodeVid-Bench and a public benchmark demonstrate that CodeV substantially outperforms state-of-the-art open-source video generation models and achieves performance comparable to leading closed-source models in constraint satisfaction, motion quality, and scene-state consistency.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-04 · <a href='https://huggingface.co/papers/2612.07890'>page</a> · <a href='https://arxiv.org/pdf/2612.07890'>pdf</a></p>]]></description>
+    </item>
     <item>
       <title>Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents</title>
       <link>https://huggingface.co/papers/2612.06137</link>
@@ -2312,29 +2334,6 @@
 <p><b>Authors:</b> Runhui Huang, Qihui Zhang, Zhe Liu, Yu Gao, Jie Wu, Hengshuang Zhao, Hugging Face Daily Papers (curated)</p>
 <p>In this paper, we propose SpectraReward, a training-free reward function that turns pretrained MLLMs into off-the-shelf reward models for image-generation reinforcement learning. Instead of asking the MLLM to judge a generated image or answer decomposed verification questions, SpectraReward measures how well the original prompt can be recovered from the generated image through a single image-conditioned, teacher-forced forward pass. We use the average image-conditioned prompt log-likelihood as the reward, directly reusing the MLLM&#x27;s pretrained image-text alignment ability without preference labels, reward-model fine-tuning. We further introduce Self-SpectraReward, a special case for unified multimodal models where the policy&#x27;s own understanding branch serves as the reward model for its generation branch, forming a closed-loop self-improving framework without external reward models or external knowledge. Extensive experiments validate SpectraReward through a broad image-generation RL study covering two diffusion models, three RL algorithms, nine reward MLLM backbones from four MLLM families spanning 4B to 235B parameters, and five out-of-distribution text-to-image benchmarks. Results show that both SpectraReward and Self-SpectraReward significantly and consistently improve generation performance and outperform prior MLLM-derived reward training methods. Further analysis reveals that larger reward MLLMs are not always better, while Self-SpectraReward can match or surpass much larger external reward models, suggesting that reward-policy alignment is a key factor for effective image-generation RL. Project Page: https://huangrh99.github.io/SpectraReward/</p>
 <p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-07-13 · <a href='https://huggingface.co/papers/2607.11886'>page</a> · <a href='https://arxiv.org/pdf/2607.11886'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>How Canada uses Claude: Findings from the Anthropic Economic Index</title>
-      <link>https://www.anthropic.com/research/how-canada-uses-claude</link>
-      <guid isPermaLink="false">anthropic:0df6793724</guid>
-      <pubDate>Wed, 15 Jul 2026 06:10:26 GMT</pubDate>
-      <category>blog</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Anthropic</p>
-<p><b>Authors:</b> Anthropic</p>
-<p>Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <a href='https://www.anthropic.com/research/how-canada-uses-claude'>page</a></p>]]></description>
-    </item>
-    <item>
-      <title>Proxy Exploration and Reusable Guidance: A Modular LLM Post-Training Paradigm via Proxy-Guided Update Signals</title>
-      <link>https://arxiv.org/abs/2607.11505</link>
-      <guid isPermaLink="false">arxiv:2607.11505</guid>
-      <pubDate>Tue, 14 Jul 2026 06:06:52 GMT</pubDate>
-      <category>cs.LG</category>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Microsoft Research, Shanghai AI Lab</p>
-<p><b>Authors:</b> Daocheng Fu, Rong Wu, Yu Yang, Xuemeng Yang, Jianbiao Mei, Licheng Wen, Pinlong Cai, Yong Liu, … <i>(+2 more)</i></p>
-<p>Post-training is essential for refining the domain-specific capabilities of large language models (LLMs), yet existing reward optimization and distribution matching methods tightly couple policy exploration with distribution alignment. This coupling forces expensive exploration directly on the policy model and severely hinders the asynchronous generation, reuse, and cross-model transfer of optimization signals. In this paper, we propose Proxy-guided Update Signal Transfer (PUST), a novel post-training framework that fundamentally decouples update-signal exploration from distribution alignment. Instead of utilizing the primary model for costly exploration, PUST employs a lightweight proxy model as an efficient testbed to discover high-reward behaviors. We extract the relative improvement signal between the proxy&#x27;s initial and optimized states, transferring this directional update to the primary model to guide its policy alignment. This decoupled pipeline, comprising proxy exploration, update-signal extraction, and signal transfer, significantly reduces computational overhead and enables optimization signals to be asynchronously generated, cached, and reused. Crucially, by transferring relative improvements rather than absolute policy distributions, PUST naturally supports weak-to-strong improvement and seamless cross-model transfer. Systematic evaluations on Qwen3-family models across math and code domains demonstrate that update signals extracted from substantially weaker proxies can robustly and adjustably enhance stronger primary models. Ultimately, PUST transforms post-training from a monolithic online optimization process into a highly modular, reusable, and cost-efficient paradigm.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.LG, cs.AI · <b>arXiv submitted:</b> 2026-07-13 · <a href='https://arxiv.org/abs/2607.11505'>page</a> · <a href='https://arxiv.org/pdf/2607.11505'>pdf</a></p>]]></description>
     </item>
   </channel>
 </rss>

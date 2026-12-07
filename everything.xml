@@ -5,8 +5,191 @@
     <atom:link href="https://example.github.io/paper-radar/feeds_out/everything.xml" rel="self" type="application/rss+xml" />
     <link>https://example.github.io/paper-radar/feeds_out</link>
     <description>Every accepted paper. Firehose.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 12:48:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:32:13 GMT</lastBuildDate>
     <generator>paper-radar 0.1</generator>
+    <item>
+      <title>A Design Calculus for $δ$-margin Majority Voting: Quality, Cost, and Payment</title>
+      <link>https://arxiv.org/abs/2111.06390</link>
+      <guid isPermaLink="false">arxiv:2111.06390</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>stat.AP</category>
+      <category>cs.AI</category>
+      <category>cs.GT</category>
+      <category>cs.HC</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> NYU — Panos Ipeirotis</p>
+<p><b>Authors:</b> Margarita Boyarskaya, Panos Ipeirotis</p>
+<p>In high-stakes applications such as fraud detection, medical diagnostics, and content moderation, practitioners aggregate noisy votes to control decision quality. One scheme, $δ$-margin majority voting, collects votes sequentially until one label leads by a threshold $δ$, spending more effort on harder items. Although simple to run, its design in practice is often heuristic: operators pick $δ$, staff a pool, and observe accuracy and cost only after the fact. This paper develops a Design Calculus for $δ$-margin voting in two modes. In design mode, closed-form expressions from an absorbing Markov chain map a threshold $δ$ and a worker-accuracy estimate to consensus accuracy, the mean, variance, and probability mass function of the stopping time. In monitoring mode, a Bayesian extension with a $\mathrm{Beta}(k,1)$ prior yields per-item posteriors for consensus correctness and remaining cost as votes arrive. Cost-calibration results give the threshold and per-vote payment that equalize quality and expected cost across pools of different accuracies. Both modes run on a routine calibration set, requiring no pilot over candidate thresholds. We validate the framework on 42,000 labels from a bank&#x27;s anti-money-laundering (AML) alert review, in which two disjoint groups of 21 junior and 21 senior investigators each labeled the same 1,000 adjudicated alerts, with the Bluebirds benchmark as a contrast. On the AML data, the calculus answers the operator&#x27;s design questions directly from theory (which threshold meets a 98% target, and which pool is cheaper there), and monitoring estimates track empirical correctness across terminal vote states. The underlying mathematics is classical; the contribution is the operational packaging and an empirical demonstration that it is calibrated on professional labels.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> stat.AP, cs.AI, cs.GT, cs.HC · <b>arXiv submitted:</b> 2026-12-03 · <a href='https://arxiv.org/abs/2111.06390'>page</a> · <a href='https://arxiv.org/pdf/2111.06390'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>HyperFlow: Gradient-Free Test-Time Adaptation for Cross-Domain Few-Shot Classification</title>
+      <link>https://arxiv.org/abs/2504.15323</link>
+      <guid isPermaLink="false">arxiv:2504.15323</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.LG</category>
+      <category>cs.AI</category>
+      <category>cs.CV</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> KAIST — Seunghoon Hong, Donggyun Kim</p>
+<p><b>Authors:</b> Donggyun Kim, Chanwoo Kim, Seunghoon Hong</p>
+<p>While test-time fine-tuning is beneficial in cross-domain few-shot classification, the need for multiple backpropagation steps can be prohibitively expensive in resource-constrained environments. We propose HyperFlow, a gradient-free test-time adaptation method that amortizes fine-tuning dynamics into a lightweight conditional drift network. During offline training, which uses standard backpropagation, HyperFlow learns from gradient-based fine-tuning trajectories collected on meta-training tasks. Once trained, it adapts a selected PEFT parameter subspace (e.g., bias or LoRA parameters) for a new task by numerical ODE solving, requiring only forward passes of the drift network and no gradient computation at test time. In experiments on Meta-Dataset and CD-FSL benchmarks, our method improves out-of-domain performance over the direct transfer approach while using only 6-14% of peak memory and about 1% of the FLOPs of standard fine-tuning, positioning HyperFlow as an accuracy-efficiency trade-off between direct transfer and fine-tuning.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.LG, cs.AI, cs.CV · <b>arXiv submitted:</b> 2026-12-04 · <a href='https://arxiv.org/abs/2504.15323'>page</a> · <a href='https://arxiv.org/pdf/2504.15323'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>MASS: Multi-Agent Simulation Scaling for Portfolio Construction</title>
+      <link>https://arxiv.org/abs/2505.10278</link>
+      <guid isPermaLink="false">arxiv:2505.10278</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> Peking U — Ming Zhang</p>
+<p><b>Authors:</b> Taian Guo, Haiyang Shen, Jinsheng Huang, Zhengyang Mao, Junyu Luo, BinQi Chen, Zhuoru Chen, Xuhui Liu, … <i>(+4 more)</i></p>
+<p>The application of LLM-based agents in financial investment has shown significant promise, yet existing approaches often require intermediate steps like predicting individual stock movements or rely on predefined, static workflows. These limitations restrict their adaptability and effectiveness in constructing optimal portfolios. In this paper, we introduce the Multi-Agent Scaling Simulation (MASS), a novel framework that leverages multi-agent simulation for direct, end-to-end portfolio construction. At its core, MASS employs a backward optimization process to dynamically learn the optimal distribution of heterogeneous agents, enabling the system to adapt to evolving market regimes. A key finding enabled by our framework is the exploration of the scaling effect for portfolio construction: we demonstrate that as the number of agents increases exponentially (up to 512), the aggregated decisions yield progressively higher excess returns. Extensive experiments are conducted on a challenging, proprietary cross-market dataset from 2023, showing that MASS gains enhanced performance over nine state-of-the-art baselines. Further backtesting, stability analyses, the experiment on data leakage concerns, and case studies validate its enhanced profitability and robustness. We have open-sourced our code, dataset, and training snapshots at https://github.com/gta0804/MASS to foster further research.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-04 · <a href='https://arxiv.org/abs/2505.10278'>page</a> · <a href='https://arxiv.org/pdf/2505.10278'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Segment Anything in 2 Bits: Quantization-Aware Training for Promptable Segmentation</title>
+      <link>https://arxiv.org/abs/2506.09782</link>
+      <guid isPermaLink="false">arxiv:2506.09782</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.CV</category>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> ETH Zürich — Haotong Qin</p>
+<p><b>Authors:</b> Nicola Farronato, Florian Scheidegger, Mattia Rigotti, Cristiano Malossi, Michele Magno, Haotong Qin</p>
+<p>Segment Anything Models (SAM) are being rapidly adopted in applications such as visual inspection, making efficient deployment without loss of their capabilities increasingly important. To date, however, their quantization has largely been limited to 4 bits or more. We investigate the challenges of breaking through this barrier and compressing SAM to 2 bits, where weights and activaitons take only four values. Our study shows that different SAM generations display opposite types of fragility that a flexible general-purpose quantization method will have to simultaneously address: SAM2&#x27;s compact Hiera encoder is brittle to weight quantization, while SAM3 is dominated by activation outliers. To this end, we introduce QAT-SAM, a quantization-aware training framework built on two design principles. First, weight preprocessing should target what sets the quantizer&#x27;s range: our Adaptive Variance-Reduced Calibration (AVRC) reduces the spread of each layer&#x27;s weights under an explicit output-error budget, and outperforms magnitude-based preprocessing when ranges are set by statistics. Second, at 2 bits, per-channel clipping freedom brings little benefit: our Learnable Statistical Clipping (LSC) derives ranges from momentum-stabilized weight and activation statistics, and learns a single clipping factor per quantizer. Across three SAM2 encoders and SAM3, QAT-SAM outperforms five QAT baselines at W2A4 and W2A2, by up to 5.7 ppt J\&amp;F on video object segmentation and 7.2 ppt mIoU on COCO, while storing encoder weights in 2 bits, $8\times$ fewer than BF16.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV, cs.AI · <b>arXiv submitted:</b> 2026-12-04 · <a href='https://arxiv.org/abs/2506.09782'>page</a> · <a href='https://arxiv.org/pdf/2506.09782'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Toward General-Purpose AI: Beyond Next-Token Prediction to Cognitive Architectures</title>
+      <link>https://arxiv.org/abs/2507.00951</link>
+      <guid isPermaLink="false">arxiv:2507.00951</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Apple ML Research, Google DeepMind · <b>Tier-2 senior:</b> Cornell, Harvard, MILA, Stanford, Tsinghua, U Toronto — Rizwan Qureshi</p>
+<p><b>Authors:</b> Rizwan Qureshi, Ranjan Sapkota, Abbas Shah, Amgad Muneer, Mohammed Alnemari, Anas Zafar, Ashmal Vayani, Maged Shoman, … <i>(+19 more)</i></p>
+<p>Can machines truly think, reason, and adapt beyond pattern imitation? Recent foundation models, including agentic systems and inference-time reasoning extensions, perform strongly on language, vision, and multi-modal tasks, yet most remain grounded in token-level prediction within autoregressive frameworks. On cognitively demanding benchmarks (BIG-Bench, ARC-AGI, GPQA), the systems we examine continue to show gaps in abstraction, compositional reasoning, and out-of-distribution generalization, and in common deployment settings they do not automatically carry interaction outcomes into durable state across episodes. In this perspective-oriented synthesis, we interpret these gaps through a working hypothesis: that a central bottleneck is the coordination of specialized functions over time, not model scale alone. We examine this hypothesis by analyzing current model paradigms against cognitive-science and neuroscience accounts of how perception, memory, reasoning, and control interact, and we trace how four emerging directions (agentic AI systems, modular and multi-agent architectures, neuro-symbolic methods, and biologically inspired models) each take a different bet on what coordination requires. We also discuss the strongest competing accounts, namely scaling laws, emergent abilities, and test-time compute, and where they weaken our argument. We do not propose a unified architecture; we argue that the benchmarks we review are too narrow to settle which coordination primitive will scale (Section 6.3). Our conclusions concern the systems, benchmarks, and literature we examined rather than the field as a whole. Reliability, interpretability, and governance implications follow from this framing. The accompanying project repository is available at: https://github.com/rizwanqureshi123/general-purpose-ai-cognitive-architectures.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-03 · <a href='https://arxiv.org/abs/2507.00951'>page</a> · <a href='https://arxiv.org/pdf/2507.00951'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Assessing the Quality of AI-Generated Exams: A Large-Scale Field Study</title>
+      <link>https://arxiv.org/abs/2508.08314</link>
+      <guid isPermaLink="false">arxiv:2508.08314</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.CY</category>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Microsoft Research · <b>Tier-2 senior:</b> Harvard, Stanford — (senior)</p>
+<p><b>Authors:</b> Calvin Isley, Joshua Gilbert, Evangelos Kassos, Michaela Kocher, Allen Nie, Emma Brunskill, Ben Domingue, Jake Hofman, … <i>(+4 more)</i></p>
+<p>While large language models (LLMs) challenge conventional methods of teaching and learning, they present an exciting opportunity to improve efficiency and scale high-quality instruction. One promising application is the generation of customized exams, tailored to specific course content. There has been significant recent excitement on automatically generating questions using artificial intelligence, but also comparatively little work evaluating the psychometric quality of these items in real-world educational settings. Filling this gap is an important step toward understanding generative AI&#x27;s role in effective test design. In this study, we introduce and evaluate an iterative refinement strategy for question generation, repeatedly producing, assessing, and improving questions through cycles of LLM-generated critique and revision. We evaluate the quality of these AI-generated questions in a large-scale field study involving 91 classes -- covering computer science, mathematics, chemistry, and more -- in dozens of colleges across the United States, comprising nearly 1700 students. Our analysis, based on item response theory (IRT), suggests that for students in our sample the AI-generated questions performed comparably to expert-created questions designed for standardized exams. Our results illustrate the power of AI to make high-quality assessments more readily available, benefiting both teachers and students.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CY, cs.AI · <b>arXiv submitted:</b> 2026-12-03 · <a href='https://arxiv.org/abs/2508.08314'>page</a> · <a href='https://arxiv.org/pdf/2508.08314'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments</title>
+      <link>https://huggingface.co/papers/2612.04464</link>
+      <guid isPermaLink="false">arxiv:2612.04464</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Yingpeng Ma, Yifei Leng, Yixin Huang, Yurun Chen, Chiyu Song, Shudong Liu, Jianing Zhao, Pu Shi, … <i>(+7 more)</i></p>
+<p>Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine business systems, a company handbook, and 15 simulated colleagues. Each workday combines routine operational responsibilities with a cross-department project whose subtasks only colleagues can complete, requiring agents to carry company procedures through dependent steps and maintain progress across responsibilities as new events arrive. We combine expert review and solvability checks with programmatic verification of business outcomes, prohibited actions, and temporal constraints. A workday is solved only when all required responsibilities are completed and no prohibited action occurs. Across 18 frontier models, Claude Fable 5.2 solves 69.6% of workdays and Gemini 4 Carbon solves 55.4%, while 13 models remain below 20%. These results reveal a substantial gap between current frontier agents and the reliability required to carry out organizational work autonomously.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-02 · <a href='https://huggingface.co/papers/2612.04464'>page</a> · <a href='https://arxiv.org/pdf/2612.04464'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale</title>
+      <link>https://huggingface.co/papers/2612.07395</link>
+      <guid isPermaLink="false">arxiv:2612.07395</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Xunhao Lai, Vito Zhang, Yufeng Yang, Weiqi Xu, Xiaoyu He, Xiaolong Li, Yanxi Wu, Haichao Zhu, … <i>(+16 more)</i></p>
+<p>Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query heads and larger head dimensions, which elevates arithmetic intensity, amortizes softmax exponential costs, and enables fine-grained block selection. The Index Branch scores blocks by a simple maximum over multi-head logits using only low-precision matrix multiplications and max reductions, and compresses its keys with a learned softmax pooling. A 2-layer lookahead further feeds each indexer from earlier hidden states, moving index scoring and KV loading off the critical path and enabling full KV-cache offloading during decoding. On the systems side, we develop highly efficient kernels for sparse attention, Top-k selection, and the KL loss that achieve high hardware utilization. For training, our context-parallel system, MagiSparse, balances causal workloads and overlaps mask-aware, hierarchical KV communication with computation at low compute-unit cost. Deployed in every attention layer of MiniMax-M4, MSA2 reduces the per-token, per-layer KV cache by 4 times over MiniMax-M3 and achieves 4.48 times and 8.00 times the sparse attention TFLOP/s of MSA in FP8 prefill and decoding.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-04 · <a href='https://huggingface.co/papers/2612.07395'>page</a> · <a href='https://arxiv.org/pdf/2612.07395'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>CodeV: Taming Video Generation via Agentic Coding</title>
+      <link>https://huggingface.co/papers/2612.07890</link>
+      <guid isPermaLink="false">arxiv:2612.07890</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Longbin Ji, Wenxue Li, Kaifei Wang, Yujia Zhang, Jiaqi Xu, Songlian Li, Xiaodi Li, Le Wang, … <i>(+3 more)</i></p>
+<p>Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generation with diffusion-based photorealistic video synthesis. To construct accurate proxies under intricate constraints, we develop Hierarchical Agent Orchestration for coordinated constraint interpretation, spatiotemporal planning, adaptive motion modeling, and code generation, together with Constraint-Aware Adaptive Refinement for execution-based verification and targeted iterative correction. We further introduce a Generalized Proxy Renderer that combines Cross-Granularity Proxy Training with proxy-prompt alignment, enabling precise spatiotemporal control and robust generalization across proxies of varying geometric complexity. Its versatility extends beyond agentic coding to broader 3D content creation and animation workflows. Furthermore, we introduce CodeVid-Bench, a comprehensive benchmark featuring intertwined action, camera, and scene-state constraints. Extensive experiments on CodeVid-Bench and a public benchmark demonstrate that CodeV substantially outperforms state-of-the-art open-source video generation models and achieves performance comparable to leading closed-source models in constraint satisfaction, motion quality, and scene-state consistency.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-04 · <a href='https://huggingface.co/papers/2612.07890'>page</a> · <a href='https://arxiv.org/pdf/2612.07890'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Toward Social World Models: Emergent Stories and Playable Cinematic Worlds</title>
+      <link>https://huggingface.co/papers/2611.35062</link>
+      <guid isPermaLink="false">arxiv:2611.35062</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Zoooo Team, Zeyu Zhang, Xianghao Kong, Songlin Yang, Longji Huang, Mingchen Li, Xuyi Yang, Hohin Kwan, … <i>(+8 more)</i></p>
+<p>We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories from which meaningful stories can be discovered, experienced from different perspectives, and shaped through user participation. By bringing emergent storytelling, cinematic visual quality, and playability together, Zoooo-WM supports character-driven story development and visualization for filmmaking, evolving social encounters and controllable experiences for games, and interactive cinema in which audiences can enter a story and influence its course.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-25 · <a href='https://huggingface.co/papers/2611.35062'>page</a> · <a href='https://arxiv.org/pdf/2611.35062'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game</title>
+      <link>https://huggingface.co/papers/2612.07628</link>
+      <guid isPermaLink="false">arxiv:2612.07628</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Minhyuk Hwang, Joonghyuk Shin, Jaesik Park, Hugging Face Daily Papers (curated)</p>
+<p>Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event should occur. Lacking such a benchmark, we construct PokéLogic from gameplay annotated with program state, testing input effects, persistence and history-dependent events, including whether the model recalls the Pokémon chosen at the start (the partner) and starts story events consistent with past gameplay. Using this benchmark, we find that standard training fails on long-context game logic and propose PokéWorld, a three-stage training recipe: (1) pretraining on short clips, (2) stateful training and (3) paired rollout training. Stateful training carries the model&#x27;s state through whole playthroughs to train recall of past facts, and paired rollout training teaches their use in story events by letting it continue from its own frames after two histories that require different outcomes. In closed-loop tests initialized from recorded history, our recipe improves partner recall from 31% to 91% and the history score from 1% to 86%, compared with standard training of the same backbone on the same data and training ticks. We also provide extensive analyses, probing how game logic evolves inside the model.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-04 · <a href='https://huggingface.co/papers/2612.07628'>page</a> · <a href='https://arxiv.org/pdf/2612.07628'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Copanion: Towards a Trustworthy Autonomous Research Agent</title>
+      <link>https://huggingface.co/papers/2612.04936</link>
+      <guid isPermaLink="false">arxiv:2612.04936</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Xiaohe Bo, Ruifeng Hu, Jianxun Lian, Haotian Li, Ji Zhu, Hao Liao, Xu Chen, Hugging Face Daily Papers (curated)</p>
+<p>Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency. Guided by these principles, we introduce Copanion, an AI research agent that combines autonomous exploration with effective, intermittent human participation. Copanion integrates experience-driven method evolution, structured evidence contracts, and interactive Generative-UI Reports, alongside proactive and reactive human steering and budget-aware execution. Across open-ended scientific research, ML engineering, and LLM post-training tasks, Copanion improves paper-review scores by 7.0% over the strongest baseline, develops recommender models surpassing human-designed SOTA and Codex-developed methods, and achieves 25% higher reasoning accuracy than Codex on post-training. Evidence audits show greater artifact completeness with 51.7% fewer file reads per claim than the best baseline, while case studies demonstrate how human steering corrects goal drift and renews stalled exploration. Copanion provides a practical foundation for trustworthy autonomous research, uniting sustained scientific progress with auditable evidence and human agency.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-03 · <a href='https://huggingface.co/papers/2612.04936'>page</a> · <a href='https://arxiv.org/pdf/2612.04936'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Inverse VFX: Recovering Executable Effect Trees from Text and Video</title>
+      <link>https://huggingface.co/papers/2612.03822</link>
+      <guid isPermaLink="false">arxiv:2612.03822</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Dongge Yu, Yuran Wang, Bohan Zeng, Kaixin Zhu, Sheng Zhang, Yifan Yang, Zhou Liu, Daili Hua, … <i>(+14 more)</i></p>
+<p>Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and large language models (LLMs) that write engine code face a vast interface in which errors often pass silently. To make effect generation executable and learnable, we cast it as an inverse problem: given a text description and, optionally, frames sampled from a reference video, recover an effect tree, a closed-vocabulary program that a deterministic executor compiles into a native effect in Unreal Engine, Unity, or Godot. Because the tree is a supervised target, a render-in-the-loop data engine can recombine a small set of tutorial effects into a large corpus of paired trees, videos, and descriptions, on which we fine-tune an open LLM to write trees under a grammar constraint. We further introduce VFX-Bench, a benchmark that judges only the rendered video against per-prompt checklists, so that tree-writing models, coding agents, and retrieval are compared on the same footing. Every output of our model compiled and rendered in UE, and fine-tuning recovers several times more of the elements in held-out effects than the untuned backbone. Frontier agents that write effect trees match their own native agents or even exceed them, in about a quarter of the model time, and deliver every prompt, while our small model still trails such agents by a wide margin.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-02 · <a href='https://huggingface.co/papers/2612.03822'>page</a> · <a href='https://arxiv.org/pdf/2612.03822'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>What Transfers to Action: Linking VLM Capabilities to VLA Performance</title>
+      <link>https://huggingface.co/papers/2612.05699</link>
+      <guid isPermaLink="false">arxiv:2612.05699</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Pengyu Yan, Yichen Zhu, Kaixuan Wang, Zecong Tang, Shaojia Xing, Yechi Liu, Haoran Li, Lingyi Meng, … <i>(+6 more)</i></p>
+<p>Robotic manipulation requires generalization across diverse tasks, objects, and scenes. To develop policies that generalize across these settings, researchers have sought to leverage world priors learned by vision-language models (VLMs) during pretraining, giving rise to the vision-language-action (VLA) paradigm. This raises two questions: Does stronger VLM performance correlate with better VLA performance? Do VLM capabilities persist through adaptation to influence action predictions? To answer these questions, we introduce VLM-VLA, a systematic study framework that connects VLM capabilities to downstream VLA performance. It comprises VLM-VLA-Bench, a benchmark for manipulation-relevant VLM capabilities, and VLM-VLA-Analysis, which combines correlation and intervention analyses. We evaluate VLMs&#x27; manipulation-relevant capabilities using our benchmark and train VLA policies with these models as backbones. We find that higher VLM scores can correspond to higher closed-loop success rates, suggesting that benchmark performance can help predict downstream VLA performance. To investigate the underlying mechanism, we use activation patching to show that counterfactual backbone features shift VLA action predictions toward their counterfactual counterparts. Moreover, a simple linear map from VLM channel locations associated with the selected capabilities partially predicts the locations of action-sensitive VLA channels. Together, our findings link VLM capabilities to downstream VLA performance and suggest that these capabilities persist through adaptation to shape action predictions.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-03 · <a href='https://huggingface.co/papers/2612.05699'>page</a> · <a href='https://arxiv.org/pdf/2612.05699'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars</title>
+      <link>https://huggingface.co/papers/2612.05000</link>
+      <guid isPermaLink="false">arxiv:2612.05000</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Guangyuan Li, Shuolin Xu, Xiaoda Yang, Lei Zhao, Wei Xing, Xiaobin Hu, Shuicheng Yan, Hugging Face Daily Papers (curated)</p>
+<p>Although existing streaming avatar methods support continuous audio-visual generation, they still face challenges in applications such as e-commerce advertising. These applications require avatars to switch between reference subjects and faithfully reproduce them when revisited, while maintaining avatar and background consistency. However, reference subject information may be lost as temporal context evolves, and its use during generation may unintentionally alter the avatar or background, leading to long-horizon inconsistency. To address these challenges, we propose EasySwitch, which decouples persistent reference storage from content-dependent reference use. Specifically, we design a persistent reference memory that retains semantic and appearance features by reference ID across video chunks. Meanwhile, we introduce a content-adaptive reference modulator that selectively fuses these features according to the content being generated. We construct EasySwitch-bench to evaluate reference switching and revisiting. Experiments on this benchmark and two public datasets show improved reference fidelity, avatar similarity, and visual quality over the evaluated baselines. Our code will be made publicly available.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-03 · <a href='https://huggingface.co/papers/2612.05000'>page</a> · <a href='https://arxiv.org/pdf/2612.05000'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>VideoPkg: Bringing Code-as-Action to Small Video Agents</title>
+      <link>https://huggingface.co/papers/2612.06392</link>
+      <guid isPermaLink="false">arxiv:2612.06392</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Chengqi Duan, Zhekai Chen, Donglei Yu, Auden, Yueman Feng, Zirun Guo, Weiyang Jin, Ruichuan An, … <i>(+4 more)</i></p>
+<p>Code-as-Action enables video agents to gather evidence and perform computations through executable Python code. Small vision-language models offer faster inference and enable deployment on memory-constrained devices. However, small models often struggle to write reliable Python code for tasks such as extracting video clips and cropping frames, preventing them from obtaining the visual evidence needed for reasoning. We introduce VideoPkg to reduce the burden of writing code for video reasoning. It includes an importable Python package of video processing and perception helpers that agents can call while remaining free to write code beyond the provided functions. We develop the Code-as-Action Video Harness (CAVH) to connect isolated code execution with video and perception services, preserve task state, and return feedback and selected visual observations. Within CAVH, we collect teacher trajectories for video understanding and video deep research, filter them for answer correctness and evidence grounding, and train a 2B video agent through supervised fine-tuning followed by reinforcement learning. Our framework improves the performance of a large pretrained model without additional training, while SFT followed by RL enables a 2B model to outperform its base model on long-video understanding and video deep research. An ablation study over action spaces further shows that the small model learns code-based workflows more effectively with VideoPkg than with Python alone. We release our code, data, and model checkpoints at https://github.com/HKU-MMLab/VideoPkg.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-03 · <a href='https://huggingface.co/papers/2612.06392'>page</a> · <a href='https://arxiv.org/pdf/2612.06392'>pdf</a></p>]]></description>
+    </item>
     <item>
       <title>CoRe: Jointly Learning Contextual Representations for Understanding and Generation</title>
       <link>https://machinelearning.apple.com/research/core-contextual-representations</link>
@@ -2083,186 +2266,6 @@
       <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Arc Institute</p>
 <p><b>Authors:</b> Arc Institute</p>
 <p style='color:#888;font-size:0.85em'><b>Categories:</b> blog, biology · <a href='https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up'>page</a></p>]]></description>
-    </item>
-    <item>
-      <title>Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation</title>
-      <link>https://huggingface.co/papers/2611.26444</link>
-      <guid isPermaLink="false">arxiv:2611.26444</guid>
-      <pubDate>Fri, 20 Nov 2026 12:23:44 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Yuzhi Huang, Jie Wu, Fanding Huang, Junchao Lin, Weichen Zhang, Ziyi Xiong, Yang Li, Zhengwei Xie, … <i>(+36 more)</i></p>
-<p>Embodied intelligence aims to let robots perform complex physical tasks with human-like adaptability and reliability, which requires three complementary capabilities: history-based cognitive reasoning, precise and timely physical execution, and the composition of reasoning and execution through environmental feedback. Yet existing benchmarks either evaluate reasoning and execution within the same tasks or assess them separately without their composition, so they reveal little about whether a failure comes from reasoning, execution, or their composition. We introduce Mind2Act World, a diagnostic benchmark of 30 simulated manipulation tasks from five real-world application domains. Each task has three difficulty levels and two scene settings (Clean and Random), yielding 180 configurations. The tasks form three views: Mind tests decisions based on past observations, Act tests precise and timely execution, and Mind2Act combines both in closed-loop tasks where action outcomes guide later decisions. Comparing the three views shows whether a system lacks a capability or fails to compose capabilities it already has. A diagnosis harness further attributes the failed episodes of three representative systems to Mind, Act, or their composition and summarizes each system in a profile card. Our evaluation of multimodal agents, vision-language-action models (VLAs), and world-action models (WAMs) shows that competence in a single view does not carry over to Mind2Act tasks. Even the strongest agent succeeds in 52.7% of Mind and 39.0% of Act episodes but in only 12.0% of Mind2Act episodes. The strongest agent retains task state but struggles with sustained contact, whereas end-to-end policies execute practiced motions but retain little task state. These findings point to composing reasoning and execution through environmental feedback as the main open problem.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-19 · <a href='https://huggingface.co/papers/2611.26444'>page</a> · <a href='https://arxiv.org/pdf/2611.26444'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>WeVisForensics: Self-Evolving Agent for Omni AI-Generated Video Detection</title>
-      <link>https://huggingface.co/papers/2611.21373</link>
-      <guid isPermaLink="false">arxiv:2611.21373</guid>
-      <pubDate>Fri, 20 Nov 2026 12:23:44 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Yipeng Du, Yuxi Li, Ying Zhang, Chong Sun, Chen Li, Jing Lyu, Ying Tai, Hugging Face Daily Papers (curated)</p>
-<p>Recent advances in video generation call for reliable detection grounded in explicit forensic evidence. However, current methods primarily depend on single-pass chain-of-thought reasoning that overlooks brief or localized artifacts, or on predefined multi-agent workflows that offer limited flexibility in selecting relevant inspections. Even with adaptive investigation, optimizing the investigation policy alone does not directly improve the forensic capabilities of fixed experts. We introduce WeVisForensics, an agentic framework in which a main investigator agent coordinates a self-evolving library of forensic inspector sub-agents spanning visual and audio cues. The investigator learns which artifact type to examine, over which window, and when to conclude, and these interactions provide shared feedback for both levels of agents. Our dual-timescale policy optimization strategy, DTPO, closes this loop through fast reinforcement learning of the investigator and slower refinement of the inspectors, guided by annotated artifact intervals, to report subtle artifacts they once dismissed. Furthermore, we curate ForenCue-30K, combining role-specific forensic annotations and interaction trajectories to supervise individual inspections and their coordination, with an accompanying reinforcement-learning pool. Experiments show that WeVisForensics averages 95.2% detection accuracy across in-domain, out-of-domain and agentic benchmarks, 9.0% above the strongest prior detector, while grounding its verdicts in localized evidence.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-16 · <a href='https://huggingface.co/papers/2611.21373'>page</a> · <a href='https://arxiv.org/pdf/2611.21373'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding</title>
-      <link>https://huggingface.co/papers/2611.26409</link>
-      <guid isPermaLink="false">arxiv:2611.26409</guid>
-      <pubDate>Fri, 20 Nov 2026 12:23:44 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Changli Tang, Jie Yang, Tianyi Wang, Lei Li, Daoze Zhang, Zijie Xin, Zhan Liu, Li Li, … <i>(+5 more)</i></p>
-<p>Video understanding, particularly with accompanying audio, remains a central challenge in multimodal intelligence. In this report, we introduce WeMM-Video, a family of Chinese-English bilingual omni-modal foundation models spanning 2B, 4B, 9B, and 35B-A3B variants. Centering on joint audio-visual perception and reasoning, WeMM-Video unifies text, image, audio, and video processing within a hybrid-thinking paradigm, seamlessly supporting both a non-thinking instruct mode for fast, direct responses and a thinking mode for explicit step-by-step reasoning. The models are trained on a large-scale multimodal corpus of approximately 1.2 trillion tokens through progressive pre-training and a multi-stage post-training pipeline incorporating multi-teacher OPD, anti-repetition MrDPO, and specialist RL. Evaluated across more than 120 benchmarks, WeMM-Video demonstrates superior performance in omni-modal video understanding and reasoning, while maintaining highly competitive capabilities across general audio, silent video, image, and text tasks. Specifically, in omni-modal video evaluations, our flagship WeMM-Video-35B-A3B establishes a new open-source state of the art, substantially outperforming proprietary models such as Qwen3.5-Omni-Flash and Seed2.0-Mini-0428 while narrowing the gap with the strong Gemini-3.0-Flash, and our compact WeMM-Video-9B surpasses the larger open-source Qwen3-Omni-30B-A3B-Instruct. We publicly release the WeMM-Video family along with our evaluation and reproduction pipeline to foster further research and development in the open-source community.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-19 · <a href='https://huggingface.co/papers/2611.26409'>page</a> · <a href='https://arxiv.org/pdf/2611.26409'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Coda-DaVinci: Reimagining Video Generation with Code2Video</title>
-      <link>https://huggingface.co/papers/2611.26595</link>
-      <guid isPermaLink="false">arxiv:2611.26595</guid>
-      <pubDate>Fri, 20 Nov 2026 12:23:44 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Yiyan Ji, Qixun Wang, Yang Shi, Zhuoran Zhang, Yifan Xu, Tengfei Liu, Yuqi Tang, Xiaohan Zhang, … <i>(+16 more)</i></p>
-<p>Code2Video uses agent-authored 3D proxies to guide video generation, enabling explicit control over structure and dynamics. However, how to construct proxies and prompts for optimal downstream quality remains underexplored, as do the capabilities and limitations of this paradigm. Through controlled experiments and blinded human evaluation, we study proxy granularity, physics simulation, and prompting. The results reveal task-dependent trade-offs: coarse proxies favor natural motion, while medium-grained proxies favor consistency. Physics simulation and proxy-aligned prompting further improve average quality. Guided by these findings, we introduce Coda-DaVinci, a task-adaptive agentic framework for Code2Video generation that selects between proxy-guided and direct generation, adapts modeling granularity to each entity, and coordinates simulation with proxy-grounded prompting. Its multi-agent harness preserves scene assets and guides repairs through visual inspection and independent review. Experiments demonstrate leading instruction following on VTR and scene consistency on R2M, improved physical plausibility over direct generation, and higher visual realism than the compared Code2Video baselines. Long-video evaluations further show gains in event structure and consistency across successive interactions, while revealing limitations in transition stability and adherence to scene settings.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-19 · <a href='https://huggingface.co/papers/2611.26595'>page</a> · <a href='https://arxiv.org/pdf/2611.26595'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>The Mask Is Not the Object: Volumetric Supervision for 3D Gaussian Segmentation</title>
-      <link>https://huggingface.co/papers/2611.21383</link>
-      <guid isPermaLink="false">arxiv:2611.21383</guid>
-      <pubDate>Fri, 20 Nov 2026 12:23:44 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Jeonghwan Cho, Minsu Kim, Junyoung Hong, Seon Joo Kim, Hugging Face Daily Papers (curated)</p>
-<p>3D Gaussian Splatting enables object-level operations on Gaussian primitives, yet existing segmentation methods are largely trained and evaluated through rendered views. This mismatch can produce accurate rendered masks from incomplete 3D selections since alpha-blended feature supervision concentrates learning on dominant contributors while leaving occluded or low-contribution Gaussians weakly supervised. We propose VODA, a plug-and-play supervision objective that exploits local depth structure to group per-pixel contributors and directly supervises all Gaussians in selected depth clusters, bypassing contribution-weighted gradient delivery. To evaluate volumetric completeness, we introduce Removal-3D, a synthetic object-removal benchmark, and the Removal Depth Error (RDE), a metric comparing predicted and ground-truth depth changes. Across four rendering-based baselines, VODA consistently improves volumetric segmentation on Removal-3D while maintaining or improving performance on LERF and ScanNet. Further analysis shows that VODA recovers lower-contribution Gaussians, while simple gradient reweighting and spatial propagation fail to reproduce comparable gains.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-16 · <a href='https://huggingface.co/papers/2611.21383'>page</a> · <a href='https://arxiv.org/pdf/2611.21383'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>HiUni: Harmonizing Understanding and Generation in Shared Visual Space</title>
-      <link>https://huggingface.co/papers/2611.26107</link>
-      <guid isPermaLink="false">arxiv:2611.26107</guid>
-      <pubDate>Fri, 20 Nov 2026 12:23:44 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Jiahao Hu, Jingdong Du, Yichen Zhang, Yi Song, Zhenyu Zhang, Jiaxin Niu, Ruihang Li, Xiangzhao Hao, … <i>(+6 more)</i></p>
-<p>Unified multimodal models aim to support visual understanding and generation within a single framework. However, prevailing approaches often separate their visual representations or backbone computation to accommodate the different requirements of these two tasks, which limits the degree of unification. In this paper, we present HiUni, which revisits this design choice and explores whether a pretrained vision language model can be directly extended into a unified model with extensive parameter sharing. Specifically, HiUni reuses the same language-aligned ViT and dense Transformer backbone for both capabilities, while confining task-specific computation to the output side. Yet such a design introduces two key challenges. Generation in pixel space is difficult to optimize, and semantic abstraction in pretrained ViT discards fine spatial details required for synthesis. To address these challenges, HiUni introduces a Pixel Diffusion Head tailored to direct pixel-space optimization and a lightweight HiGate pathway that provides fine-grained spatial details near the output stage. Extensive experiments show that HiUni achieves a similar average understanding score to the pretrained VLM while attaining competitive performance on image generation and editing. Controlled comparisons and analyses further demonstrate that a single dense backbone can effectively support both capabilities without task-specific backbone computation, highlighting a simpler path toward unified multimodal modeling.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-19 · <a href='https://huggingface.co/papers/2611.26107'>page</a> · <a href='https://arxiv.org/pdf/2611.26107'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>EgoCaptioner: Towards Comprehensive and Fine-Grained Egocentric Video Captioning</title>
-      <link>https://huggingface.co/papers/2611.26380</link>
-      <guid isPermaLink="false">arxiv:2611.26380</guid>
-      <pubDate>Fri, 20 Nov 2026 12:23:44 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Yuqi Tang, Yang Shi, Yuran Wang, Tengfei Liu, Rundong Wang, Zongyang Qiu, Qixun Wang, Zhuoran Zhang, … <i>(+10 more)</i></p>
-<p>Egocentric video captioning requires fine-grained detail and accurate timing, yet current multimodal large language models (MLLMs) often miss brief actions, confuse their order, or misinterpret the wearer&#x27;s motion. Existing caption formats also offer limited support for combining detailed narration with precise timing. We present EgoCaptioner, which pairs a video-level overview of the setting, participants, and the wearer&#x27;s overall activity with timed steps whose narration adapts to varying perceptual demands and marks key moments at specific timestamps. We develop a coarse-to-fine annotation pipeline that establishes event structure before expanding step descriptions, yielding 50,000 training examples from eight egocentric video sources. Complementary rewards assess factual accuracy and coverage, measure step-level temporal alignment, and penalize fragmented or redundant narration, guiding caption refinement through Group Relative Policy Optimization (GRPO). To improve the reliability of factual supervision, we supplement caption references with pose-derived motion facts when sensor data are available. Across five egocentric benchmarks, EgoCaptioner achieves leading performance among evaluated open-source models in caption quality, caption-conditioned question answering, and temporal alignment. It also surpasses Gemini 3.1 Pro on PhysCapBench and all evaluated proprietary baselines on Minerva-Ego under the caption-to-QA protocol. Ablations support the complementary roles of factual and temporal rewards and show that coarse-to-fine annotation provides more effective supervision than single-pass annotation.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-19 · <a href='https://huggingface.co/papers/2611.26380'>page</a> · <a href='https://arxiv.org/pdf/2611.26380'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>TuringSpace: Grounding Spatial Intelligence in Action with Interactive CAPTCHAs</title>
-      <link>https://huggingface.co/papers/2611.25387</link>
-      <guid isPermaLink="false">arxiv:2611.25387</guid>
-      <pubDate>Fri, 20 Nov 2026 12:23:44 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Xuwei Ding, Skylar Zhai, Linxin Song, Jiarui Feng, Dongqi Fu, Huajun Xi, Junnan Li, Jingcheng Liang, … <i>(+5 more)</i></p>
-<p>Humans act in the visual world by inferring the 3D layout behind a 2D view, predicting how an action changes it, and correcting themselves after seeing the result. Can multimodal large language models (MLLMs) do the same? CAPTCHAs offer a natural test, since humans solve them through this very loop, clicking and dragging on the screen and adjusting after each result. Yet existing CAPTCHA benchmarks are largely solved and rarely spatial, while spatial benchmarks rarely require action. We therefore present TuringSpace, a synthetic web environment of 125 interactive CAPTCHAs that span five spatial abilities and must be solved through clicks and drags on the screen. Every task is a program that generates new instances with a checker and an oracle, so the tasks also form a scalable training gym. Humans solve 94.1% of the tasks, whereas the best model, GPT-6 Astra, still fails 25.9% of them, and the best open-weight model, Kimi K3, fails 68.0%. Our further analysis shows that most failures come from misreading the screenshot, and that model reasoning rarely corrects a wrong belief but hallucinates evidence to defend it. To test whether such spatial abilities can be learned, we fine-tune Qwen3.5-9B on this gym. Its success rate rises from 1.6% to 33.1%, above Kimi K3, and it improves on all seven out-of-distribution benchmarks, including a 9.9-point gain on the real-world indoor videos of VSI-Bench. These results show that grounding spatial intelligence in screen actions exposes what MLLMs lack and offers a scalable way to teach it, with gains that transfer to real-world scenes. We will release TuringSpace to support further study.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-19 · <a href='https://huggingface.co/papers/2611.25387'>page</a> · <a href='https://arxiv.org/pdf/2611.25387'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>ZeroVLN: Learning to Navigate without Supervised Fine-Tuning of the VLM Brain</title>
-      <link>https://huggingface.co/papers/2611.26414</link>
-      <guid isPermaLink="false">arxiv:2611.26414</guid>
-      <pubDate>Fri, 20 Nov 2026 12:23:44 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Zixuan Huang, Yang Zhou, Guli Zhang, Sunzhu Li, Hongyan Xie, Zehao Chen, Fuzhen Zhuang, Kaixuan Wang, … <i>(+4 more)</i></p>
-<p>Representative vision-language navigation (VLN) methods typically couple a vision-language model (VLM) brain with a learnable action head and fine-tune the VLM brain on navigation-domain data to predict geometric goals. However, such adaptation can substantially alter base VLM weights and degrade general visual capabilities. We introduce ZeroVLN, a slow-fast navigation framework that achieves effective navigation with zero navigation-domain SFT of the VLM brain. Rather than teaching the brain to predict geometric goals, we equip it with a semantic tool-calling interface for conveying movement decisions to an action expert in natural language. We first adapt the action expert to carry out these movement requests, then jointly improve the brain&#x27;s movement decisions and the action expert&#x27;s continuous execution through closed-loop reinforcement learning (RL). Trained on the same navigation episodes, ZeroVLN substantially outperforms representative SFT-based hierarchical VLN methods on standard VLN-CE (continuous environments) benchmarks, while inducing only minor changes to the brain&#x27;s weights and largely preserving its general capabilities. To our knowledge, ZeroVLN is the first slow-fast VLN framework with zero navigation-domain SFT of the VLM brain, and the first to jointly optimize its slow and fast policies through closed-loop agentic RL in VLN-CE.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-19 · <a href='https://huggingface.co/papers/2611.26414'>page</a> · <a href='https://arxiv.org/pdf/2611.26414'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Complexity of Differentially Private Selection via Federated APIs</title>
-      <link>https://machinelearning.apple.com/research/differentially-private-selection</link>
-      <guid isPermaLink="false">apple_ml:74a0027dd6</guid>
-      <pubDate>Fri, 20 Nov 2026 12:23:44 GMT</pubDate>
-      <category>blog</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Apple ML Research</p>
-<p><b>Authors:</b> Apple ML Research</p>
-<p>Differential privacy (DP) has become the standard for privacy-preserving data analysis, yet its practical implementation in federated or distributed settings often faces a significant utility gap compared to the central model. While existing frameworks, including local, shuffle, and secure aggregation models, offer vetted primitives, they can incur high error for important tasks such as selection. Our first contribution is to show that this is inherent in the aggregation model: any private selection algorithm relying on the standard noisy aggregation primitive requires Î©(d/Ïµ)Î©(\sqrt{d} /â¦</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <b>arXiv submitted:</b> 2026-11-10 · <a href='https://machinelearning.apple.com/research/differentially-private-selection'>page</a></p>]]></description>
-    </item>
-    <item>
-      <title>Mixtures of In-Context Learners</title>
-      <link>https://arxiv.org/abs/2411.02830</link>
-      <guid isPermaLink="false">arxiv:2411.02830</guid>
-      <pubDate>Thu, 19 Nov 2026 12:23:19 GMT</pubDate>
-      <category>cs.CL</category>
-      <category>cs.AI</category>
-      <category>cs.LG</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> TU Munich, U Edinburgh — Pasquale Minervini</p>
-<p><b>Authors:</b> Giwon Hong, Emile van Krieken, Edoardo Ponti, Esmeralda S. Whitammer, Pasquale Minervini</p>
-<p>In-context learning (ICL) adapts LLMs by providing demonstrations without fine-tuning the model parameters; however, it does not differentiate between demonstrations and quadratically increases the complexity of Transformer LLMs, exhausting the memory. As a solution, we propose Mixtures of In-Context Learners (MoICL), a novel approach to treat subsets of demonstrations as experts and learn a weighting function to merge their output distributions based on a training set. In our experiments, we show performance improvements on 5 out of 7 classification datasets compared to a set of strong baselines (up to +13\% compared to ICL and LENS). Moreover, we enhance the Pareto frontier of ICL by reducing the inference time needed to achieve the same performance with fewer demonstrations. Finally, MoICL is more robust to out-of-domain (up to +11\%), imbalanced (up to +49\%), or noisy demonstrations (up to +38\%) or can filter these out from datasets. Overall, MoICL is a more expressive approach to learning from demonstrations without exhausting the context window or memory.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CL, cs.AI, cs.LG · <b>arXiv submitted:</b> 2026-11-18 · <a href='https://arxiv.org/abs/2411.02830'>page</a> · <a href='https://arxiv.org/pdf/2411.02830'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>MARBLE: An Agentic Benchmark for Spatial Reasoning and Visual Abstraction</title>
-      <link>https://arxiv.org/abs/2506.22992</link>
-      <guid isPermaLink="false">arxiv:2506.22992</guid>
-      <pubDate>Thu, 19 Nov 2026 12:23:19 GMT</pubDate>
-      <category>cs.AI</category>
-      <category>cs.CL</category>
-      <category>cs.CV</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> ETH Zürich, Stanford — Michael Moor</p>
-<p><b>Authors:</b> Yulun Jiang, Naël Ouerghemi, Yekun Chai, Maria Brbić, Michael Moor</p>
-<p>A central challenge for multimodal language models (MLLMs) in real-world tasks is to abstract visual observations into structured spatial states and reason over how those states change under actions over long horizons. Existing multimodal benchmarks often focus on static question answering, where answers can be directly extracted from images, or assume symbolic states are available and bypass the visual-to-spatial abstraction process. We present MARBLE, a diagnostic benchmark for spatially grounded multimodal reasoning and planning across three agent environments: CUBE, MAZE, and BLOX. MARBLE spans 2D and 3D spatial puzzles under geometric constraints, dynamic layouts, and spatial transformations, with difficulty systematically controlled along two axes: observation format and planning horizon. Extensive evaluations show that frontier MLLMs struggle on MARBLE, with the strongest model GPT-5.4 achieving only a 7.3% average success rate across the three environments in the hardest setting. Pairwise ablations on the open-weight models identify visual-to-spatial abstraction as the major bottleneck: when models must infer spatial states from images instead of receiving human-annotated states, success drops from 50.7% to 3.7% for Gemma-4-31B and from 87.9% to 6.5% for Kimi-K2.6. The results indicate that models often fail to construct precise spatial states from visual observations before planning, a task that is straightforward for humans. Overall, MARBLE reveals the gap in reliable visual-to-spatial abstraction for frontier MLLMs and provides a controlled testbed for measuring progress in spatially grounded multimodal reasoning and planning.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI, cs.CL, cs.CV · <b>arXiv submitted:</b> 2026-11-18 · <a href='https://arxiv.org/abs/2506.22992'>page</a> · <a href='https://arxiv.org/pdf/2506.22992'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>CXReasonAgent: Evidence-Grounded Diagnostic Reasoning Agent for Chest X-rays</title>
-      <link>https://arxiv.org/abs/2602.23276</link>
-      <guid isPermaLink="false">arxiv:2602.23276</guid>
-      <pubDate>Thu, 19 Nov 2026 12:23:19 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> KAIST — Edward Choi</p>
-<p><b>Authors:</b> Hyungyung Lee, Hangyul Yoon, Edward Choi</p>
-<p>Chest X-ray plays a central role in thoracic diagnosis, and its interpretation inherently requires multi-step, evidence-grounded reasoning. However, large vision-language models (LVLMs) often generate plausible responses that are not faithfully grounded in diagnostic evidence and provide limited visual evidence for verification, while also requiring costly retraining to support new diagnostic tasks, limiting their reliability and adaptability in clinical settings. To address these limitations, we present CXReasonAgent, a diagnostic agent that integrates a large language model (LLM) with clinically grounded diagnostic tools to perform evidence-grounded diagnostic reasoning using image-derived diagnostic and visual evidence. To evaluate these capabilities, we introduce CXReasonDail, a multi-turn dialogue benchmark with 1,946 dialogues across 12 diagnostic tasks, and show that CXReasonAgent produces more faithfully grounded responses than LVLMs. These findings highlight the importance of integrating clinically grounded diagnostic tools to enable reliable and verifiable diagnostic reasoning. The demo is available \href{https://ttumyche.github.io/CXReasonAgent_Demo/}{here}.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-18 · <a href='https://arxiv.org/abs/2602.23276'>page</a> · <a href='https://arxiv.org/pdf/2602.23276'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>One Affinity, Two Axes: Bidirectional Slot Attention for Iterative Aggregation across the Structure--Detail Spectrum in Visual Retrieval</title>
-      <link>https://arxiv.org/abs/2611.24371</link>
-      <guid isPermaLink="false">arxiv:2611.24371</guid>
-      <pubDate>Thu, 19 Nov 2026 12:23:19 GMT</pubDate>
-      <category>cs.CV</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> Peking U — Zihang Wang</p>
-<p><b>Authors:</b> Zihang Wang, Wenkai Zhu, Lingdong Kong, Teng Yan, Alan Liang, Shuyuan Li, Xieyuanli Chen, Dong Kong, … <i>(+1 more)</i></p>
-<p>Aggregating dense patch tokens into compact and discriminative global descriptors is central to visual retrieval. Although foundation models provide rich local features, existing aggregation heads still rely on single-pass mappings and lack an explicit mechanism to coordinate structural and fine-grained cues. Therefore, we propose Bidirectional Slot Attention (BiSA), which reformulates aggregation as an iterative coupled system. Cross-Axis Consensus (CAC) progressively refines learnable slots by interpreting a single shared token--slot affinity along two complementary axes. Along the competition axis, slots vie for each token under a temperature shared across all of them, determining token ownership and inducing a non-redundant scene decomposition. Along the selection axis, a slot-specific temperature governs the breadth of each slot&#x27;s response, spanning a spectrum from broad layouts to sparse fine-grained details. Their consensus couples non-redundant decomposition with multi-granular slot specialization. Furthermore, the two axes expose intrinsic token-reliability cues at no extra cost: a token&#x27;s claim strength under competition and its salience under selection. Progressive Token Filtering (PTF) converts these cues into a retention probability that down-weights unreliable tokens before the next CAC iteration, without any segmentation branch or external prior, forming a self-reinforcing loop of competitive decomposition, selective focusing, and feedback purification. Across all three retrieval tasks, BiSA leads on five of six place recognition benchmarks (+4.2 R@1 on Baidu Mall), tops all 16 metrics of drone--satellite geo-localization (+8.4 R@1 at 150 m), and improves instance-level retrieval on ROxford-Hard by 4.5 mAP points. Notably, the selection axis adds only 20 learnable scalars, yet improves average R@1 by 2.8 points.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV · <b>arXiv submitted:</b> 2026-11-18 · <a href='https://arxiv.org/abs/2611.24371'>page</a> · <a href='https://arxiv.org/pdf/2611.24371'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Claude solves two open problems in the physics of black holes</title>
-      <link>https://www.anthropic.com/research/claude-black-hole-physics</link>
-      <guid isPermaLink="false">anthropic:122be7cf5d</guid>
-      <pubDate>Thu, 19 Nov 2026 12:23:19 GMT</pubDate>
-      <category>blog</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Anthropic</p>
-<p><b>Authors:</b> Anthropic</p>
-<p>Claude Fable 5.2 has solved two open problems in theoretical physics. Both concern black holes and the search for a theory of quantum gravity.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <b>arXiv submitted:</b> 2026-11-17 · <a href='https://www.anthropic.com/research/claude-black-hole-physics'>page</a></p>]]></description>
-    </item>
-    <item>
-      <title>Research acceleration: The jagged frontier</title>
-      <link>https://openai.com/index/research-acceleration-jagged-frontier/</link>
-      <guid isPermaLink="false">openai:45d1c40451</guid>
-      <pubDate>Thu, 19 Nov 2026 12:23:19 GMT</pubDate>
-      <category>blog</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> OpenAI</p>
-<p><b>Authors:</b> OpenAI</p>
-<p>OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <a href='https://openai.com/index/research-acceleration-jagged-frontier/'>page</a></p>]]></description>
     </item>
   </channel>
 </rss>

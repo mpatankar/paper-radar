@@ -5,8 +5,132 @@
     <atom:link href="https://example.github.io/paper-radar/feeds_out/frontier-llm.xml" rel="self" type="application/rss+xml" />
     <link>https://example.github.io/paper-radar/feeds_out</link>
     <description>New foundation models, scaling, training methods, reasoning advances.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 12:48:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:32:13 GMT</lastBuildDate>
     <generator>paper-radar 0.1</generator>
+    <item>
+      <title>HyperFlow: Gradient-Free Test-Time Adaptation for Cross-Domain Few-Shot Classification</title>
+      <link>https://arxiv.org/abs/2504.15323</link>
+      <guid isPermaLink="false">arxiv:2504.15323</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.LG</category>
+      <category>cs.AI</category>
+      <category>cs.CV</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> KAIST — Seunghoon Hong, Donggyun Kim</p>
+<p><b>Authors:</b> Donggyun Kim, Chanwoo Kim, Seunghoon Hong</p>
+<p>While test-time fine-tuning is beneficial in cross-domain few-shot classification, the need for multiple backpropagation steps can be prohibitively expensive in resource-constrained environments. We propose HyperFlow, a gradient-free test-time adaptation method that amortizes fine-tuning dynamics into a lightweight conditional drift network. During offline training, which uses standard backpropagation, HyperFlow learns from gradient-based fine-tuning trajectories collected on meta-training tasks. Once trained, it adapts a selected PEFT parameter subspace (e.g., bias or LoRA parameters) for a new task by numerical ODE solving, requiring only forward passes of the drift network and no gradient computation at test time. In experiments on Meta-Dataset and CD-FSL benchmarks, our method improves out-of-domain performance over the direct transfer approach while using only 6-14% of peak memory and about 1% of the FLOPs of standard fine-tuning, positioning HyperFlow as an accuracy-efficiency trade-off between direct transfer and fine-tuning.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.LG, cs.AI, cs.CV · <b>arXiv submitted:</b> 2026-12-04 · <a href='https://arxiv.org/abs/2504.15323'>page</a> · <a href='https://arxiv.org/pdf/2504.15323'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>MASS: Multi-Agent Simulation Scaling for Portfolio Construction</title>
+      <link>https://arxiv.org/abs/2505.10278</link>
+      <guid isPermaLink="false">arxiv:2505.10278</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> Peking U — Ming Zhang</p>
+<p><b>Authors:</b> Taian Guo, Haiyang Shen, Jinsheng Huang, Zhengyang Mao, Junyu Luo, BinQi Chen, Zhuoru Chen, Xuhui Liu, … <i>(+4 more)</i></p>
+<p>The application of LLM-based agents in financial investment has shown significant promise, yet existing approaches often require intermediate steps like predicting individual stock movements or rely on predefined, static workflows. These limitations restrict their adaptability and effectiveness in constructing optimal portfolios. In this paper, we introduce the Multi-Agent Scaling Simulation (MASS), a novel framework that leverages multi-agent simulation for direct, end-to-end portfolio construction. At its core, MASS employs a backward optimization process to dynamically learn the optimal distribution of heterogeneous agents, enabling the system to adapt to evolving market regimes. A key finding enabled by our framework is the exploration of the scaling effect for portfolio construction: we demonstrate that as the number of agents increases exponentially (up to 512), the aggregated decisions yield progressively higher excess returns. Extensive experiments are conducted on a challenging, proprietary cross-market dataset from 2023, showing that MASS gains enhanced performance over nine state-of-the-art baselines. Further backtesting, stability analyses, the experiment on data leakage concerns, and case studies validate its enhanced profitability and robustness. We have open-sourced our code, dataset, and training snapshots at https://github.com/gta0804/MASS to foster further research.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-04 · <a href='https://arxiv.org/abs/2505.10278'>page</a> · <a href='https://arxiv.org/pdf/2505.10278'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Toward General-Purpose AI: Beyond Next-Token Prediction to Cognitive Architectures</title>
+      <link>https://arxiv.org/abs/2507.00951</link>
+      <guid isPermaLink="false">arxiv:2507.00951</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Apple ML Research, Google DeepMind · <b>Tier-2 senior:</b> Cornell, Harvard, MILA, Stanford, Tsinghua, U Toronto — Rizwan Qureshi</p>
+<p><b>Authors:</b> Rizwan Qureshi, Ranjan Sapkota, Abbas Shah, Amgad Muneer, Mohammed Alnemari, Anas Zafar, Ashmal Vayani, Maged Shoman, … <i>(+19 more)</i></p>
+<p>Can machines truly think, reason, and adapt beyond pattern imitation? Recent foundation models, including agentic systems and inference-time reasoning extensions, perform strongly on language, vision, and multi-modal tasks, yet most remain grounded in token-level prediction within autoregressive frameworks. On cognitively demanding benchmarks (BIG-Bench, ARC-AGI, GPQA), the systems we examine continue to show gaps in abstraction, compositional reasoning, and out-of-distribution generalization, and in common deployment settings they do not automatically carry interaction outcomes into durable state across episodes. In this perspective-oriented synthesis, we interpret these gaps through a working hypothesis: that a central bottleneck is the coordination of specialized functions over time, not model scale alone. We examine this hypothesis by analyzing current model paradigms against cognitive-science and neuroscience accounts of how perception, memory, reasoning, and control interact, and we trace how four emerging directions (agentic AI systems, modular and multi-agent architectures, neuro-symbolic methods, and biologically inspired models) each take a different bet on what coordination requires. We also discuss the strongest competing accounts, namely scaling laws, emergent abilities, and test-time compute, and where they weaken our argument. We do not propose a unified architecture; we argue that the benchmarks we review are too narrow to settle which coordination primitive will scale (Section 6.3). Our conclusions concern the systems, benchmarks, and literature we examined rather than the field as a whole. Reliability, interpretability, and governance implications follow from this framing. The accompanying project repository is available at: https://github.com/rizwanqureshi123/general-purpose-ai-cognitive-architectures.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-03 · <a href='https://arxiv.org/abs/2507.00951'>page</a> · <a href='https://arxiv.org/pdf/2507.00951'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Assessing the Quality of AI-Generated Exams: A Large-Scale Field Study</title>
+      <link>https://arxiv.org/abs/2508.08314</link>
+      <guid isPermaLink="false">arxiv:2508.08314</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.CY</category>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Microsoft Research · <b>Tier-2 senior:</b> Harvard, Stanford — (senior)</p>
+<p><b>Authors:</b> Calvin Isley, Joshua Gilbert, Evangelos Kassos, Michaela Kocher, Allen Nie, Emma Brunskill, Ben Domingue, Jake Hofman, … <i>(+4 more)</i></p>
+<p>While large language models (LLMs) challenge conventional methods of teaching and learning, they present an exciting opportunity to improve efficiency and scale high-quality instruction. One promising application is the generation of customized exams, tailored to specific course content. There has been significant recent excitement on automatically generating questions using artificial intelligence, but also comparatively little work evaluating the psychometric quality of these items in real-world educational settings. Filling this gap is an important step toward understanding generative AI&#x27;s role in effective test design. In this study, we introduce and evaluate an iterative refinement strategy for question generation, repeatedly producing, assessing, and improving questions through cycles of LLM-generated critique and revision. We evaluate the quality of these AI-generated questions in a large-scale field study involving 91 classes -- covering computer science, mathematics, chemistry, and more -- in dozens of colleges across the United States, comprising nearly 1700 students. Our analysis, based on item response theory (IRT), suggests that for students in our sample the AI-generated questions performed comparably to expert-created questions designed for standardized exams. Our results illustrate the power of AI to make high-quality assessments more readily available, benefiting both teachers and students.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CY, cs.AI · <b>arXiv submitted:</b> 2026-12-03 · <a href='https://arxiv.org/abs/2508.08314'>page</a> · <a href='https://arxiv.org/pdf/2508.08314'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments</title>
+      <link>https://huggingface.co/papers/2612.04464</link>
+      <guid isPermaLink="false">arxiv:2612.04464</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Yingpeng Ma, Yifei Leng, Yixin Huang, Yurun Chen, Chiyu Song, Shudong Liu, Jianing Zhao, Pu Shi, … <i>(+7 more)</i></p>
+<p>Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine business systems, a company handbook, and 15 simulated colleagues. Each workday combines routine operational responsibilities with a cross-department project whose subtasks only colleagues can complete, requiring agents to carry company procedures through dependent steps and maintain progress across responsibilities as new events arrive. We combine expert review and solvability checks with programmatic verification of business outcomes, prohibited actions, and temporal constraints. A workday is solved only when all required responsibilities are completed and no prohibited action occurs. Across 18 frontier models, Claude Fable 5.2 solves 69.6% of workdays and Gemini 4 Carbon solves 55.4%, while 13 models remain below 20%. These results reveal a substantial gap between current frontier agents and the reliability required to carry out organizational work autonomously.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-02 · <a href='https://huggingface.co/papers/2612.04464'>page</a> · <a href='https://arxiv.org/pdf/2612.04464'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>CodeV: Taming Video Generation via Agentic Coding</title>
+      <link>https://huggingface.co/papers/2612.07890</link>
+      <guid isPermaLink="false">arxiv:2612.07890</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Longbin Ji, Wenxue Li, Kaifei Wang, Yujia Zhang, Jiaqi Xu, Songlian Li, Xiaodi Li, Le Wang, … <i>(+3 more)</i></p>
+<p>Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generation with diffusion-based photorealistic video synthesis. To construct accurate proxies under intricate constraints, we develop Hierarchical Agent Orchestration for coordinated constraint interpretation, spatiotemporal planning, adaptive motion modeling, and code generation, together with Constraint-Aware Adaptive Refinement for execution-based verification and targeted iterative correction. We further introduce a Generalized Proxy Renderer that combines Cross-Granularity Proxy Training with proxy-prompt alignment, enabling precise spatiotemporal control and robust generalization across proxies of varying geometric complexity. Its versatility extends beyond agentic coding to broader 3D content creation and animation workflows. Furthermore, we introduce CodeVid-Bench, a comprehensive benchmark featuring intertwined action, camera, and scene-state constraints. Extensive experiments on CodeVid-Bench and a public benchmark demonstrate that CodeV substantially outperforms state-of-the-art open-source video generation models and achieves performance comparable to leading closed-source models in constraint satisfaction, motion quality, and scene-state consistency.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-04 · <a href='https://huggingface.co/papers/2612.07890'>page</a> · <a href='https://arxiv.org/pdf/2612.07890'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Toward Social World Models: Emergent Stories and Playable Cinematic Worlds</title>
+      <link>https://huggingface.co/papers/2611.35062</link>
+      <guid isPermaLink="false">arxiv:2611.35062</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Zoooo Team, Zeyu Zhang, Xianghao Kong, Songlin Yang, Longji Huang, Mingchen Li, Xuyi Yang, Hohin Kwan, … <i>(+8 more)</i></p>
+<p>We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories from which meaningful stories can be discovered, experienced from different perspectives, and shaped through user participation. By bringing emergent storytelling, cinematic visual quality, and playability together, Zoooo-WM supports character-driven story development and visualization for filmmaking, evolving social encounters and controllable experiences for games, and interactive cinema in which audiences can enter a story and influence its course.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-25 · <a href='https://huggingface.co/papers/2611.35062'>page</a> · <a href='https://arxiv.org/pdf/2611.35062'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game</title>
+      <link>https://huggingface.co/papers/2612.07628</link>
+      <guid isPermaLink="false">arxiv:2612.07628</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Minhyuk Hwang, Joonghyuk Shin, Jaesik Park, Hugging Face Daily Papers (curated)</p>
+<p>Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event should occur. Lacking such a benchmark, we construct PokéLogic from gameplay annotated with program state, testing input effects, persistence and history-dependent events, including whether the model recalls the Pokémon chosen at the start (the partner) and starts story events consistent with past gameplay. Using this benchmark, we find that standard training fails on long-context game logic and propose PokéWorld, a three-stage training recipe: (1) pretraining on short clips, (2) stateful training and (3) paired rollout training. Stateful training carries the model&#x27;s state through whole playthroughs to train recall of past facts, and paired rollout training teaches their use in story events by letting it continue from its own frames after two histories that require different outcomes. In closed-loop tests initialized from recorded history, our recipe improves partner recall from 31% to 91% and the history score from 1% to 86%, compared with standard training of the same backbone on the same data and training ticks. We also provide extensive analyses, probing how game logic evolves inside the model.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-04 · <a href='https://huggingface.co/papers/2612.07628'>page</a> · <a href='https://arxiv.org/pdf/2612.07628'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Copanion: Towards a Trustworthy Autonomous Research Agent</title>
+      <link>https://huggingface.co/papers/2612.04936</link>
+      <guid isPermaLink="false">arxiv:2612.04936</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Xiaohe Bo, Ruifeng Hu, Jianxun Lian, Haotian Li, Ji Zhu, Hao Liao, Xu Chen, Hugging Face Daily Papers (curated)</p>
+<p>Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency. Guided by these principles, we introduce Copanion, an AI research agent that combines autonomous exploration with effective, intermittent human participation. Copanion integrates experience-driven method evolution, structured evidence contracts, and interactive Generative-UI Reports, alongside proactive and reactive human steering and budget-aware execution. Across open-ended scientific research, ML engineering, and LLM post-training tasks, Copanion improves paper-review scores by 7.0% over the strongest baseline, develops recommender models surpassing human-designed SOTA and Codex-developed methods, and achieves 25% higher reasoning accuracy than Codex on post-training. Evidence audits show greater artifact completeness with 51.7% fewer file reads per claim than the best baseline, while case studies demonstrate how human steering corrects goal drift and renews stalled exploration. Copanion provides a practical foundation for trustworthy autonomous research, uniting sustained scientific progress with auditable evidence and human agency.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-03 · <a href='https://huggingface.co/papers/2612.04936'>page</a> · <a href='https://arxiv.org/pdf/2612.04936'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>What Transfers to Action: Linking VLM Capabilities to VLA Performance</title>
+      <link>https://huggingface.co/papers/2612.05699</link>
+      <guid isPermaLink="false">arxiv:2612.05699</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Pengyu Yan, Yichen Zhu, Kaixuan Wang, Zecong Tang, Shaojia Xing, Yechi Liu, Haoran Li, Lingyi Meng, … <i>(+6 more)</i></p>
+<p>Robotic manipulation requires generalization across diverse tasks, objects, and scenes. To develop policies that generalize across these settings, researchers have sought to leverage world priors learned by vision-language models (VLMs) during pretraining, giving rise to the vision-language-action (VLA) paradigm. This raises two questions: Does stronger VLM performance correlate with better VLA performance? Do VLM capabilities persist through adaptation to influence action predictions? To answer these questions, we introduce VLM-VLA, a systematic study framework that connects VLM capabilities to downstream VLA performance. It comprises VLM-VLA-Bench, a benchmark for manipulation-relevant VLM capabilities, and VLM-VLA-Analysis, which combines correlation and intervention analyses. We evaluate VLMs&#x27; manipulation-relevant capabilities using our benchmark and train VLA policies with these models as backbones. We find that higher VLM scores can correspond to higher closed-loop success rates, suggesting that benchmark performance can help predict downstream VLA performance. To investigate the underlying mechanism, we use activation patching to show that counterfactual backbone features shift VLA action predictions toward their counterfactual counterparts. Moreover, a simple linear map from VLM channel locations associated with the selected capabilities partially predicts the locations of action-sensitive VLA channels. Together, our findings link VLM capabilities to downstream VLA performance and suggest that these capabilities persist through adaptation to shape action predictions.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-03 · <a href='https://huggingface.co/papers/2612.05699'>page</a> · <a href='https://arxiv.org/pdf/2612.05699'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>VideoPkg: Bringing Code-as-Action to Small Video Agents</title>
+      <link>https://huggingface.co/papers/2612.06392</link>
+      <guid isPermaLink="false">arxiv:2612.06392</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Chengqi Duan, Zhekai Chen, Donglei Yu, Auden, Yueman Feng, Zirun Guo, Weiyang Jin, Ruichuan An, … <i>(+4 more)</i></p>
+<p>Code-as-Action enables video agents to gather evidence and perform computations through executable Python code. Small vision-language models offer faster inference and enable deployment on memory-constrained devices. However, small models often struggle to write reliable Python code for tasks such as extracting video clips and cropping frames, preventing them from obtaining the visual evidence needed for reasoning. We introduce VideoPkg to reduce the burden of writing code for video reasoning. It includes an importable Python package of video processing and perception helpers that agents can call while remaining free to write code beyond the provided functions. We develop the Code-as-Action Video Harness (CAVH) to connect isolated code execution with video and perception services, preserve task state, and return feedback and selected visual observations. Within CAVH, we collect teacher trajectories for video understanding and video deep research, filter them for answer correctness and evidence grounding, and train a 2B video agent through supervised fine-tuning followed by reinforcement learning. Our framework improves the performance of a large pretrained model without additional training, while SFT followed by RL enables a 2B model to outperform its base model on long-video understanding and video deep research. An ablation study over action spaces further shows that the small model learns code-based workflows more effectively with VideoPkg than with Python alone. We release our code, data, and model checkpoints at https://github.com/HKU-MMLab/VideoPkg.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-03 · <a href='https://huggingface.co/papers/2612.06392'>page</a> · <a href='https://arxiv.org/pdf/2612.06392'>pdf</a></p>]]></description>
+    </item>
     <item>
       <title>CoRe: Jointly Learning Contextual Representations for Understanding and Generation</title>
       <link>https://machinelearning.apple.com/research/core-contextual-representations</link>
@@ -2157,128 +2281,6 @@
 <p><b>Authors:</b> Hengyuan Cao, Biao Gong, Guoshan Lu, Qiyuan Zhang, Lin Liu, Yiding Tian, Yilei Jiang, Yuxin Ma, … <i>(+13 more)</i></p>
 <p>In this report, we introduce the Reciprocal World Model (RWM) and present Duo v1, a full-duplex world model that continuously perceives audiovisual inputs while responding to users in real time. The RWM treats intelligence and physical reality as equally fundamental to what constitutes a world. Existing world models largely focus on simulating the latter, leaving reasoning and decision-making as external controls rather than intrinsic parts of the world itself. In RWM, we identify two equally fundamental capabilities: Intent, which provides the cognition underlying world interactions, and Realization, which generates coherent audio-visual behavior. To realize this formulation, Duo v1 introduces three key technical designs: (1) Leveraging autoregressive modeling for continuous interaction reasoning and participation decisions, rather than restricting it to instruction understanding for diffusion models. (2) Constructing chunk-specific conditions and synchronize tokens across Intent and Realization on a unified timeline. Module-specific attention masks enforce causal dependencies both within and across chunks, preventing access to future inputs. (3) Mitigating distribution shift in both modules through dual rollout distillation, training on autoregressively generated Intent tokens and synthesized audiovisual histories from Realization. Both modules continuously perceive real-time audio, video, and text, enabling full-duplex interaction with spontaneous conversations and interruptions. Beyond conversation, users can share real objects, reshape virtual scenes, guide assistants, or play audiovisual games without mouse or keyboard controls. The release of Duo v1 makes our first step, with the next version coming soon. We look forward to broader exploration of this emerging field.</p>
 <p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-11 · <a href='https://huggingface.co/papers/2611.15131'>page</a> · <a href='https://arxiv.org/pdf/2611.15131'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>PhysLoop: Harnessing LLMs&#x27; Physics Awareness for Self-Improving Video Generation Models</title>
-      <link>https://huggingface.co/papers/2611.16748</link>
-      <guid isPermaLink="false">arxiv:2611.16748</guid>
-      <pubDate>Fri, 13 Nov 2026 11:47:17 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Yuxuan Chen, Xiaojie Li, Hao Chen, Juncheng Ma, Kewei Zhang, Zhongjing Du, Guoqiang Wei, Fangfang Wang, … <i>(+7 more)</i></p>
-<p>Video generation models produce visually realistic videos but still struggle with physical dynamics and causal consistency. Learning from generated videos requires fine-grained physical supervision, yet reliable quality judgments, correction pairs, and controlled variations are difficult to obtain. Large language models (LLMs) possess physical knowledge, but struggle to reliably guide video generation models in producing their training videos. We present PhysLoop, a unified harness designed to support physically grounded self-improvement in video generation models. The harness guides and constrains LLMs throughout video generation, selection, and correction, distilling their physical knowledge into physically consistent videos. The framework supports controllable training-data construction and inference-time video repair. By identifying and correcting failures, PhysLoop marks a key milestone toward recursive self-improvement (RSI) in video generation models with limited human intervention. We release 100K videos spanning diverse, realistic indoor and outdoor scenes, along with generation tools and two evaluation datasets: PhysLoop-Gen and PhysLoop-Repair. We evaluate controllable generation and localized repair on these datasets, respectively, and assess physical behavior on the external Physics-IQ Verified benchmark.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-12 · <a href='https://huggingface.co/papers/2611.16748'>page</a> · <a href='https://arxiv.org/pdf/2611.16748'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Incentivizing Self-Learning in Large Language Models via Reinforcement Learning</title>
-      <link>https://huggingface.co/papers/2610.39671</link>
-      <guid isPermaLink="false">arxiv:2610.39671</guid>
-      <pubDate>Fri, 13 Nov 2026 11:47:17 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> ByteDance Seed, Hugging Face Daily Papers, Shanghai AI Lab · <b>Tier-2 senior:</b> CUHK, Georgia Tech, HKUST, NYU, Peking U — (senior)</p>
-<p><b>Authors:</b> Lingkai Kong, Yuzhe Gu, Haiteng Zhao, Zijian Wu, Youqing Fang, Zhouqi Hua, Yanan Sun, Kai Chen, … <i>(+2 more)</i></p>
-<p>Large language models (LLMs) draw on parametric knowledge and retrieval-augmented generation (RAG) to solve knowledge-intensive tasks. Yet problem solving in unfamiliar domains calls for tightly coupled knowledge acquisition and reasoning, beyond factual retrieval and aggregation or learning solely from a preassembled context. We study self-learning -- autonomously retrieving, studying, and applying knowledge from long-form reference materials on the fly. To investigate this capability, we formulate a textbook-based mathematical problem-solving task. LLMs must navigate textbook exposition, learn and apply relevant principles, and construct proofs for exercises, with reference solutions withheld. We introduce a BookNavigator interface to support this human-inspired study process and incentivize self-learning through reinforcement learning (RL) with fine-grained rewards. Experiments show that our method improves performance across in-domain and out-of-domain textbooks and subjects, raising Intern-S2-Preview-35B&#x27;s overall proof accuracy from 51.5% to 79.5% and outperforming RL-trained textbook-free and fixed-retrieval baselines. These gains extend to complex long-context benchmarks involving different task types, with improvements over the base model of 1.7 and 2.3 percentage points on BrowseComp-Plus and CL-bench, respectively. Together, these findings suggest that RL can foster a domain-agnostic self-learning strategy, highlighting the potential of self-learning from long-form corpora to strengthen broader problem-solving capabilities on complex, long-context tasks.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-10-29 · <a href='https://huggingface.co/papers/2610.39671'>page</a> · <a href='https://arxiv.org/pdf/2610.39671'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>On the Design of Hyper-Connections: Simplification, Stability, and Scalability</title>
-      <link>https://huggingface.co/papers/2611.05984</link>
-      <guid isPermaLink="false">arxiv:2611.05984</guid>
-      <pubDate>Fri, 13 Nov 2026 11:47:17 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Xiangdong Zhang, Xiaohan Qin, Sunan Zou, Tuo Dai, Bizhao Shi, Zhuo Xia, Yebin Yang, Yizhou Chen, … <i>(+4 more)</i></p>
-<p>Hyper-Connections (HC) architectures are increasingly adopted in frontier language models, yet their components remain insufficiently understood and introduce non-negligible training overhead. In this work, we systematically study the HC architecture to understand its components and identify simpler, more efficient designs. We find that learned read/write gating without mixing and unconstrained mixing with fixed gates form two effective interaction groups: either alone achieves performance comparable to mHC. We also identify repeated access to the expanded residual state as a major source of training overhead, even without mixing. These findings lead to SimpleHC, which simplifies the architecture by removing residual mixing and simplifies execution through shared memory access, using the resulting additive structure and shared gate inputs. Layer-specific gates share a group-entry state, enabling batched reads and deferred writes; scalar corrections exactly preserve preceding sublayer output contributions. Our analyses support both the retained residual structure and the design of shared memory access. SimpleHC incurs only 2.4% extra end-to-end training time over a vanilla residual baseline at the largest tested scale. It maintains performance comparable to mHC when scaling from 15B to 30B MoE models, exhibits smoother gradient dynamics during standard training, and remains stable under stress. We hope SimpleHC will encourage a broader pursuit of simplicity in foundation model design, making performance gains more accessible and practical at scale.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-04 · <a href='https://huggingface.co/papers/2611.05984'>page</a> · <a href='https://arxiv.org/pdf/2611.05984'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Theoretical Limits of Language Model Alignment</title>
-      <link>https://machinelearning.apple.com/research/theoretical-limits-alignment</link>
-      <guid isPermaLink="false">apple_ml:7ca0fec9fc</guid>
-      <pubDate>Fri, 13 Nov 2026 11:47:17 GMT</pubDate>
-      <category>blog</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Apple ML Research</p>
-<p><b>Authors:</b> Apple ML Research</p>
-<p>Language model (LM) alignment improves model outputs to reflect human preferences while preserving the capabilities of the base model. The most common alignment approaches are (i) reinforcement learning, which maximizes the expected reward under a KL-divergence constraint, and (ii) best-of-NNN alignment, which selects the highest-reward output among NNN independent samples. Despite their widespread use, the fundamental limits of reward improvement under a KL budget remain poorly understood. We characterize the information-theoretic limits of KL-regularized alignment by deriving the maximumâ¦</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <b>arXiv submitted:</b> 2026-11-12 · <a href='https://machinelearning.apple.com/research/theoretical-limits-alignment'>page</a></p>]]></description>
-    </item>
-    <item>
-      <title>Scaling Mathematical Proof Supervision from Structured Textbooks</title>
-      <link>https://huggingface.co/papers/2610.40394</link>
-      <guid isPermaLink="false">arxiv:2610.40394</guid>
-      <pubDate>Thu, 12 Nov 2026 12:01:59 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> ByteDance Seed, Hugging Face Daily Papers, Shanghai AI Lab · <b>Tier-2 senior:</b> CUHK, Georgia Tech, HKUST, NYU, Peking U — (senior)</p>
-<p><b>Authors:</b> Youqing Fang, Zhouqi Hua, Yinhao Tang, Yuzhe Gu, Lingkai Kong, Bin Liu, Weiming Zhang, Kai Chen, … <i>(+3 more)</i></p>
-<p>Mathematical supervision for language models is typically flattened into isolated problem-solution pairs, discarding the curricular organization and evidential structure of the original sources. We introduce TOME-Math (Textbook-Oriented Mathematical Evidence), a large-scale corpus that converts 2,118 textbooks spanning the core areas of university-level mathematics subjects into approximately 380K structured proof-supervision records while preserving chapter order, proposition-proof links, dependency references, and source provenance. Leveraging these structural signals, we explore curriculum learning across multiple mathematical subjects and characterize scaling patterns with supervision volume and source breadth. At full scale, fine-tuning on TOME-Math raises the unweighted mean score across our held-out evaluations and established public benchmarks by 16.7 percentage points over the base model, while exceeding all three public instruction-data baselines evaluated in aggregate. Our findings highlight structured textbooks as both a scalable source of mathematical supervision and an empirical framework for studying the impact of data organization on mathematical reasoning. We will release the corpus to facilitate further research on structured mathematical supervision.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-10-29 · <a href='https://huggingface.co/papers/2610.40394'>page</a> · <a href='https://arxiv.org/pdf/2610.40394'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Embodied First Exam</title>
-      <link>https://huggingface.co/papers/2611.12177</link>
-      <guid isPermaLink="false">arxiv:2611.12177</guid>
-      <pubDate>Thu, 12 Nov 2026 12:01:59 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Google DeepMind, Hugging Face Daily Papers, NVIDIA Research · <b>Tier-2 senior:</b> CMU, MIT, Princeton, Stanford, Tsinghua, U Michigan, U Oxford, U Washington, UC Berkeley — (senior)</p>
-<p><b>Authors:</b> Kangrui Wang, Qineng Wang, Changhe Chen, Pingyue Zhang, Chi Gui, Feishi Wang, Canyu Chen, Wenli Xiao, … <i>(+23 more)</i></p>
-<p>Early successes on agentic robotics point to a potential paradigm shift toward using coding agents to control robots. Existing robotics benchmarks are built around visuomotor policy learning, leaving it open whether coding agents can reliably control diverse robots under physical-world constraints. We therefore introduce the Embodied First Exam, a unified, comprehensive, and agent-native evaluation framework where coding agents can choose their own control approach: direct control, code to control, or train a policy to control. We hope it serves as a first exam for coding agents before they enter the physical world, with 1,156 tasks in 35 suites on 47 robots, including 9 new suites that go beyond pick-and-place to spatial puzzles, dexterous manipulation, multi-robot interaction, dynamic whole-body control, and sim-to-sim engineering. Each task can be run in up to three evaluation settings. The Standard Setting mimics the real world: the agent receives only sensor observations and, by default, cannot reset the environment. Its Realtime variant keeps the environment running while the agent reasons. The Privileged Setting gives the agent access to the full simulator state and unlimited resets, allowing it to search for an oracle solution for training purposes. Success rates in this setting serve as an approximate upper bound. On the 456 core tasks, the strongest of eight agents, GPT-6 Astra in Codex, achieves a success rate of 34% in the Standard Setting, leaving much room for improvement. To see where agents fail, we label the stage at which failed attempts go wrong and compare failures across agents, settings, and stage categories.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-09 · <a href='https://huggingface.co/papers/2611.12177'>page</a> · <a href='https://arxiv.org/pdf/2611.12177'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>SteerDistill: Quantizing LLM Agents via Closed-Loop Teacher Steering</title>
-      <link>https://huggingface.co/papers/2611.13410</link>
-      <guid isPermaLink="false">arxiv:2611.13410</guid>
-      <pubDate>Thu, 12 Nov 2026 12:01:59 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers · <b>Tier-2 senior:</b> Tsinghua — (senior)</p>
-<p><b>Authors:</b> Genming Cui, Xiangyu Li, Zixu Hao, Xin Ding, Yunxin Liu, Ting Cao, Hugging Face Daily Papers (curated)</p>
-<p>Low-bit quantization reduces the inference cost of LLM agents but can compromise task success. Examining failed rollouts, we find that quantized agents overlook task requirements or environmental conditions, producing environment transitions that diverge from successful full-precision references. Correcting these behavioral divergences remains difficult: offline data may miss the student&#x27;s failure contexts, while its own rollouts may provide few correct responses in those contexts. We introduce SteerDistill, a quantization-aware distillation method in which a full-precision teacher guides the student to revise failed responses and iteratively refines its guidance using feedback from student execution. This closed-loop teacher steering produces locally verified behavioral corrections. We internalize these corrections by training the student without guidance to match the steered student&#x27;s predictions at corrected turns and the full-precision teacher&#x27;s at other turns, enabling unassisted inference. Across five agentic benchmarks and three models, SteerDistill exceeds the strongest quantized baseline by 1.67--2.18 points in average score under W4A16 and stays within one point of BF16. On τ^2-Bench, it outperforms QeRL by 1.84 percentage points in success rate using 67% fewer training GPU hours and produces shorter successful trajectories than the quantized baselines.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-10 · <a href='https://huggingface.co/papers/2611.13410'>page</a> · <a href='https://arxiv.org/pdf/2611.13410'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>MACaQ: Fast, Model Agnostic Calibrated Quantization for Low-Precision Weights and Activations</title>
-      <link>https://huggingface.co/papers/2611.10649</link>
-      <guid isPermaLink="false">arxiv:2611.10649</guid>
-      <pubDate>Thu, 12 Nov 2026 12:01:59 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers · <b>Tier-2 senior:</b> ETH Zürich, Harvard — (senior)</p>
-<p><b>Authors:</b> Lorenz K. Muller, Philippe Bich, Chiara Boretti, Hyun-Min Chang, Jiawei Zhuang, Lukas Cavigelli, Hugging Face Daily Papers (curated)</p>
-<p>Weight-activation quantization can reduce the memory and compute cost of neural-network inference, but recent methods often require expensive optimization and architecture-specific propagation of basis transforms across layers. We introduce MACaQ, an MXFP4 W4A4 post-training quantization method that treats every linear layer independently. MACaQ applies a per-channel scale and a block-Hadamard transform online to each layer&#x27;s activations, while absorbing the corresponding inverse transforms into its weights. Retaining these transforms online avoids cross-layer dependencies and enables a simple streaming implementation of the quantization process, in which only one layer must reside in memory at a time. To improve over round-to-nearest quantization, we introduce Flip-Refinement, a Hessian-aware coordinate-descent procedure that greedily moves individual FP4 codes to adjacent representable values. Despite executing the activation transforms at inference time, MACaQ adds only 2.3% end-to-end overhead over pure MXFP4 on Qwen3-32B in vLLM. MACaQ reaches lower perplexity than DuQuant++ and MR-GPTQ, and already matches their best perplexity on Llama-3-8B in 11 times less quantization time. We further apply MACaQ without architecture-specific modifications to an image diffusion model, illustrating the generality of its layer-local design and show quantization of a 122B parameter model in 64 minutes, using only 32.5GB GPU RAM.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-07 · <a href='https://huggingface.co/papers/2611.10649'>page</a> · <a href='https://arxiv.org/pdf/2611.10649'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>FINCOSMOS: An Open-World Evaluation Paradigm for Agents in Finance</title>
-      <link>https://huggingface.co/papers/2611.07464</link>
-      <guid isPermaLink="false">arxiv:2611.07464</guid>
-      <pubDate>Thu, 12 Nov 2026 12:01:59 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers · <b>Tier-2 senior:</b> Tsinghua — (senior)</p>
-<p><b>Authors:</b> Yupeng Cao, Xueqing Peng, Lingfei Qian, Haohang Li, Yangyang Yu, Anke Xu, Wenbo Cao, Yan Wang, … <i>(+10 more)</i></p>
-<p>Language agents increasingly work for users on the open Web, and finance is where trusting them is hardest. The data must come from the Web, the strategy lives in the user&#x27;s head, and correctness depends on time, so an agent can fail silently: a strategy the user never asked for, unverified data, or a backtest that uses the future yields a report as convincing as a correct one. Existing benchmarks close the world somewhere, fixing the task, the data, or the timeline, and thereby remove these failures instead of measuring them. We introduce FINCOSMOS, an open-world evaluation paradigm for agents doing financial work. A simulated user holds a hidden strategy sampled from a compositional grammar and reveals it only when asked. The agent receives no data, so it must acquire data from the Web, build its own backtest under a data cutoff, and deliver verifiable results. Grading needs no reference answer. Programs verify point-in-time correctness and recompute every reported metric, the delivered strategy is checked against the hidden specification, and a run is accepted only when the user is satisfied and none of 15 veto checks fails. Across four coding agents and a model without tools in 150 sessions, no session is accepted: every session that the simulated user signed off fails a program check, and agents raise only 54--64\% of the details they were not told. Human experts attribute 88.33\% of failures to the agents. With FINCOSMOS feedback, an agent with persistent memory learned all ten tasks.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-05 · <a href='https://huggingface.co/papers/2611.07464'>page</a> · <a href='https://arxiv.org/pdf/2611.07464'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Evaluating the Evaluators: Investigating LLM Judges for Personalized Writing Style Assessment</title>
-      <link>https://machinelearning.apple.com/research/evaluating-evaluators-llm-judges</link>
-      <guid isPermaLink="false">apple_ml:0df0bcd411</guid>
-      <pubDate>Thu, 12 Nov 2026 12:01:59 GMT</pubDate>
-      <category>blog</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Apple ML Research</p>
-<p><b>Authors:</b> Apple ML Research</p>
-<p>This paper was accepted at the Can We Trust AI Evaluation? Workshop at NeurIPS 2026.
-We evaluate how good large language model (LLM) judges are for personalized writing tasks. This is important when a userâs preferred writing style is known (e.g., âupbeatâ) and an LLM judge is used to evaluate whether generated text adheres to this preference. We examine how the writing task, the combination of generator and judge LLM, the evaluation objective, and general commonsense and reasoning ability impact LLM judge performance. To this end, we generate text with four LLMs for three long-form writingâ¦</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <b>arXiv submitted:</b> 2026-11-10 · <a href='https://machinelearning.apple.com/research/evaluating-evaluators-llm-judges'>page</a></p>]]></description>
-    </item>
-    <item>
-      <title>On the Importance of Gating: Memorization vs. In-Context Learning in State Space Models</title>
-      <link>https://machinelearning.apple.com/research/gating-memorization-in-context</link>
-      <guid isPermaLink="false">apple_ml:2e8bb88bbb</guid>
-      <pubDate>Thu, 12 Nov 2026 12:01:59 GMT</pubDate>
-      <category>blog</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Apple ML Research</p>
-<p><b>Authors:</b> Apple ML Research</p>
-<p>State Space Models (SSMs) have emerged as a compelling alternative to Transformers, enabling sequence modeling with constant memory and linear compute. Although SSMs exhibit reasonable performance and favorable computational characteristics, they continue to lag behind Transformers on tasks that require in-context learning and precise retrieval, slowing their adoption for large-scale language modeling. In this work, we demonstrate that both the success and failure of SSMs in these domains can be explained by studying the role of the gating mechanism, a prevalent component in modern recurrentâ¦</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <b>arXiv submitted:</b> 2026-11-10 · <a href='https://machinelearning.apple.com/research/gating-memorization-in-context'>page</a></p>]]></description>
     </item>
   </channel>
 </rss>

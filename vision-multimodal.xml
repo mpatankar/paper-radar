@@ -5,8 +5,33 @@
     <atom:link href="https://example.github.io/paper-radar/feeds_out/vision-multimodal.xml" rel="self" type="application/rss+xml" />
     <link>https://example.github.io/paper-radar/feeds_out</link>
     <description>VLMs, diffusion, video gen, 3D, perception.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 12:48:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:32:13 GMT</lastBuildDate>
     <generator>paper-radar 0.1</generator>
+    <item>
+      <title>HyperFlow: Gradient-Free Test-Time Adaptation for Cross-Domain Few-Shot Classification</title>
+      <link>https://arxiv.org/abs/2504.15323</link>
+      <guid isPermaLink="false">arxiv:2504.15323</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.LG</category>
+      <category>cs.AI</category>
+      <category>cs.CV</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> KAIST — Seunghoon Hong, Donggyun Kim</p>
+<p><b>Authors:</b> Donggyun Kim, Chanwoo Kim, Seunghoon Hong</p>
+<p>While test-time fine-tuning is beneficial in cross-domain few-shot classification, the need for multiple backpropagation steps can be prohibitively expensive in resource-constrained environments. We propose HyperFlow, a gradient-free test-time adaptation method that amortizes fine-tuning dynamics into a lightweight conditional drift network. During offline training, which uses standard backpropagation, HyperFlow learns from gradient-based fine-tuning trajectories collected on meta-training tasks. Once trained, it adapts a selected PEFT parameter subspace (e.g., bias or LoRA parameters) for a new task by numerical ODE solving, requiring only forward passes of the drift network and no gradient computation at test time. In experiments on Meta-Dataset and CD-FSL benchmarks, our method improves out-of-domain performance over the direct transfer approach while using only 6-14% of peak memory and about 1% of the FLOPs of standard fine-tuning, positioning HyperFlow as an accuracy-efficiency trade-off between direct transfer and fine-tuning.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.LG, cs.AI, cs.CV · <b>arXiv submitted:</b> 2026-12-04 · <a href='https://arxiv.org/abs/2504.15323'>page</a> · <a href='https://arxiv.org/pdf/2504.15323'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Segment Anything in 2 Bits: Quantization-Aware Training for Promptable Segmentation</title>
+      <link>https://arxiv.org/abs/2506.09782</link>
+      <guid isPermaLink="false">arxiv:2506.09782</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
+      <category>cs.CV</category>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> ETH Zürich — Haotong Qin</p>
+<p><b>Authors:</b> Nicola Farronato, Florian Scheidegger, Mattia Rigotti, Cristiano Malossi, Michele Magno, Haotong Qin</p>
+<p>Segment Anything Models (SAM) are being rapidly adopted in applications such as visual inspection, making efficient deployment without loss of their capabilities increasingly important. To date, however, their quantization has largely been limited to 4 bits or more. We investigate the challenges of breaking through this barrier and compressing SAM to 2 bits, where weights and activaitons take only four values. Our study shows that different SAM generations display opposite types of fragility that a flexible general-purpose quantization method will have to simultaneously address: SAM2&#x27;s compact Hiera encoder is brittle to weight quantization, while SAM3 is dominated by activation outliers. To this end, we introduce QAT-SAM, a quantization-aware training framework built on two design principles. First, weight preprocessing should target what sets the quantizer&#x27;s range: our Adaptive Variance-Reduced Calibration (AVRC) reduces the spread of each layer&#x27;s weights under an explicit output-error budget, and outperforms magnitude-based preprocessing when ranges are set by statistics. Second, at 2 bits, per-channel clipping freedom brings little benefit: our Learnable Statistical Clipping (LSC) derives ranges from momentum-stabilized weight and activation statistics, and learns a single clipping factor per quantizer. Across three SAM2 encoders and SAM3, QAT-SAM outperforms five QAT baselines at W2A4 and W2A2, by up to 5.7 ppt J\&amp;F on video object segmentation and 7.2 ppt mIoU on COCO, while storing encoder weights in 2 bits, $8\times$ fewer than BF16.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV, cs.AI · <b>arXiv submitted:</b> 2026-12-04 · <a href='https://arxiv.org/abs/2506.09782'>page</a> · <a href='https://arxiv.org/pdf/2506.09782'>pdf</a></p>]]></description>
+    </item>
     <item>
       <title>DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models</title>
       <link>https://arxiv.org/abs/2612.03900</link>
@@ -2555,31 +2580,6 @@
 <p><b>Authors:</b> Aditya Chetan, Eric Cai, Peeyush Kushwaha, Bharath Raj Nagoor Kani, Utkarsh Mall, Qianqian Wang, Noah Snavely, Bharath Hariharan</p>
 <p>The emergence of Large Vision-Language Models (LVLMs) has significantly advanced video understanding capabilities. However, existing benchmarks focus predominantly on coarse-grained tasks such as action segmentation, classification, captioning, and retrieval. Furthermore, these benchmarks often rely on entities that can be easily identified verbally, like household objects, animals, human subjects, etc., limiting their applicability to complex, in-the-wild video scenarios. But, many applications such as furniture assembly, cooking, etc., require step-by-step fine-grained spatio-temporal understanding of the video, which is not sufficiently evaluated in current benchmarks. To address this gap, we introduce Flat-Pack Bench, a novel benchmark centered on furniture assembly tasks. Our benchmark evaluates LVLMs on nuanced tasks, including temporal ordering of assembly actions, temporal localization of assembly state, understanding part mating, and tracking, using multiple-choice questions paired with visual prompts highlighting relevant parts as references for fine-grained questions. Our experiments reveal that state-of-the-art LVLMs struggle significantly with fine-grained spatio-temporal reasoning, highlighting their limitations in effectively leveraging temporal information from videos, limited tracking ability, and understanding of spatial interactions like physical contact.</p>
 <p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV, cs.AI, cs.CL · <b>arXiv submitted:</b> 2026-05-20 · <a href='https://arxiv.org/abs/2605.21625'>page</a> · <a href='https://arxiv.org/pdf/2605.21625'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Learning Emergent Modular Representations in Multi-modality Medical Vision Foundation Models</title>
-      <link>https://arxiv.org/abs/2605.21861</link>
-      <guid isPermaLink="false">arxiv:2605.21861</guid>
-      <pubDate>Fri, 22 May 2026 05:23:13 GMT</pubDate>
-      <category>cs.CV</category>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> HKUST, Peking U, U Michigan — Shuo Li</p>
-<p><b>Authors:</b> Yuting He, Chenyu You, Shuo Li</p>
-<p>Multi-modality medical vision (MV) foundation models (FM) are fundamentally challenged by pronounced Non-IID feature statistics across heterogeneous imaging modalities. Monolithic self-supervised optimization on such data induces conflicting gradients, driving representations to collapse toward modality-dominant shortcuts. This work reframes this failure as an imbalance between specialization and coordination in emergent modularity, and proposes Director-Experts (DEX), a modular network that explicitly regulates these dynamics in stacked modules. Each DEX module comprises a pool of experts, dynamically adapted by our image-wise activation strategy, autonomously specializing in modality-dominant statistics, together with a director, updated via our group exponential moving average, which distills multi-expert knowledge into a shared space for semantic integration across modalities, thus driving the emergence of modular representations. We curate a new benchmark, Medical Vision Universe, over 4 million images across 10 modalities, which provides a FM-level pre-training with the broadest coverage of distinct imaging modalities to our DEX. Extensive evaluations on 26 downstream tasks demonstrate improved optimization behavior and transferability, indicating DEX as a principled step toward general-purpose multi-modality medical AI. Our code and dataset will be opened at https://github.com/YutingHe-list/DEX.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV, cs.AI · <b>arXiv submitted:</b> 2026-05-21 · <a href='https://arxiv.org/abs/2605.21861'>page</a> · <a href='https://arxiv.org/pdf/2605.21861'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Two-Stage Multimodal Framework for Emotion Mimicry Intensity Prediction</title>
-      <link>https://arxiv.org/abs/2605.21869</link>
-      <guid isPermaLink="false">arxiv:2605.21869</guid>
-      <pubDate>Fri, 22 May 2026 05:23:13 GMT</pubDate>
-      <category>cs.CV</category>
-      <category>cs.AI</category>
-      <category>cs.HC</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> NUS — Suranga Nanayakkara</p>
-<p><b>Authors:</b> Dinithi Dissanayake, Shaveen Silva, Ovindu Atukorala, Prasanth Sasikumar, Suranga Nanayakkara</p>
-<p>We present our submission to the Hume-ABAW10 Emotional Mimicry Intensity (EMI) Challenge, which aims to predict six continuous emotion intensity dimensions: Admiration, Amusement, Determination, Empathic Pain, Excitement, and Joy, from in-the-wild multimodal video clips. We propose a staged multimodal framework that combines textual, acoustic, and visual representations, with an optional motion branch. Our approach first trains modality-specific encoders independently and then fuses their learned representations through a lightweight regressor with modality dropout and controlled encoder adaptation. Across our submitted systems, the best validation performance is obtained by the text--audio--vision--motion fusion model under the expanded 4:1 split, achieving an average Pearson correlation of 0.4722. Although the motion branch yields only very slight gains, its behavior can be interesting to study. Our team was placed third in the EMI challenge, achieving an average Pearson correlation of 0.57 for the test set. Overall, we provide a practical and reproducible baseline for EMI prediction.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV, cs.AI, cs.HC · <b>arXiv submitted:</b> 2026-05-21 · <a href='https://arxiv.org/abs/2605.21869'>page</a> · <a href='https://arxiv.org/pdf/2605.21869'>pdf</a></p>]]></description>
     </item>
   </channel>
 </rss>
