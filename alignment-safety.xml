@@ -5,8 +5,45 @@
     <atom:link href="https://example.github.io/paper-radar/feeds_out/alignment-safety.xml" rel="self" type="application/rss+xml" />
     <link>https://example.github.io/paper-radar/feeds_out</link>
     <description>RLHF, interpretability, evaluations, red-teaming, model behavior.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 15:05:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:33:32 GMT</lastBuildDate>
     <generator>paper-radar 0.1</generator>
+    <item>
+      <title>Reinforce-Ada: An Adaptive Sampling Framework under Non-linear RL Objectives</title>
+      <link>https://arxiv.org/abs/2510.04996</link>
+      <guid isPermaLink="false">arxiv:2510.04996</guid>
+      <pubDate>Wed, 09 Dec 2026 17:33:32 GMT</pubDate>
+      <category>cs.LG</category>
+      <category>cs.AI</category>
+      <category>cs.CL</category>
+      <category>stat.ML</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Microsoft Research, Tencent AI Lab</p>
+<p><b>Authors:</b> Wei Xiong, Chenlu Ye, Baohao Liao, Hanze Dong, Xinxing Xu, Christof Monz, Jiang Bian, Nan Jiang, … <i>(+1 more)</i></p>
+<p>Reinforcement learning for large language model reasoning often suffers from signal collapse: under uniform small-group sampling, difficult prompts frequently produce uninformative all-fail or all-success groups, causing useful gradients to disappear. We show that this failure is largely a statistical artifact of undersampling rather than an inherent limitation of the model. This suggests that sampling budget should be allocated adaptively across prompts according to their pass rates. We formalize this idea through a family of non-linear RL objectives, which induce difficulty-aware weighting and recover prior log-objective analyses as a special case. Based on this view, we propose Reinforce-Ada, with an estimation-based variant and a model-free sequential variant that adaptively allocate rollouts to recover informative signals. Across multiple models and math reasoning benchmarks, Reinforce-Ada consistently improves over standard GRPO baselines, recovering much of the benefit of large-group training at substantially lower cost. Code is available at https://github.com/RLHFlow/Reinforce-Ada.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.LG, cs.AI, cs.CL, stat.ML · <b>arXiv submitted:</b> 2026-12-08 · <a href='https://arxiv.org/abs/2510.04996'>page</a> · <a href='https://arxiv.org/pdf/2510.04996'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>TAMAS: Benchmarking Adversarial Risks in Multi-Agent LLM Systems</title>
+      <link>https://arxiv.org/abs/2511.05269</link>
+      <guid isPermaLink="false">arxiv:2511.05269</guid>
+      <pubDate>Wed, 09 Dec 2026 17:33:32 GMT</pubDate>
+      <category>cs.MA</category>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Microsoft Research</p>
+<p><b>Authors:</b> Ishan Kavathekar, Hemang Jain, Ameya Rathod, Ponnurangam Kumaraguru, Tanuja Ganu</p>
+<p>Large Language Models (LLMs) have demonstrated strong capabilities as autonomous agents through tool use, planning, and decision-making abilities, leading to their widespread adoption across diverse tasks. As task complexity grows, multi-agent LLM systems are increasingly used to solve problems collaboratively. However, safety and security of these systems remains largely under-explored. Existing benchmarks and datasets predominantly focus on single-agent settings, failing to capture the unique vulnerabilities of multi-agent dynamics and co-ordination. To address this gap, we introduce $\textbf{T}$hreats and $\textbf{A}$ttacks in $\textbf{M}$ulti-$\textbf{A}$gent $\textbf{S}$ystems ($\textbf{TAMAS}$), a benchmark designed to evaluate the robustness and safety of multi-agent LLM systems. TAMAS includes five distinct scenarios comprising 300 adversarial instances across six attack types and 211 tools, along with 100 harmless tasks. We assess system performance across ten backbone LLMs and three agent interaction configurations from Autogen and CrewAI frameworks, highlighting critical challenges and failure modes in current multi-agent deployments. Furthermore, we introduce Effective Robustness Score (ERS) to assess the tradeoff between safety and task effectiveness of these frameworks. Our findings show that multi-agent systems are highly vulnerable to adversarial attacks, underscoring the urgent need for stronger defenses. TAMAS provides a foundation for systematically studying and improving the safety of multi-agent LLM systems. Code and dataset is available at https://github.com/microsoft/TAMAS.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.MA, cs.AI · <b>arXiv submitted:</b> 2026-12-08 · <a href='https://arxiv.org/abs/2511.05269'>page</a> · <a href='https://arxiv.org/pdf/2511.05269'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data</title>
+      <link>https://huggingface.co/papers/2612.09718</link>
+      <guid isPermaLink="false">arxiv:2612.09718</guid>
+      <pubDate>Wed, 09 Dec 2026 17:33:32 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Ruowen Zhao, Rongxu Cui, Jingrui Pang, Zuyan Liu, Jiangfeng Liu, Jiahui Tian, Shuhe Huang, Chengwen Zhang, … <i>(+5 more)</i></p>
+<p>Learning generalist dexterous policies requires large and diverse manipulation data, yet collecting real-robot demonstrations at scale remains expensive and difficult. In contrast, egocentric human demonstrations offer a scalable source of supervision, but are often noisy and suboptimal for dexterous robot learning. To address this issue, we develop an efficient data curation pipeline that transforms raw human data into high-quality dexterous manipulation demonstrations through filtering, retargeting, alignment and hierarchical language annotation. Building on this dataset, we present DexWAM, a general world action model pretrained on over 50K hours of egocentric human data within a unified representation space and fine-tuned for downstream dexterous robot control. We further introduce post-training strategies, including multi-view adaptation, random wrist-view dropout, and training-time RTC, to reduce the observation mismatch and enable smooth real-time execution. Extensive experiments on diverse in-domain and out-of-domain tasks show that DexWAM consistently outperforms strong baselines and generalizes well to unseen scenes. Our results validate the effectiveness of large-scale egocentric human pre-training for learning generalist dexterous robot policies with limited robot supervision.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-06 · <a href='https://huggingface.co/papers/2612.09718'>page</a> · <a href='https://arxiv.org/pdf/2612.09718'>pdf</a></p>]]></description>
+    </item>
     <item>
       <title>VerticalExploit: Will Agents Exploit to Finish the Job?</title>
       <link>https://huggingface.co/papers/2612.08340</link>
@@ -2299,41 +2336,6 @@
 <p><b>Authors:</b> Mingyang Song, Luxin Xu, Haoyu Sun, Minzhou Pan, Yu Cheng, Bo Li, Hugging Face Daily Papers (curated)</p>
 <p>Image guardrails are typically trained and evaluated under a fixed safety policy, implicitly treating safety as an intrinsic property of an image. Real deployments are different: the same image may be allowed in one product, restricted in another, and newly disallowed when a policy boundary changes. We study policy-adaptive image guardrailing, where a model must decide whether an image violates the currently supplied policy and generalize to held-out policy definitions. We introduce PolicyShiftBench, a comprehensive benchmark with 2,000 policy-discriminative instances over 265 images, where each image is paired with 7.55 policy-conditioned prompts on average to test whether models adapt to the active policy rather than relying on image-level safety priors. We then propose PolicyShiftGuard, a compact policy-conditioned guardrail trained with a two-stage training recipe that combines Randomized Policy SFT (RP-SFT) with Boundary-Pair Policy Adaptation (BP-Adapt). BP-Adapt trains matched prompts for the same image and risk category using standard label supervision and a pairwise comparison loss that separates blocking policies from passing policies. Experiments show that existing VLMs and specialized guardrails remain brittle under policy shifts, while PolicyShiftGuard substantially improves policy-sensitive performance. The 7B model achieves SOTA performance of 76.9 Avg. F1 and 72.1 Avg. PSS on PolicyShiftBench, transfers well to UnSafeBench and SafeEditBench, and improves the latency-performance trade-off with a concise output format. Ablations confirm that matched pass/block boundary pairs are essential for stable policy adaptation.</p>
 <p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-07-07 · <a href='https://huggingface.co/papers/2607.05910'>page</a> · <a href='https://arxiv.org/pdf/2607.05910'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Decoupled Alignment for Robust Plug-and-Play Adaptation</title>
-      <link>https://arxiv.org/abs/2406.01514</link>
-      <guid isPermaLink="false">arxiv:2406.01514</guid>
-      <pubDate>Fri, 17 Jul 2026 06:11:31 GMT</pubDate>
-      <category>cs.CL</category>
-      <category>cs.AI</category>
-      <category>cs.CR</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> Peking U, Tsinghua — Han Liu</p>
-<p><b>Authors:</b> Haozheng Luo, Jiahao Yu, Wenxin Zhang, Jialong Li, Chenghao Qiu, Yimin Wang, Eric Hanchen Jiang, Jerry Yao-Chieh Hu, … <i>(+4 more)</i></p>
-<p>We introduce a training-free safety enhancement method for aligning large language models (LLMs) without the need for supervised fine-tuning or reinforcement learning from human feedback. Our main idea is to provide a robust plug-and-play approach to prevent shadow alignment when models are adapted to downstream tasks. Specifically, we leverage knowledge distillation to extract alignment signals from well-aligned LLMs and inject them into shadow-aligned models via model fusion, enabling plug-and-play alignment correction. In our methodology, we employ delta debugging to identify the critical components of knowledge necessary for effective distillation. On the harmful question dataset, our method significantly enhances the average defense success rate by approximately 14.42%, reaching as high as 51.39% across 17 influenced LLMs, without compromising performance. Our code is available at https://github.com/NWULIST/DAPA.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CL, cs.AI, cs.CR · <b>arXiv submitted:</b> 2026-07-15 · <a href='https://arxiv.org/abs/2406.01514'>page</a> · <a href='https://arxiv.org/pdf/2406.01514'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Interactive Proofs for General Distribution Properties</title>
-      <link>https://machinelearning.apple.com/research/interactive-proofs-distribution-properties</link>
-      <guid isPermaLink="false">apple_ml:a3fb695dd3</guid>
-      <pubDate>Fri, 17 Jul 2026 06:11:31 GMT</pubDate>
-      <category>blog</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Apple ML Research</p>
-<p><b>Authors:</b> Apple ML Research</p>
-<p>Suppose Alice has collected a small number of samples from an unknown distribution, and would like to learn about the distribution. Bob, an untrusted data analyst, claims to have run a sophisticated data analysis on the distribution and makes assertions about its properties. When and how is it possible for Alice to efficiently verify Bobâs claims (using fewer resources than would be needed to run the analysis herself)? We construct interactive proof systems for general distribution properties that can be decided by bounded-depth circuits. Taking N to be an upper bound on the distributionâsâ¦</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <b>arXiv submitted:</b> 2026-07-16 · <a href='https://machinelearning.apple.com/research/interactive-proofs-distribution-properties'>page</a></p>]]></description>
-    </item>
-    <item>
-      <title>GPT-Red: Unlocking Self-Improvement for Robustness</title>
-      <link>https://openai.com/index/unlocking-self-improvement-gpt-red/</link>
-      <guid isPermaLink="false">openai:eee8e8ed86</guid>
-      <pubDate>Thu, 16 Jul 2026 06:13:45 GMT</pubDate>
-      <category>blog</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> OpenAI</p>
-<p><b>Authors:</b> OpenAI</p>
-<p>Explore GPT-Red, OpenAI’s automated red teaming system that uses self-play to improve AI safety, alignment, and prompt injection robustness.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <a href='https://openai.com/index/unlocking-self-improvement-gpt-red/'>page</a></p>]]></description>
     </item>
   </channel>
 </rss>
