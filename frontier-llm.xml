@@ -5,8 +5,106 @@
     <atom:link href="https://example.github.io/paper-radar/feeds_out/frontier-llm.xml" rel="self" type="application/rss+xml" />
     <link>https://example.github.io/paper-radar/feeds_out</link>
     <description>New foundation models, scaling, training methods, reasoning advances.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 11:39:59 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:12:49 GMT</lastBuildDate>
     <generator>paper-radar 0.1</generator>
+    <item>
+      <title>COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks</title>
+      <link>https://huggingface.co/papers/2612.27404</link>
+      <guid isPermaLink="false">arxiv:2612.27404</guid>
+      <pubDate>Fri, 18 Dec 2026 11:12:49 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers, NVIDIA Research · <b>Tier-2 senior:</b> ETH Zürich, Georgia Tech, KAIST, MIT, Stanford, Tsinghua — (senior)</p>
+<p><b>Authors:</b> Jin Hyeon Kim, Seonghu Jeon, Hyunkoo Lee, Tongmin Kim, Junsu Kim, MinSeo Kim, Jiwon Kang, Junhyeok Choi, … <i>(+16 more)</i></p>
+<p>Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone in both simulation and the real world. These robot failures do not arise from a single capability bottleneck but rather from the compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which collectively obstruct shared workspaces and require human recovery. Our metrics capture episode completion, team efficiency, human burden, human delayed time, robot contribution, and robot response, providing a comprehensive assessment of collaborative performance.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-16 · <a href='https://huggingface.co/papers/2612.27404'>page</a> · <a href='https://arxiv.org/pdf/2612.27404'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>PEAR-Go: Learning to Use Robots Efficiently</title>
+      <link>https://huggingface.co/papers/2612.29072</link>
+      <guid isPermaLink="false">arxiv:2612.29072</guid>
+      <pubDate>Fri, 18 Dec 2026 11:12:49 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers · <b>Tier-2 senior:</b> NUS — (senior)</p>
+<p><b>Authors:</b> Zigeng Chen, Zhenxiong Tan, Ruonan Yu, Xinchao Wang, Hugging Face Daily Papers (curated)</p>
+<p>Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs. Specifically, Atomic-Task Training addresses the first limitation by splitting demonstrations into short and verifiable tasks. The Thinking Allowance Reward addresses the second by discounting a success only for thinking beyond a per-turn allowance. At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks. On LIBERO, PEAR-Go reduces training costs by over 80% and inference token costs by 78%, while improving success rates from 73.4% to 76.5%. On the zero-shot RoboLab benchmark, it reduces inference token costs by 80% while improving success rates from 20.4% to 26.8%.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-17 · <a href='https://huggingface.co/papers/2612.29072'>page</a> · <a href='https://arxiv.org/pdf/2612.29072'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices</title>
+      <link>https://huggingface.co/papers/2612.29160</link>
+      <guid isPermaLink="false">arxiv:2612.29160</guid>
+      <pubDate>Fri, 18 Dec 2026 11:12:49 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> ByteDance Seed, Hugging Face Daily Papers, NVIDIA Research · <b>Tier-2 senior:</b> CUHK, Peking U, Tsinghua — (senior)</p>
+<p><b>Authors:</b> Zhixuan Liu, Ziyue Xu, Yixing Zhang, Zhuoyu Wu, Yufan Deng, Ruiyang Si, Kewei Zhang, Zhen Dong, … <i>(+3 more)</i></p>
+<p>Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity; Log-Structured Context, which eliminates redundant context processing through incremental cache reuse; and FusedSearch, which consolidates multi-round information retrieval into a single bounded operation, reducing both context overhead and data movement. Notably, ESPA runs a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB of memory, supporting models 2.1times and 16times larger than prior local systems, respectively. It achieves up to 15times faster decoding than oMLX, reduces follow-up time-to-first-token from 3 s to below 0.1 s, and reduces the volume of retrieved text returned to the model by 6.3times. These results show that large-scale personal AI can run locally while users retain control of their data.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-17 · <a href='https://huggingface.co/papers/2612.29160'>page</a> · <a href='https://arxiv.org/pdf/2612.29160'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction</title>
+      <link>https://huggingface.co/papers/2612.29005</link>
+      <guid isPermaLink="false">arxiv:2612.29005</guid>
+      <pubDate>Fri, 18 Dec 2026 11:12:49 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers · <b>Tier-2 senior:</b> NUS, U Edinburgh — Junjie Chen</p>
+<p><b>Authors:</b> Junjie Chen, Yanbin Hao, Pengyu Liu, Meng Wang, Hugging Face Daily Papers (curated)</p>
+<p>In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full dyadic streams. We build DyadKit, a multimodal extraction and query engine for dyadic video, and SubtleLens, a controlled testbed for harness evolution. Across cost-efficient frontier LLMs on held-out dialogues, our study reveals consistent patterns. Unguided agents agree far more with peers than with humans, missing most human shifts. Exposing all multimodal signals without guidance fails to lift attribution over video alone, while motion cues alone still keep most video timing recall. Under controlled evolution, an editor co-evolves concise guidelines and Python tools lifting both discovery and attribution. Frozen harnesses evolved on a single base model transfer zero-shot across held-out families, lifting third-person shifts and hidden private self-reports alike. Evolved workflows unify detector use and visual batching, while broad shift discovery and tight-budget salience ranking remain unresolved open challenges.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-17 · <a href='https://huggingface.co/papers/2612.29005'>page</a> · <a href='https://arxiv.org/pdf/2612.29005'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>RoboForcing: Streaming Action-Conditioned World Models across Embodiments</title>
+      <link>https://huggingface.co/papers/2612.28590</link>
+      <guid isPermaLink="false">arxiv:2612.28590</guid>
+      <pubDate>Fri, 18 Dec 2026 11:12:49 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Runjia Qian, Yunhan Zhou, Fan Wu, Jiaxing Li, Fan Xie, Zile Wang, Guanjie Chen, Kai Zou, … <i>(+16 more)</i></p>
+<p>Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a streaming action-conditioned video world model trained jointly on human and robot interaction videos. We represent both human and robot actions as 2D trajectories by projecting hand and gripper keypoints onto the image plane using per-frame camera poses. We train a mixture-of-experts (MoE) diffusion transformer with 30B total parameters and 2.9B active parameters per token on 7,227 hours of videos. To enable efficient streaming generation, we combine block-causal training with consistency distillation, and further optimize the generator on its own rollouts using a higher-fidelity bidirectional model as the target distribution. We evaluate video prediction across human and robot interactions and measure action controllability on an egocentric human video benchmark. Across 99 held-out cases spanning human and robot interactions, our distilled 4-step generator outperforms its 40-step causal teacher by a median of 0.45 dB in PSNR. On our benchmark for egocentric human video generation, RoboForcing outperforms Cosmos3 Nano and Super, reducing the median hand keypoint error by 67.4% and 69.4%, respectively.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-17 · <a href='https://huggingface.co/papers/2612.28590'>page</a> · <a href='https://arxiv.org/pdf/2612.28590'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?</title>
+      <link>https://huggingface.co/papers/2612.29408</link>
+      <guid isPermaLink="false">arxiv:2612.29408</guid>
+      <pubDate>Fri, 18 Dec 2026 11:12:49 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers · <b>Tier-2 senior:</b> MIT, Weizmann — (senior)</p>
+<p><b>Authors:</b> Hanoona Rasheed, Mohammed Irfan Kurpath, Mohamed Atef Abouelhadid, Ankan Deria, Diaa Addeen Abuhani, Mazen Hany, Jaseel Muhammad, Fadillah Adamsyah Maani, … <i>(+8 more)</i></p>
+<p>Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baseline and reach human references on average, yet rankings depend on the setting: Claude Fable 5.2 leads Independent CV Agent, whereas Gemini 4 Neon performs best in CV Expert, with delegation lifting scores from 68.9 to 69.5 at 59% lower token cost. Although 75% of lower-performing runs select a suitable specialist family, quality hinges on problem formulation, visual representations, spatial decomposition, and adaptation, leaving hidden shifts, noisy labels, and trained multi-model pipelines hard. Models also use direct vision to inspect data, masks, and error overlays to refine pipelines, showing a new role: not replacing dedicated vision models, but autonomously building better ones.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-17 · <a href='https://huggingface.co/papers/2612.29408'>page</a> · <a href='https://arxiv.org/pdf/2612.29408'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models</title>
+      <link>https://huggingface.co/papers/2612.22854</link>
+      <guid isPermaLink="false">arxiv:2612.22854</guid>
+      <pubDate>Fri, 18 Dec 2026 11:12:49 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Changhao Pan, Xueyi Pu, Yifu Chen, Ruiqi Li, Yu Zhang, Tianxiang Li, Chun Wang, Shengpeng Ji, … <i>(+4 more)</i></p>
+<p>Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound? We introduce AudioGram, a benchmark with 618 cases across 12 tasks in speech, general audio, and music. Through a unified text-only interface, LLMs read spectrograms and write executable programs to synthesize sound without additional training or specialized audio models at inference time. Our automated evaluation uses human-verified annotations for understanding and combines specialist audio evaluators with rubric-based judging to separately assess perceptual quality and instruction adherence. Among 23 frontier LLMs, GPT~6.3 Astra leads in both generation and understanding. We observe domain-dependent asymmetries in reading and writing sound. The vast majority of models perform better at speech synthesis than at speech transcription, while the opposite trend emerges in music. These asymmetries reveal a broader capability gap: LLMs exhibit promising acoustic modeling abilities yet struggle to recover semantic content. Further experiments reveal that specialized renderers improve acoustic quality but can compromise content fidelity. Surprisingly, higher-resolution spectrogram images underperform numerical spectrograms, while native audio improves speech perception at the expense of fine-grained acoustic sensitivity. Our findings highlight the need for more general and balanced auditory intelligence in LLMs.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-14 · <a href='https://huggingface.co/papers/2612.22854'>page</a> · <a href='https://arxiv.org/pdf/2612.22854'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+      <link>https://allenai.org/blog/molmo3-vllm</link>
+      <guid isPermaLink="false">ai2:9cc2d2d1eb</guid>
+      <pubDate>Fri, 18 Dec 2026 11:12:49 GMT</pubDate>
+      <category>blog</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Allen Institute for AI</p>
+<p><b>Authors:</b> Allen Institute for AI</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <a href='https://allenai.org/blog/molmo3-vllm'>page</a></p>]]></description>
+    </item>
+    <item>
+      <title>Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation</title>
+      <link>https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</link>
+      <guid isPermaLink="false">apple_ml:0c76e26323</guid>
+      <pubDate>Fri, 18 Dec 2026 11:12:49 GMT</pubDate>
+      <category>blog</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Apple ML Research</p>
+<p><b>Authors:</b> Apple ML Research</p>
+<p>Mixture-of-Experts (MoE) models are increasingly deployed alongside Speculative Decoding (SD) to accelerate inference, but combining the two is challenging. SD improves the inference speed of dense models by verifying groups of tokens in parallel. However, the inference speedup for SD with MoEs depends heavily on the number of tokens being verified. Using more verification tokens results in more experts being transferred from DRAM to the Neural Processing Unit (NPU), which increases the memory transfer cost. This negatively impacts model runtime, as memory transfer is typically the bottleneckâ¦</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <b>arXiv submitted:</b> 2026-12-17 · <a href='https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding'>page</a></p>]]></description>
+    </item>
     <item>
       <title>What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction</title>
       <link>https://huggingface.co/papers/2612.11568</link>
@@ -2170,118 +2268,6 @@
 <p><b>Authors:</b> Muxin Fu, Peike Yu, Guibin Zhang, Wenrui Zhou, Runze Liu, Lang Feng, Fuchao Yang, Feng Chen, … <i>(+8 more)</i></p>
 <p>Spatial intelligence, the ability to reason about 3D space from visual observations, becomes essential as multimodal large language models (MLLMs) move into the physical world. Beyond perceiving each view, it rests on two cornerstones of human cognition: fusing multiple views into one coherent 3D scene and mentally transforming that scene to new viewpoints as reasoning unfolds. Yet our spatial probes reveal that MLLMs largely lack both capabilities, even after spatial fine-tuning. We therefore present S-Mind, which internalizes multi-view geometry within the MLLM through a compact set of spatial tokens. It supervises these tokens to hold the fused 3D scene and re-emits them to re-express this scene from every viewpoint the reasoning adopts. Across four spatial benchmarks, S-Mind improves its Qwen3.5 backbones by up to 22.26 points and surpasses frontier general models such as GPT-6-Astra (+0.45), Kimi-K3.1-Pro (+1.97), and GLM-5.3-Flash (+7.80) in average accuracy. Moreover, the same probes confirm that it acquires both capabilities, reaching fusion and transformation accuracies of 65.11% and 82.17%, against at most 16.02% and 37.28% for the baselines. At inference, S-Mind also runs about 100x faster than a tool-based agent on the same backbone. Instilled through these spatial tokens during training, spatial capability becomes intrinsic to the backbone and persists even when the tokens are withheld, offering a promising path toward spatial intelligence in MLLMs.</p>
 <p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-21 · <a href='https://huggingface.co/papers/2611.28649'>page</a> · <a href='https://arxiv.org/pdf/2611.28649'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>PartAgent: Agentic 3D Part Segmentation via Expert Integration and Closed-Loop Refinement</title>
-      <link>https://huggingface.co/papers/2611.32554</link>
-      <guid isPermaLink="false">arxiv:2611.32554</guid>
-      <pubDate>Wed, 25 Nov 2026 13:47:13 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Yang Cao, Zhe Zhu, Yiheng Zhang, Zhengqiang Zhang, Haoyuan Li, Le Wan, Dan Xu, Hugging Face Daily Papers (curated)</p>
-<p>Segmenting a 3D object into semantically meaningful parts requires joint reasoning about geometric structure and semantic context. Pretrained 3D experts provide spatially grounded region proposals, while 2D experts provide semantic cues for identifying object parts. The challenge is to integrate these complementary capabilities into a framework that can both produce meaningful part segmentations and progressively refine them. We present PartAgent, a training-free agentic framework for 3D part segmentation built upon two complementary modules: (i) Structural-Semantic Expert Integration combines regions predicted by the 3D expert with multiview semantic evidence from the 2D expert through image-to-surface correspondences, constructing compositional part partitions at multiple granularities. (ii) Observation-Driven Closed-Loop Partition Refinement observes the current partition and its supporting evidence to select targeted inspection, evidence repair, composition, or reselection actions. It verifies proposed changes and uses the updated state and action outcomes to guide subsequent decisions. On PartObjaverse-Tiny-WT, PartAgent achieves 68.41 mIoU, outperforming the strongest competing method by 8.53 points. Across 3DCoMPaT200, PartNeXt, PartNetE, and PartObjaverse-Tiny, PartAgent achieves the highest mIoU on each dataset, averaging 69.36 across the four datasets, 7.28 points above the highest mean among competing methods.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-24 · <a href='https://huggingface.co/papers/2611.32554'>page</a> · <a href='https://arxiv.org/pdf/2611.32554'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies</title>
-      <link>https://huggingface.co/papers/2611.33010</link>
-      <guid isPermaLink="false">arxiv:2611.33010</guid>
-      <pubDate>Wed, 25 Nov 2026 13:47:13 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Xuanchen Liu, Hejun Zhang, Boxuan Dong, Ying Wu, Heshuai Li, Wen Gao, Yonghong Tian, Weihao Yu, … <i>(+1 more)</i></p>
-<p>Can a simple mirror expose the limitations of today&#x27;s robotic manipulation policies? Inspired by the mirror self-recognition test in animal cognition, we investigate whether robot policies can reliably manipulate physical objects in scenes containing their reflections. We introduce RoboDojo-Mirror, a benchmark built on RoboDojo that preserves task objectives, success criteria, and policy checkpoints while comparing a mirror-free baseline with single-mirror, dual-mirror, and mirrored-tabletop conditions. Across five policies spanning Vision-Language-Action models, World Action Models, and agentic policies, every mirror condition reduces aggregate success rates: averaged over the three conditions, the drop ranges from 10.8 to 56.7 percentage points across policies, and it reaches 62.5 points on the mirrored tabletop. Because a mirror is also a physical obstacle, we compare it against geometrically matched non-reflective panels; 50--88\% of mirror-specific failures occur without recorded robot--panel contact, so direct collisions alone do not explain the degradation. Trajectory and contact analyses instead reveal recurring behaviors consistent with phantom targeting of reflected objects and spatial mislocalization of real ones. Targeted diagnostics further characterize grasping near reflections, policy-dependent pushing progress, and physical-target interaction under main-camera occlusion. Real-robot experiments with π_{0.5} and FastWAM also show lower overall success rates under the upright-mirror and mirrored-tabletop conditions. These findings reveal a shared vulnerability to reflective environments across diverse robot policies and motivate reflection-aware evaluation of embodied intelligence. Code is available at https://github.com/iPPLab/robodojo-mirror.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-24 · <a href='https://huggingface.co/papers/2611.33010'>page</a> · <a href='https://arxiv.org/pdf/2611.33010'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>GroupChat-Bench: Benchmarking LLM Agents on Long-Term Understanding of Realistic Group Chats</title>
-      <link>https://arxiv.org/abs/2406.13144</link>
-      <guid isPermaLink="false">arxiv:2406.13144</guid>
-      <pubDate>Tue, 24 Nov 2026 14:29:03 GMT</pubDate>
-      <category>cs.CL</category>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Microsoft Research · <b>Tier-2 senior:</b> KAIST — Edward Choi</p>
-<p><b>Authors:</b> Jiho Kim, Jeewon Yang, Woosog Chay, Hyeonji Hwang, Daeun Kyung, Hyunseung Chung, Eunbyeol Cho, Yeonsu Kwon, … <i>(+2 more)</i></p>
-<p>Large language model (LLM) agents are increasingly expected to participate in persistent group communication, yet existing dialogue benchmarks largely focus on short, dyadic, or single-session interactions. We introduce GroupChat-Bench, a benchmark for evaluating long-term understanding in scripted multi-party dialogues that serve as a proxy for group chats. Built from TV show scripts to avoid privacy concerns, each conversation stream spans five consecutive seasons and approximately 1,300 sessions. The benchmark tests whether agents can track participant-specific information, interpersonal relationships, and contextual changes over time. Its question pools combine refined fan-quiz-style questions with template-based questions generated from temporal knowledge graphs. Agents are evaluated as dialogue sessions unfold chronologically, with access only to the conversation history available when each question is posed. To probe the influence of memorized knowledge, GroupChat-Bench includes unanswerable questions and settings with new or swapped character names. We also propose GroupChat-Mem, which combines structured memory with a raw session repository. Experiments reveal limitations in existing memory systems, while GroupChat-Mem provides a stronger baseline. Code and data are available at https://github.com/jwyang21/groupchat_bench/.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CL, cs.AI · <b>arXiv submitted:</b> 2026-11-23 · <a href='https://arxiv.org/abs/2406.13144'>page</a> · <a href='https://arxiv.org/pdf/2406.13144'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>JustLogic: A Comprehensive Benchmark for Evaluating Deductive Reasoning in Large Language Models</title>
-      <link>https://arxiv.org/abs/2501.14851</link>
-      <guid isPermaLink="false">arxiv:2501.14851</guid>
-      <pubDate>Tue, 24 Nov 2026 14:29:03 GMT</pubDate>
-      <category>cs.CL</category>
-      <category>cs.AI</category>
-      <category>cs.LG</category>
-      <category>cs.LO</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> NUS, Peking U, U Edinburgh — Dacheng Tao</p>
-<p><b>Authors:</b> Michael K. Chen, Xikun Zhang, Yao Li, Dacheng Tao</p>
-<p>Logical reasoning is a critical component of Large Language Models (LLMs), and substantial research efforts in recent years have aimed to enhance their deductive reasoning abilities. However, existing deductive reasoning benchmarks suffer from significant constraints that restrict their utility, i.e., the lack of task complexity, the presence of prior knowledge as a confounder, and superficial error analysis. To address these deficiencies, we introduce JustLogic, a synthetically generated benchmark for evaluating deduction in propositional logic. Within this fragment, JustLogic is (i) complex, capable of generating a diverse range of linguistic patterns, vocabulary, and argument structures, (ii) prior knowledge independent, substantially reducing the advantage of models possessing prior knowledge so that questions are answerable from the given premises alone, and (iii) capable of in-depth error analysis on the heterogeneous effects of proof size and argument form on model accuracy. Our experimental results on JustLogic reveal that (i) several state-of-the-art (SOTA) reasoning LLMs score above the human average on JustLogic, although only DeepSeek R1&#x27;s margin is significant on the matched items after correction for multiple comparisons, and (ii) the evaluated non-reasoning models score below the human average. Given the small human study (18 participants, seven questions each), these comparisons are indicative. All code and data are available at https://github.com/michaelchen-lab/JustLogic</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CL, cs.AI, cs.LG, cs.LO · <b>arXiv submitted:</b> 2026-11-23 · <a href='https://arxiv.org/abs/2501.14851'>page</a> · <a href='https://arxiv.org/pdf/2501.14851'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Enhancing Code Consistency in AI Research with Large Language Models and Retrieval-Augmented Generation</title>
-      <link>https://arxiv.org/abs/2502.00611</link>
-      <guid isPermaLink="false">arxiv:2502.00611</guid>
-      <pubDate>Tue, 24 Nov 2026 14:29:03 GMT</pubDate>
-      <category>cs.SE</category>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> NVIDIA Research</p>
-<p><b>Authors:</b> Rajat Keshri, Arun George Zachariah, Michael Boone</p>
-<p>Ensuring that code accurately reflects the algorithms and methods described in research papers is critical for maintaining credibility and fostering trust in AI research. This paper presents a novel system designed to verify code implementations against the algorithms and methodologies outlined in corresponding research papers. Our system employs Retrieval-Augmented Generation to extract relevant details from both the research papers and code bases, followed by a structured comparison using Large Language Models. This approach improves the accuracy and comprehensiveness of code implementation verification while contributing to the transparency, explainability, and reproducibility of AI research. By automating the verification process, our system reduces manual effort, enhances research credibility, and ultimately advances the state of the art in code verification.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.SE, cs.AI · <b>arXiv submitted:</b> 2026-11-23 · <a href='https://arxiv.org/abs/2502.00611'>page</a> · <a href='https://arxiv.org/pdf/2502.00611'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>HierSum: A Global and Local Attention Mechanism for Video Summarization</title>
-      <link>https://arxiv.org/abs/2504.18689</link>
-      <guid isPermaLink="false">arxiv:2504.18689</guid>
-      <pubDate>Tue, 24 Nov 2026 14:29:03 GMT</pubDate>
-      <category>cs.CV</category>
-      <category>cs.AI</category>
-      <category>cs.LG</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Google DeepMind · <b>Tier-2 senior:</b> Georgia Tech — Irfan Essa</p>
-<p><b>Authors:</b> Apoorva Beedu, Irfan Essa</p>
-<p>Video summarization creates an abridged version (i.e., a summary) that provides a quick overview of the video while retaining pertinent information. In this work, we focus on summarizing instructional videos and propose a method for breaking down a video into meaningful segments, each corresponding to essential steps in the video. We propose **HierSum**, a hierarchical approach that integrates fine-grained local cues from subtitles with global contextual information provided by video-level instructions. Our approach utilizes the &quot;most replayed&quot; statistic as a supervisory signal to identify critical segments, thereby improving the effectiveness of the summary. We evaluate on benchmark datasets such as TVSum, BLiSS, Mr.HiSum, and the WikiHow test set, and show that HierSum consistently outperforms existing methods in key metrics such as F1-score and rank correlation. We also curate a new multi-modal dataset using WikiHow and EHow videos, and associated articles containing step-by-step instructions. Through extensive ablation studies, we demonstrate that training on this dataset significantly enhances summarization on the target datasets. The code and dataset will be available at https://github.com/ApoorvaBeedu/HierSum.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV, cs.AI, cs.LG · <b>arXiv submitted:</b> 2026-11-23 · <a href='https://arxiv.org/abs/2504.18689'>page</a> · <a href='https://arxiv.org/pdf/2504.18689'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Let Androids Dream: From Visual Elements to Emergent Implications via Contextual Alignment</title>
-      <link>https://arxiv.org/abs/2505.17019</link>
-      <guid isPermaLink="false">arxiv:2505.17019</guid>
-      <pubDate>Tue, 24 Nov 2026 14:29:03 GMT</pubDate>
-      <category>cs.CV</category>
-      <category>cs.AI</category>
-      <category>cs.CY</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Shanghai AI Lab · <b>Tier-2 senior:</b> CUHK — (senior)</p>
-<p><b>Authors:</b> Chenhao Zhang, Yazhe Niu</p>
-<p>Image metaphor understanding differs from general VQA: the implied meaning is rarely explicit in pixels and instead emerges from the compositional interaction of visual elements together with social intent and culture-specific background. We identify missing context, namely conventions already in a model&#x27;s weights that single-pass inference leaves unused and external facts absent from the weights, as a failure mode of multimodal large language models (MLLMs). We formalize Contextual Alignment as inference over a latent context: selecting background knowledge relevant to the image&#x27;s composition and useful for inferring its implication. We then propose Let Androids Dream (LAD), a training-free framework that operationalizes contextual alignment through test-time computation: (1) Perception extracts compositional visual structure, (2) Search adaptively acquires context from parametric knowledge or web search, and (3) Reasoning aligns compositions with context to derive emergent implications. On the bilingual S100 benchmark, LAD raises the lightweight GPT-4o-mini from 44% to 74% (English) and from 42% to 52% (Chinese) Multiple-Choice Question (MCQ) accuracy, on par with the closed-book GPT-5.4 in English, and from 2.98 to 4.02 and from 3.36 to 3.66 on Open-Style Questions (OSQ). LAD improves all five backbones we test, including the open-source Qwen2.5-VL-7B (+18 MCQ and +1.30 OSQ points in English) and Gemini-3.0-Pro, where it obtains the highest OSQ scores (4.30 and 4.46), and its gains hold on the full II-Bench and CII-Bench. Adding other search tools raises MCQ accuracy in five of six cases but changes OSQ scores by -0.48 to +0.01, whereas LAD&#x27;s search stage improves both, suggesting that how context is acquired matters beyond access to search. LAD with web search also improves MMMU, SeedBench, and MMStar. We open-sourced all code and datasets at https://ming-zch.github.io/lad.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV, cs.AI, cs.CY · <b>arXiv submitted:</b> 2026-11-21 · <a href='https://arxiv.org/abs/2505.17019'>page</a> · <a href='https://arxiv.org/pdf/2505.17019'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Cross-modal RAG: Sub-dimensional Text-to-Image Retrieval-Augmented Generation</title>
-      <link>https://arxiv.org/abs/2505.21956</link>
-      <guid isPermaLink="false">arxiv:2505.21956</guid>
-      <pubDate>Tue, 24 Nov 2026 14:29:03 GMT</pubDate>
-      <category>cs.CV</category>
-      <category>cs.AI</category>
-      <category>cs.CL</category>
-      <category>cs.LG</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> DeepSeek · <b>Tier-2 senior:</b> U Michigan — (senior)</p>
-<p><b>Authors:</b> Mengdan Zhu, Senhao Cheng, Guangji Bai, Yifei Zhang, Liang Zhao</p>
-<p>Text-to-image generation increasingly demands access to domain-specific, fine-grained, and rapidly evolving knowledge that pretrained models cannot fully capture, necessitating the integration of retrieval methods. Existing Retrieval-Augmented Generation (RAG) methods attempt to address this by retrieving globally relevant images, but they fail when no single image contains all desired elements from a complex user query. We propose Cross-modal RAG, a novel framework that decomposes both queries and images into sub-dimensional components, enabling subquery-aware retrieval and generation. Our method introduces a hybrid retrieval strategy, combining a sub-dimensional sparse retriever with a dense retriever, to identify a Pareto-optimal set of images, each contributing complementary aspects of the query. During generation, a multimodal large language model is guided to selectively condition on relevant visual features aligned to specific subqueries for subquery-aware image synthesis. Extensive experiments on MS-COCO, Flickr30K, WikiArt, CUB, and ImageNet-LT demonstrate that Cross-modal RAG significantly outperforms existing baselines in the retrieval and further contributes to generation quality, while maintaining high efficiency.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV, cs.AI, cs.CL, cs.LG · <b>arXiv submitted:</b> 2026-11-23 · <a href='https://arxiv.org/abs/2505.21956'>page</a> · <a href='https://arxiv.org/pdf/2505.21956'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>KG-TRACES: Enhancing Large Language Models with Knowledge Graph-constrained Trajectory Reasoning and Attribution Supervision</title>
-      <link>https://arxiv.org/abs/2506.00783</link>
-      <guid isPermaLink="false">arxiv:2506.00783</guid>
-      <pubDate>Tue, 24 Nov 2026 14:29:03 GMT</pubDate>
-      <category>cs.CL</category>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Shanghai AI Lab</p>
-<p><b>Authors:</b> Rong Wu, Pinlong Cai, Jianbiao Mei, Licheng Wen, Tao Hu, Xuemeng Yang, Daocheng Fu, Botian Shi</p>
-<p>Large language models (LLMs) have made remarkable strides in various natural language processing tasks, but their performance on complex reasoning problems remains hindered by a lack of explainability and trustworthiness. This issue, often manifesting as hallucinations or unattributable reasoning processes, limits their applicability in complex reasoning scenarios. To address this, we propose Knowledge Graph-constrained Trajectory Reasoning Attribution and Chain Explanation Supervision (KG-TRACES), a novel framework that enhances the reasoning ability of LLMs through explicit supervision over reasoning paths and processes. KG-TRACES jointly supervises the model to: (1) predict symbolic relation paths, (2) predict full triple-level reasoning paths, and (3) generate attribution-aware reasoning processes grounded in the reasoning paths. At inference phase, the model adapts to both KG-available and KG-unavailable scenarios, retrieving reasoning paths from a KG when possible or predicting plausible reasoning paths with only intrinsic knowledge when not. This design enables the model to reason in an explainable and source-attributable pattern. Through extensive experiments on complex reasoning tasks, we demonstrate that KG-TRACES significantly outperforms existing SOTA: it improves Hits@1 by 1.6% and F1 by 4.7% on WebQSP, and achieves improvements of 4.8% in Hits@1 and 2.1% in F1 on CWQ. Moreover, we show its transferability to specialized domains such as medicine. By visualizing the intermediate steps of reasoning processes, we further show that the explicit supervision introduced by KG-TRACES leads to more stable and goal-directed reasoning processes, aligning closely with correct answers. Code is available at https://github.com/Edaizi/KG-TRACES.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CL, cs.AI · <b>arXiv submitted:</b> 2026-11-23 · <a href='https://arxiv.org/abs/2506.00783'>page</a> · <a href='https://arxiv.org/pdf/2506.00783'>pdf</a></p>]]></description>
     </item>
   </channel>
 </rss>
