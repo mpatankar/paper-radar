@@ -5,8 +5,50 @@
     <atom:link href="https://example.github.io/paper-radar/feeds_out/frontier-llm.xml" rel="self" type="application/rss+xml" />
     <link>https://example.github.io/paper-radar/feeds_out</link>
     <description>New foundation models, scaling, training methods, reasoning advances.</description>
-    <lastBuildDate>Fri, 25 Dec 2026 11:16:58 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:46:27 GMT</lastBuildDate>
     <generator>paper-radar 0.1</generator>
+    <item>
+      <title>Mid-Harness: Scaling Actions Between Model and Harness for Terminal Agents</title>
+      <link>https://research.nvidia.com/publication/2027-04_mid-harness-scaling-actions-between-model-and-harness-terminal-agents</link>
+      <guid isPermaLink="false">nvidia_research:18e0ab0b15</guid>
+      <pubDate>Sat, 26 Dec 2026 10:46:27 GMT</pubDate>
+      <category>blog</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> NVIDIA Research</p>
+<p><b>Authors:</b> NVIDIA Research</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <a href='https://research.nvidia.com/publication/2027-04_mid-harness-scaling-actions-between-model-and-harness-terminal-agents'>page</a></p>]]></description>
+    </item>
+    <item>
+      <title>EdgeWise: Bringing Long-Horizon Agents to the Edge via Selective Cloud Delegation</title>
+      <link>https://research.nvidia.com/publication/2027-04_edgewise-bringing-long-horizon-agents-edge-selective-cloud-delegation</link>
+      <guid isPermaLink="false">nvidia_research:35b662bec8</guid>
+      <pubDate>Sat, 26 Dec 2026 10:46:27 GMT</pubDate>
+      <category>blog</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> NVIDIA Research</p>
+<p><b>Authors:</b> NVIDIA Research</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <a href='https://research.nvidia.com/publication/2027-04_edgewise-bringing-long-horizon-agents-edge-selective-cloud-delegation'>page</a></p>]]></description>
+    </item>
+    <item>
+      <title>RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
+      <link>https://huggingface.co/papers/2612.41450</link>
+      <guid isPermaLink="false">arxiv:2612.41450</guid>
+      <pubDate>Sat, 26 Dec 2026 10:46:27 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> ByteDance Seed, Google DeepMind, Hugging Face Daily Papers, NVIDIA Research, OpenAI, Tencent AI Lab · <b>Tier-2 senior:</b> CUHK, HKUST, MIT, NUS, Peking U, Stanford, Tsinghua — (senior)</p>
+<p><b>Authors:</b> Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, Hao Zhang, Yiwen Xie, Zhishang Xiang, Junwen Miao, … <i>(+55 more)</i></p>
+<p>Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today&#x27;s agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness&#x27;s held-out score minus the initial harness&#x27;s held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-24 · <a href='https://huggingface.co/papers/2612.41450'>page</a> · <a href='https://arxiv.org/pdf/2612.41450'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Omni-Agent: Harnessing Agents for Any Modality</title>
+      <link>https://huggingface.co/papers/2612.35524</link>
+      <guid isPermaLink="false">arxiv:2612.35524</guid>
+      <pubDate>Sat, 26 Dec 2026 10:46:27 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers · <b>Tier-2 senior:</b> NUS, U Oxford — Hao Fei</p>
+<p><b>Authors:</b> Hao Fei, Mingyang Hao, Tianjie Ju, Bobo Li, Shengqiong Wu, Hugging Face Daily Papers (curated)</p>
+<p>The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed. Its Sense layer attaches perception operators to eleven such forms; they verify on the bytes how a file is decoded and read its content from coarse to fine. Its Mind layer solves each question along independent trajectories and, wherever these disagree, measures the files again. We score perception and answers separately on ten backbones, three GPT models and seven open-weight models from 9B to 552B parameters. Over a tools-only agent, Omni-Agent improves perception on hard tasks by 10.1 points and overall answer accuracy by 8.8 points on average, with gains on every backbone. With GPT-6.2-sol it reaches 98.1% perception accuracy and surpasses Claude Code with Claude Opus 5 by 12.5 points on hard tasks.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-21 · <a href='https://huggingface.co/papers/2612.35524'>page</a> · <a href='https://arxiv.org/pdf/2612.35524'>pdf</a></p>]]></description>
+    </item>
     <item>
       <title>Constraint-Conditioned Policy Optimization for Versatile Safe Reinforcement Learning</title>
       <link>https://arxiv.org/abs/2310.03718</link>
@@ -2237,50 +2279,6 @@
 <p><b>Authors:</b> Addison J. Wu, Ryan Liu, Kerem Oktar, Theodore R. Sumers, Thomas L. Griffiths</p>
 <p>Human communication is motivated: people speak, write, and create content with a particular communicative intent in mind. As a result, information that large language models (LLMs) and AI agents process is inherently framed by humans&#x27; intentions and incentives. People are adept at navigating such nuanced information: we routinely identify benevolent or self-serving motives in order to decide what statements to trust. For LLMs to be effective in the real world, they too must critically evaluate content by factoring in the motivations of the source -- for instance, weighing the credibility of claims made in a sales pitch. In this paper, we undertake a comprehensive study of whether LLMs have this capacity for motivational vigilance. We first employ controlled experiments from cognitive science to verify that LLMs&#x27; behavior is consistent with rational models of learning from motivated testimony, and find they successfully discount information from biased sources in a human-like manner. We then extend our evaluation to sponsored online adverts, a more naturalistic reflection of LLM agents&#x27; information ecosystems. In these settings, we find that LLMs&#x27; inferences do not track the rational models&#x27; predictions nearly as closely -- partly due to additional information that distracts them from vigilance-relevant considerations. However, a simple steering intervention that boosts the salience of intentions and incentives substantially increases the correspondence between LLMs and the rational model. These results suggest that LLMs possess a basic sensitivity to the motivations of others, but generalizing to novel real-world settings will require further improvements to these models.</p>
 <p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CL, cs.AI, cs.LG · <b>arXiv submitted:</b> 2026-11-30 · <a href='https://arxiv.org/abs/2510.19687'>page</a> · <a href='https://arxiv.org/pdf/2510.19687'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>The Harm Audits Can&#x27;t See: How Reward-Model Bias Reaches Users</title>
-      <link>https://arxiv.org/abs/2612.02240</link>
-      <guid isPermaLink="false">arxiv:2612.02240</guid>
-      <pubDate>Thu, 03 Dec 2026 03:21:52 GMT</pubDate>
-      <category>cs.AI</category>
-      <category>cs.CL</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> Peking U, UC Berkeley — Christopher C. Yang</p>
-<p><b>Authors:</b> Xiaoyang Wang, Tianrui Wang, Christopher C. Yang</p>
-<p>Reward models decide which answers language-model users receive, at deployment and through post-training. While fairness audits of reward models compare score levels across groups or accuracy on fixed, synthetically rewritten preference pairs, they do not test whether group differences change the answers each group receives. We propose PickGap, an audit protocol that moves fairness auditing from the scores a reward model assigns to the answers it picks for each group. PickGap compares best-of-N accuracy on the policy&#x27;s own responses to each group&#x27;s version of a question, swapping only the version the reward model reads to attribute the gap to it. We further propose SameSay, a label-free ranking distillation that trains the reward model, on a few hundred pairs, to rank responses to one group&#x27;s version of a question as it ranks them for the other. In a case study of African American Vernacular English (AAVE) on three tasks and five reward models, PickGap shows AAVE speakers receiving worse answers in all 15 settings, including 12 where score audits judge the reward model favorable to AAVE. Across eight reward models, a published dialect audit is uncorrelated with this harm. SameSay improves these answers in 13 of 15 settings, whereas counterfactual data augmentation raises the audit metric without improving them.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI, cs.CL · <b>arXiv submitted:</b> 2026-12-01 · <a href='https://arxiv.org/abs/2612.02240'>page</a> · <a href='https://arxiv.org/pdf/2612.02240'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>BitState: Language Modeling with Binary Parameters and Discrete States</title>
-      <link>https://arxiv.org/abs/2612.01664</link>
-      <guid isPermaLink="false">arxiv:2612.01664</guid>
-      <pubDate>Thu, 03 Dec 2026 03:21:52 GMT</pubDate>
-      <category>cs.LG</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> Tsinghua — Quanming Yao</p>
-<p><b>Authors:</b> Shiguang Wu, Quanming Yao</p>
-<p>How far can a language model be simplified? Low-bit language models reduce storage and computation but retain floating-point scaling or approximations to continuous nonlinearities. Departing from real-valued numerical representations, we treat information bits directly as learned discrete features over finite discrete states. We introduce BitState, an autoregressive finite-state language model whose every learned parameter is strictly 1-bit, built from a binary token codebook, binary transition matrices, and finite discrete memory. This architecture processes sequences in linear time, and its entire forward pass from token lookup to vocabulary scoring executes solely via bitwise logic and integer arithmetic, without floating-point operations or activation functions. Although non-differentiable, BitState is trained end-to-end on the autoregressive objective via straight-through estimation (STE). Across matched storage budgets and datasets, BitState simultaneously achieves the lowest validation loss and estimated arithmetic energy compared with existing baselines, establishing a clear Pareto frontier in predictive quality and computation cost. Mechanistic analyses show that its binary codebook and gated discrete states learn structured lexical representations and selectively retain context in sparse state coordinates.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.LG · <b>arXiv submitted:</b> 2026-12-01 · <a href='https://arxiv.org/abs/2612.01664'>page</a> · <a href='https://arxiv.org/pdf/2612.01664'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>EngineeringGLM-5.4 is now available on Mistral Cloud, on day zero.Mistral Cloud now offers GLM-5.4, Z.ai’s flagship coding and agentic model, featuring advanced reasoning, image input support, and a 1M-token context window.December 2, 2026By Mistral</title>
-      <link>https://mistral.ai/news/glm-5-4/</link>
-      <guid isPermaLink="false">mistral:acaf4ff00d</guid>
-      <pubDate>Thu, 03 Dec 2026 03:21:52 GMT</pubDate>
-      <category>blog</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Mistral AI</p>
-<p><b>Authors:</b> Mistral AI</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <a href='https://mistral.ai/news/glm-5-4/'>page</a></p>]]></description>
-    </item>
-    <item>
-      <title>Freehand: The Bitter Lesson Comes to Agent Harnesses</title>
-      <link>https://huggingface.co/papers/2612.02442</link>
-      <guid isPermaLink="false">arxiv:2612.02442</guid>
-      <pubDate>Thu, 03 Dec 2026 03:21:52 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Bohan Zhuang, … <i>(+3 more)</i></p>
-<p>The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model&#x27;s behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-01 · <a href='https://huggingface.co/papers/2612.02442'>page</a> · <a href='https://arxiv.org/pdf/2612.02442'>pdf</a></p>]]></description>
     </item>
   </channel>
 </rss>
