@@ -5,8 +5,107 @@
     <atom:link href="https://example.github.io/paper-radar/feeds_out/frontier-llm.xml" rel="self" type="application/rss+xml" />
     <link>https://example.github.io/paper-radar/feeds_out</link>
     <description>New foundation models, scaling, training methods, reasoning advances.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 11:54:57 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:29:32 GMT</lastBuildDate>
     <generator>paper-radar 0.1</generator>
+    <item>
+      <title>When Agents Can Rewrite Model Weights</title>
+      <link>https://huggingface.co/papers/2612.44245</link>
+      <guid isPermaLink="false">arxiv:2612.44245</guid>
+      <pubDate>Wed, 30 Dec 2026 11:29:32 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Yutao Sun, Yue Xu, Mingshuai Chen, Tiancheng Zhao, Hugging Face Daily Papers (curated)</p>
+<p>Can an LLM agent improve a model&#x27;s performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated post-answer restarts. This ability emerged only in recent months: an earlier frontier model (GPT-5.6) failed almost completely without gradients. Directly editing a model&#x27;s weights could now offer a third way to steer training, alongside data engineering and algorithm design. The sheer number of weights changing at each step has long put this beyond human reach; agent teams could monitor behaviours, trace failures to specific weights and repair them as the model learns.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-28 · <a href='https://huggingface.co/papers/2612.44245'>page</a> · <a href='https://arxiv.org/pdf/2612.44245'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction</title>
+      <link>https://huggingface.co/papers/2612.45408</link>
+      <guid isPermaLink="false">arxiv:2612.45408</guid>
+      <pubDate>Wed, 30 Dec 2026 11:29:32 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Dianyi Wang, Leheyi De, Shu Yao, Wenhan Wang, Wenhao Fan, Xiangzhao Hao, Xiaotian Yang, Zhiyue Zhao, … <i>(+22 more)</i></p>
+<p>Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based planning with real-time audiovisual generation. At its core, we co-design the Omni Planner and Omni Streaming Renderer around a stateful multimodal reference sequence, a unified control protocol that connects high-level intentions with fine-grained generation while preserving persistent world state across interactions. To make this capability practical for real-time interaction, we transform a bidirectional base model into a few-step, controllable causal omni-streaming renderer shared across seven tasks. Furthermore, to ensure coherent and responsive interactions, we introduce segment-aligned scoring with pre-switch frame context, reducing the seam break rate from 17.5% to 0.6% across 238 multi-turn sessions, and integrate real-time serving and spatial rendering for geometrically consistent spatial streaming interactions. GWM-Elysium-v1 outperforms its bidirectional base model across all five benchmarks, surpasses specialist editors and renderers, and achieves the top ranking on RefVIE-Bench, WorldDraft, and the generalization split of SolarRenderer-Bench, ahead of leading commercial models. These results demonstrate the potential of agent-driven omni-streaming generation as a unified foundation for interactive world modeling, opening up new possibilities for live creation, conversational avatars, spatial exploration, embodied play, and immersive interactive experiences.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-28 · <a href='https://huggingface.co/papers/2612.45408'>page</a> · <a href='https://arxiv.org/pdf/2612.45408'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>YiMu: Direct Your Avatar in Real Time with Versatile Control</title>
+      <link>https://huggingface.co/papers/2612.45409</link>
+      <guid isPermaLink="false">arxiv:2612.45409</guid>
+      <pubDate>Wed, 30 Dec 2026 11:29:32 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Yanghao Wang, Hongrui Wang, Dong Liang, Yiling Kuang, Bowen Dong, Rongjin Guo, Leung Ka Chun, Yunqiao Yang, … <i>(+13 more)</i></p>
+<p>Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a voice reference, and a stream of text instructions, YiMu v1 jointly generates synchronized speech and video. Users can select the avatar&#x27;s timbre, direct its speech and body movements, specify how it interacts with objects, and edit the scene during generation. We adapt the bidirectional MiniMax-H3 backbone to causal autoregressive generation through two stages of teacher forcing, first on general videos and then on avatar videos with time-aligned annotations for speech, actions, and edits. We use causal ODE distillation for few-step generation and apply windowed distribution matching distillation over long rollouts to reduce error accumulation and narrow the gap between training and inference. Experiments on minute-long interactive scenarios demonstrate competitive visual quality, audiovisual synchronization, and instruction following. With parallel execution and low-precision inference, YiMu v1 streams 768p video at 24 fps with a TTFT of 900 ms. We plan to extend the YiMu family to camera- and action-controlled streaming video generation models.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-28 · <a href='https://huggingface.co/papers/2612.45409'>page</a> · <a href='https://arxiv.org/pdf/2612.45409'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement</title>
+      <link>https://huggingface.co/papers/2612.43788</link>
+      <guid isPermaLink="false">arxiv:2612.43788</guid>
+      <pubDate>Wed, 30 Dec 2026 11:29:32 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Ziming Li, Jiatan Huang, Xiaoguang Guo, Xiao-ming Wu, Zehong Wang, Yanfang Ye, Chuxu Zhang, Hugging Face Daily Papers (curated)</p>
+<p>Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose Ruler-SI, a plug-in validation framework that adaptively allocates evaluation budgets based on observed score differences and evaluation noise. Ruler-SI rejects unpromising candidates early and uses a learned gate to stop comparisons when further evaluation is unlikely to change the decision, reserving more budget for closer comparisons. Across four optimizers, four benchmarks, and two backbone models, Ruler-SI reduces evaluation tokens by 35% while achieving test-set gains comparable to those of native validation. At matched budgets, it retains more of the potential performance gains, outperforming fixed-budget evaluation by 21 percentage points and prior statistical tests by at least 31 percentage points. The project page is available at https://zmli6.github.io/project/ruler-si/.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-27 · <a href='https://huggingface.co/papers/2612.43788'>page</a> · <a href='https://arxiv.org/pdf/2612.43788'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services</title>
+      <link>https://huggingface.co/papers/2612.43893</link>
+      <guid isPermaLink="false">arxiv:2612.43893</guid>
+      <pubDate>Wed, 30 Dec 2026 11:29:32 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> NAVER CLOUD HyperCLOVA X Team, Hugging Face Daily Papers (curated)</p>
+<p>We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models. Among open models of a similar class, it scores highest on 10 of 12 Korean and 6 of 10 tool-use benchmarks. We believe an agent on services that people share must keep to the line its operator sets. Our companion benchmark shows that a policy in the prompt is not enough for any of ten models, so we build this control into the running system and its harness: with the facts of a request stated first, HyperCLOVA X OMNI follows the policy in 47.2% of episodes, up from 34.4%. Our harness lets it head a team of workers for industry needs, from long-video summarization to multi-drone search. A compact edge model, HyperCLOVA X OMNI Edge, has the best average among small open models on spatial and embodied perception, and its variant HyperCLOVA X OMNI Edge Decisions returns a decision without writing text, several times faster. We report what scores do not show: (1) using in-context examples has to be trained; (2) long inputs are better searched than read; (3) once a model can ground, grounding scores stop predicting task completion. Our training optimizations are contributed to open-source projects, and twelve of the benchmarks are ours. HyperCLOVA X OMNI will be available in NAVER services and across the businesses of NAVER CLOUD. We hope these lessons help the field build agents that real services can rely on.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-29 · <a href='https://huggingface.co/papers/2612.43893'>page</a> · <a href='https://arxiv.org/pdf/2612.43893'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis</title>
+      <link>https://huggingface.co/papers/2612.45348</link>
+      <guid isPermaLink="false">arxiv:2612.45348</guid>
+      <pubDate>Wed, 30 Dec 2026 11:29:32 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Yunqiao Yang, Yuhao Liu, Jiale Yuan, Rongjin Guo, Dong Liang, Yanghao Wang, Ka Chun Leung, Yiling Kuang, … <i>(+4 more)</i></p>
+<p>In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families. Each program renders a common guide for comparing generators on the same shot. Replay shows which requested actions occur and what the camera captures at sampled times. We assess the final video separately for task satisfaction and fidelity to the guide. Our evaluation covers 12 coding agent configurations and ten video generators. For the six generators that support direct generation, the pipeline with untextured agent-built guides raises the mean task score by 25.17 points out of 100, about two thirds of the gain with reference guides. Generators also reproduce errors in the plans they follow. We change one event in each of ten reference programs while keeping the request fixed. Across four generators, we detect the specified violation in 31 of 40 videos from edited guides and in none of the 40 controls.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-28 · <a href='https://huggingface.co/papers/2612.45348'>page</a> · <a href='https://arxiv.org/pdf/2612.45348'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference</title>
+      <link>https://huggingface.co/papers/2612.45136</link>
+      <guid isPermaLink="false">arxiv:2612.45136</guid>
+      <pubDate>Wed, 30 Dec 2026 11:29:32 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Tianyi Xiong, Chenxi Liu, Chunyuan Deng, Jinfa Huang, Kaiyu Zhang, Xiaofang Wang, Ramani Duraiswami, Xiaoyu Sun, … <i>(+2 more)</i></p>
+<p>Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect and typically rely on post-hoc comparisons of sampled images, which provide limited supervision on specific failure modes. Meanwhile, recent methods that extract rubrics or synthesize negatives through natural language offer no direct check in the visual space. To address these limitations, we introduce Code2Pref, which uses visual code as an interface for constructing multimodal preference data. Building on SVG programs that render directly into images while exposing visual attributes as editable structure, Code2Pref derives executable constraints from a prompt, generates preference pairs through controlled edits of a program or constraint-based ranking of independent samples, and screens the pairs through code and visual checks. The code-level differences further supervise the reward model&#x27;s reasoning during training. Experiments show that code-constructed preferences transfer to general visual domains: (1) as an evaluator, Code2Pref improves the overall accuracy of two VLM backbones across five preference benchmarks, outperforming counterparts trained on human preference data and matching or surpassing leading open-source generative reward models; and (2) as an RL reward, it consistently improves a diffusion model in text-to-image generation.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-28 · <a href='https://huggingface.co/papers/2612.45136'>page</a> · <a href='https://arxiv.org/pdf/2612.45136'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>PixelWorld: Physically Consistent Video Generation with Pixel Programming</title>
+      <link>https://huggingface.co/papers/2612.47147</link>
+      <guid isPermaLink="false">arxiv:2612.47147</guid>
+      <pubDate>Wed, 30 Dec 2026 11:29:32 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers · <b>Tier-2 senior:</b> NUS, Peking U — (senior)</p>
+<p><b>Authors:</b> Siyuan Ma, Ruotian Peng, Yuntian Wang, YuAn Wang, Yu Qi, Wenqian Zhang, Feiyang Liu, Cheng Ye, … <i>(+7 more)</i></p>
+<p>Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes and executes Python code to compute scene dynamics and output raw RGB frames directly, without external physics engines, 3D renderers, or diffusion models. Across 9 benchmarks covering physical video, embodied video, and image tasks, PixelWorld with GPT-6.3-Astra outperforms all compared diffusion and hybrid baselines on primary metrics. Evaluating 14 LLMs on the physical video tasks further shows that multiple LLM backbones broadly surpass existing video generators, while PixelWorld consistently outperforms both Blender and Blender-guided diffusion in controlled comparisons with GPT-6.2-Sol. Notably, PixelWorld can achieve lower generation costs than commercial video APIs, and with GPT-6.3-Astra still outperforms video diffusion baselines even without visual tokens. Our work establishes pixel programming as a simple, general paradigm for physical world modeling with LLMs directly in pixel space.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-29 · <a href='https://huggingface.co/papers/2612.47147'>page</a> · <a href='https://arxiv.org/pdf/2612.47147'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering</title>
+      <link>https://huggingface.co/papers/2612.43752</link>
+      <guid isPermaLink="false">arxiv:2612.43752</guid>
+      <pubDate>Wed, 30 Dec 2026 11:29:32 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Yuzhuo Chen, Xinyu Wang, Huafeng Shi, Haoqin Hong, Jiahang Tu, Yucheng Wang, Shujuan Li, Zhiyuan Song, … <i>(+5 more)</i></p>
+<p>Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded actions as labels. We check that the edit took effect and compare visible robot and object tracks at corresponding times in the source and edited videos. In a human audit, screening reduced the estimated share of action-incompatible videos from 23.9% to 3.3%. With equal numbers of variants per demonstration from the same pool, mean RoboTwin success rose from 29.2% with random selection to 38.3% with screening. Screening also helped under three visual shifts on a real robot. Screened videos outperformed our strongest 2D augmentation on two of four RoboTwin tasks. We release 80,894 video-action pairs across 25 embodiments.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-27 · <a href='https://huggingface.co/papers/2612.43752'>page</a> · <a href='https://arxiv.org/pdf/2612.43752'>pdf</a></p>]]></description>
+    </item>
     <item>
       <title>An MRP Formulation for Supervised Learning: Generalized Temporal Difference Learning Models</title>
       <link>https://arxiv.org/abs/2404.15518</link>
@@ -2180,105 +2279,6 @@
 <p><b>Authors:</b> Apple ML Research</p>
 <p>We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch. Each representation is read for understanding, conditions the other modality, and is the space in which that modality is generated by a continuous flow from Gaussian noise. With 383M parameters trained on CC12M and no pretrained language model, text encoder, or VAE at inference, CoRe matches a same-data contrastive-only baseline in global understanding and reaches COCO-30K FID 10.10, comparable to much larger generators built on pretrainedâ¦</p>
 <p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <b>arXiv submitted:</b> 2026-12-05 · <a href='https://machinelearning.apple.com/research/core-contextual-representations'>page</a></p>]]></description>
-    </item>
-    <item>
-      <title>Measuring model capabilities for pacing the frontier</title>
-      <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
-      <guid isPermaLink="false">anthropic:ed911eca18</guid>
-      <pubDate>Sat, 05 Dec 2026 12:50:48 GMT</pubDate>
-      <category>blog</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Anthropic</p>
-<p><b>Authors:</b> Anthropic</p>
-<p>Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <b>arXiv submitted:</b> 2026-12-04 · <a href='https://www.anthropic.com/research/measuring-capabilities-pacing-frontier'>page</a></p>]]></description>
-    </item>
-    <item>
-      <title>Agentic Geometric Perception</title>
-      <link>https://huggingface.co/papers/2612.06322</link>
-      <guid isPermaLink="false">arxiv:2612.06322</guid>
-      <pubDate>Sat, 05 Dec 2026 12:50:48 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers, NVIDIA Research · <b>Tier-2 senior:</b> CMU, Columbia, KAIST, NYU, Tsinghua — (senior)</p>
-<p><b>Authors:</b> Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su, Bowen Wen, Ryo Hachiuma, Byung-Kwan Lee, Siyi Chen, … <i>(+9 more)</i></p>
-<p>AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-03 · <a href='https://huggingface.co/papers/2612.06322'>page</a> · <a href='https://arxiv.org/pdf/2612.06322'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression</title>
-      <link>https://huggingface.co/papers/2612.05524</link>
-      <guid isPermaLink="false">arxiv:2612.05524</guid>
-      <pubDate>Sat, 05 Dec 2026 12:50:48 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers, NVIDIA Research · <b>Tier-2 senior:</b> CMU, HKUST, MIT, NUS, U Oxford — (senior)</p>
-<p><b>Authors:</b> Yuchao Gu, Guian Fang, Yiren Song, Junyi Wu, Lan Chen, Jingyu Xin, Yuxin Jiang, Guanqi Zhan, … <i>(+11 more)</i></p>
-<p>Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different states. To address these limitations, we introduce AnyFlow 2.0, a single-stage diffusion distillation framework trained with distributional trajectory regression (DTR). The key idea of DTR is that trajectory and distribution supervision complement each other when applied to the same on-policy student states. Specifically, we continuously parameterize the student&#x27;s output trajectory within each large transition and jointly apply trajectory and distribution supervision to the same intermediate states along this trajectory. By narrowing the gap between student and teacher state distributions, DTR enables more accurate teacher velocity feedback and yields more stable generation than pure velocity regression. We further introduce a parameterized fake score to mitigate distribution mixing in standard fake-score estimation, providing more accurate distributional supervision. Experiments demonstrate the benefits of joint supervision in AnyFlow 2.0, which outperforms pure trajectory-based and distribution-based methods as well as prior joint distillation baselines, achieving state-of-the-art data-free distillation across text-to-image, text-to-video, and omnimodal diffusion models ranging from 5.6B to 33B parameters. When extended to autoregressive video diffusion post-training, AnyFlow 2.0 demonstrates superior trajectory initialization in video world models and streaming generative rendering.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-03 · <a href='https://huggingface.co/papers/2612.05524'>page</a> · <a href='https://arxiv.org/pdf/2612.05524'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training</title>
-      <link>https://huggingface.co/papers/2612.05163</link>
-      <guid isPermaLink="false">arxiv:2612.05163</guid>
-      <pubDate>Sat, 05 Dec 2026 12:50:48 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers · <b>Tier-2 senior:</b> Tsinghua — (senior)</p>
-<p><b>Authors:</b> Zhe Hu, Rui Jiang, Ying Chen, Zhifeng Gu, Chunyu Sun, Weizhen Li, Lei Yi, Wenwei Zhang, … <i>(+3 more)</i></p>
-<p>Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning with agentic reinforcement learning guided by verifiable answer rewards. Visual inputs remain fixed during training, but reasoning is interactive: the model executes code, inspects feedback, and revises its computations. The resulting policy transfers to VIGIL and EmbodiedBench without simulator rollouts during post-training. Across 12 visual benchmarks and closed-loop embodied evaluations, EviPilot improves results over the base VLM using the same harness. Trajectory analyses reveal task-dependent tool use, feedback-guided revision, and evidence acquisition from updated observations. Additional RL on VIGIL training tasks further improves performance. These results establish visual-question training as a practical route to learning evidence-use capabilities for embodied execution.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-03 · <a href='https://huggingface.co/papers/2612.05163'>page</a> · <a href='https://arxiv.org/pdf/2612.05163'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents</title>
-      <link>https://huggingface.co/papers/2612.06137</link>
-      <guid isPermaLink="false">arxiv:2612.06137</guid>
-      <pubDate>Sat, 05 Dec 2026 12:50:48 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Tiancheng Zhu, Mingjie Chen, Mingxue Zhang, Tian Gao, Rui Yang, Yuxuan Xi, Chaohui Xu, Shifeng Peng, … <i>(+6 more)</i></p>
-<p>Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts. A State Tracker incrementally summarizes confirmed history into two isolated, verdict-free fields: Task Intent (user goals and restrictions) and Execution Environment (action progress and source-tagged observations), keeping pending tool arguments literal. A question-conditioned Signal Guard reads this state, the pending call, and typed safety questions in one forward pass, scoring all legal answer options in parallel with zero decoded tokens. Deterministic rules combine these signals, letting operators tune blocking strictness or append questions for unseen domains without retraining. Across four offline action-safety benchmarks, PrismGuard reaches up to 91.02% F1 and outperforms baselines by up to 10.60 F1 points on multi-step STAC attacks, while generative state compression cuts false-positive rates (FPR) on every benchmark by up to 22.95 percentage points over fixed truncation. On unseen contextual privacy risks (PrivacyLens), appending three questions to the frozen TS-Bench Guard yields 75.13% F1 at 10.73% FPR, outperforming prompt-adapted baselines by 3.89 to 49.75 F1 points with 57.63 points lower FPR than persistent security memory. In closed-loop deployments with host replanning, the same frozen Guard cuts Qwen3.6 attack success from 36.58% to 8.26% on AgentDojo and 36.36% to 15.19% on AgentDyn, retaining 89.41% AgentDojo benign utility at 138.7 ms mean Guard wait time, 5.2x to 115x faster than baselines.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-03 · <a href='https://huggingface.co/papers/2612.06137'>page</a> · <a href='https://arxiv.org/pdf/2612.06137'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>ABot-World-0.5: Reliable Physical Intelligence via Scaling</title>
-      <link>https://huggingface.co/papers/2612.05986</link>
-      <guid isPermaLink="false">arxiv:2612.05986</guid>
-      <pubDate>Sat, 05 Dec 2026 12:50:48 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Alibaba Qwen / DAMO, Hugging Face Daily Papers, Shanghai AI Lab · <b>Tier-2 senior:</b> CUHK, NUS, Peking U, Tsinghua — Fan Jiang</p>
-<p><b>Authors:</b> Fan Jiang, Zhaoxu Sun, Mengchao Wang, Ziyu Zhu, Chiyu Wang, Yunpeng Zhang, Xue Zheng, Wenlin Liu, … <i>(+24 more)</i></p>
-<p>The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video with Halo-30B for native audiovisual generation, to establish how physical intelligence scales with interaction data and model capacity. Scaling from 150K to 1.2M samples more than doubles physical reliability for both models, lifting previously near-failing dynamics such as gravity into consistent behavior. At 1.2M, data alone brings both models together on local contact, whereas multi-agent reactions and long-term memory plateau at 5B and are unlocked by Halo-30B, which also surpasses Iris-5B&#x27;s 1.2M score with 37.5% less data. Sustaining this scaling requires a closed-loop stack across data, training, and live interaction: PhysTracer curates temporally annotated causal events, EventAlign binds local prompts to audiovisual latents across shared context, and physics-guided recursive self-improvement turns rollout failures into targeted training data. At inference, few-step causal distillation and FantasyDecoder stream Halo at 720p and 24 FPS with synchronized audio, while FantasyEvo refines offline prompt harnesses for single-pass live steering. Together, these advances chart a full-stack path toward Reliable Physical Intelligence in worlds where users can anticipate the effects of every action.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-03 · <a href='https://huggingface.co/papers/2612.05986'>page</a> · <a href='https://arxiv.org/pdf/2612.05986'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning</title>
-      <link>https://huggingface.co/papers/2611.40817</link>
-      <guid isPermaLink="false">arxiv:2611.40817</guid>
-      <pubDate>Sat, 05 Dec 2026 12:50:48 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Qize Yu, Hanzhen Zhang, Yue Chen, Jiarui Lu, Tianxing Chen, Siqiao Huang, Wenxuan Song, Minghua He, … <i>(+11 more)</i></p>
-<p>Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance, geometry, and temporal dynamics explicit, yielding compositional representations that LLMs can directly inspect, reason over, and edit. Existing vision-to-code methods largely emphasize single-pass generation or inference-time refinement, leaving a gap between using visual feedback and learning from it. We introduce CodingDINO, a unified agentic reinforcement learning (RL) framework for learning internal visual representations through code-based reconstruction. Inspired by DINO, our approach uses observation-to-render consistency as a general learning principle across 2D and 3D images and videos. A unified harness executes and renders SVG, HTML, Three.js, Blender, and animation programs, returning visual renders alongside execution diagnostics. Starting from supervised fine-tuning on verified teacher trajectories, multi-turn RL trains the agent to write, render, inspect, and revise code in this harness. Each trajectory is rewarded by execution validity and visual consistency with the target, measured using frozen DINO features and relative depth. Across six image-to-code and video-to-code benchmarks, CodingDINO rivals frontier LLMs such as Opus 5.5 and GPT-6 Astra, ranking first on 10 of 12 headline metrics and in the top three on 10. With no rendering feedback at all, its single-pass variant CodingDINO-Single retains 85.4% of this quality on average. These results position code-based reconstruction as a route to learning reusable internal visual representations, extending DINO&#x27;s representational ambition to language models that reason and act through code.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-11-30 · <a href='https://huggingface.co/papers/2611.40817'>page</a> · <a href='https://arxiv.org/pdf/2611.40817'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Compatible Multimodal Continual Learning Across Model Upgrades</title>
-      <link>https://huggingface.co/papers/2612.05233</link>
-      <guid isPermaLink="false">arxiv:2612.05233</guid>
-      <pubDate>Sat, 05 Dec 2026 12:50:48 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Marco Garosi, Niccolò Biondi, Tatiana Tommasi, Massimiliano Mancini, Elisa Ricci, Hugging Face Daily Papers (curated)</p>
-<p>Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We introduce a new Continual Learning (CL) setting in which the base model is replaced mid-stream without past task data, and learning resumes. A successful upgrade achieves a compatible replacement: retaining acquired skills, improving general abilities over the old system, and outperforming the unadapted new model on prior tasks. Transferring knowledge at replacement time risks propagating the forgetting accumulated by the old model. To address this, we propose CoBe, which captures behavior when each task is learned, before it can be forgotten. After every task, CoBe writes a task bequest of web-retrieved images, generated questions, and model answers, storing no original examples. At replacement, training on bequests requires neither the retired model nor architectural correspondence. Across 72 configurations (three benchmarks, eight model upgrades, three CL methods), CoBe achieves 38 compatible replacements (vs. at most 10 for baselines) and outperforms the old system in 61 cases.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-03 · <a href='https://huggingface.co/papers/2612.05233'>page</a> · <a href='https://arxiv.org/pdf/2612.05233'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine</title>
-      <link>https://huggingface.co/papers/2612.05501</link>
-      <guid isPermaLink="false">arxiv:2612.05501</guid>
-      <pubDate>Sat, 05 Dec 2026 12:50:48 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Merav Keidar, Tzofi Klinghoffer, Tomer Borreda, Or Litany, Hugging Face Daily Papers (curated)</p>
-<p>Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive radar from camera or LiDAR data, so a radar scenario can be specified only through that sensor. In poor visibility, the camera carries too little of the scene to specify a safety-critical event such as a truck braking 50 m ahead, and so does the radar derived from it. We present RadGB, to our knowledge the first generative model of joint camera and radar sequences. The user describes a scene with any combination of 3D object boxes over time, ego trajectory, text, and camera frames, and RadGB generates both sensors from it, keeping the radar tied to the scene even when the camera sees little. Building on a pretrained video diffusion model, we find, strikingly, that video pretraining transfers to radar, which the model never saw, halving the Doppler error compared with random initialization. On MAN TruckScenes, a camera-radar detector trained on real data keeps 70% of its real-data mAP on our scenes in poor visibility, versus 29% on scenes from a cascade of existing video and camera-to-radar generators retrained with the same inputs. On nuScenes, with a different vehicle and radar, a camera-radar detector keeps 84% on our scenes, versus 52%. Added to limited real data, our scenes improve fusion detection by 3.6 mAP, and editing the scene description changes both sensors. Together, these results make it practical to train and test radar perception across scenarios and visibilities, specified directly rather than through a camera.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-03 · <a href='https://huggingface.co/papers/2612.05501'>page</a> · <a href='https://arxiv.org/pdf/2612.05501'>pdf</a></p>]]></description>
     </item>
   </channel>
 </rss>
