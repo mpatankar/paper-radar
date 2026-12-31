@@ -5,8 +5,61 @@
     <atom:link href="https://example.github.io/paper-radar/feeds_out/vision-multimodal.xml" rel="self" type="application/rss+xml" />
     <link>https://example.github.io/paper-radar/feeds_out</link>
     <description>VLMs, diffusion, video gen, 3D, perception.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 11:29:32 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:49:12 GMT</lastBuildDate>
     <generator>paper-radar 0.1</generator>
+    <item>
+      <title>TIGeR: Unifying Text-to-Image Generation and Retrieval with Large Multimodal Models</title>
+      <link>https://arxiv.org/abs/2406.05814</link>
+      <guid isPermaLink="false">arxiv:2406.05814</guid>
+      <pubDate>Thu, 31 Dec 2026 11:49:12 GMT</pubDate>
+      <category>cs.CV</category>
+      <category>cs.AI</category>
+      <category>cs.CL</category>
+      <category>cs.LG</category>
+      <category>cs.MM</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> NUS — Tat-Seng Chua</p>
+<p><b>Authors:</b> Leigang Qu, Haochuan Li, Tan Wang, Wenjie Wang, Yongqi Li, Liqiang Nie, Tat-Seng Chua</p>
+<p>How humans can effectively and efficiently acquire images has always been a perennial question. A classic solution is text-to-image retrieval from an existing database; however, the limited database typically lacks creativity. By contrast, recent breakthroughs in text-to-image generation have made it possible to produce attractive and counterfactual visual content, but it faces challenges in synthesizing knowledge-intensive images. In this work, we rethink the relationship between text-to-image generation and retrieval, proposing a unified framework for both tasks with one single Large Multimodal Model (LMM). Specifically, we first explore the intrinsic discriminative abilities of LMMs and introduce an efficient generative retrieval method for text-to-image retrieval in a training-free manner. Subsequently, we unify generation and retrieval autoregressively and propose an autonomous decision mechanism to choose the best-matched one between generated and retrieved images as the response to the text prompt. To standardize the evaluation of unified text-to-image generation and retrieval, we construct TIGeR-Bench, a benchmark spanning both creative and knowledge-intensive domains. Extensive experiments on TIGeR-Bench and two retrieval benchmarks, i.e., Flickr30K and MS-COCO, demonstrate the superiority of our proposed framework.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV, cs.AI, cs.CL, cs.LG, cs.MM · <b>arXiv submitted:</b> 2026-12-30 · <a href='https://arxiv.org/abs/2406.05814'>page</a> · <a href='https://arxiv.org/pdf/2406.05814'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Identifying and Solving Conditional Image Leakage in Image-to-Video Diffusion Model</title>
+      <link>https://arxiv.org/abs/2406.15735</link>
+      <guid isPermaLink="false">arxiv:2406.15735</guid>
+      <pubDate>Thu, 31 Dec 2026 11:49:12 GMT</pubDate>
+      <category>cs.CV</category>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> Tsinghua — Min Zhao, Jun Zhu</p>
+<p><b>Authors:</b> Min Zhao, Hongzhou Zhu, Chendong Xiang, Kaiwen Zheng, Chongxuan Li, Jun Zhu</p>
+<p>Diffusion models have obtained substantial progress in image-to-video generation. However, in this paper, we find that these models tend to generate videos with less motion than expected. We attribute this to the issue called conditional image leakage, where the image-to-video diffusion models (I2V-DMs) tend to over-rely on the conditional image at large time steps. We further address this challenge from both inference and training aspects. First, we propose to start the generation process from an earlier time step to avoid the unreliable large-time steps of I2V-DMs, as well as an initial noise distribution with optimal analytic expressions (Analytic-Init) by minimizing the KL divergence between it and the actual marginal distribution to bridge the training-inference gap. Second, we design a time-dependent noise distribution (TimeNoise) for the conditional image during training, applying higher noise levels at larger time steps to disrupt it and reduce the model&#x27;s dependency on it. We validate these general strategies on various I2V-DMs on our collected open-domain image benchmark and the UCF101 dataset. Extensive results show that our methods outperform baselines by producing higher motion scores with lower errors while maintaining image alignment and temporal consistency, thereby yielding superior overall performance and enabling more accurate motion control. The project page: https://cond-image-leak.github.io/</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV, cs.AI · <b>arXiv submitted:</b> 2026-12-30 · <a href='https://arxiv.org/abs/2406.15735'>page</a> · <a href='https://arxiv.org/pdf/2406.15735'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>OCRBench v2: An Improved Benchmark for Evaluating Large Multimodal Models on Visual Text Localization and Reasoning</title>
+      <link>https://arxiv.org/abs/2501.00321</link>
+      <guid isPermaLink="false">arxiv:2501.00321</guid>
+      <pubDate>Thu, 31 Dec 2026 11:49:12 GMT</pubDate>
+      <category>cs.CV</category>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> ByteDance Seed, Tencent AI Lab · <b>Tier-2 senior:</b> Peking U — (senior)</p>
+<p><b>Authors:</b> Ling Fu, Zhebin Kuang, Jiajun Song, Mingxin Huang, Biao Yang, Yuzhe Li, Linghao Zhu, Qidi Luo, … <i>(+16 more)</i></p>
+<p>Scoring the Optical Character Recognition (OCR) capabilities of Large Multimodal Models (LMMs) has witnessed growing interest. Existing benchmarks have highlighted the impressive performance of LMMs in text recognition; however, their abilities in certain challenging tasks, such as text localization, handwritten content extraction, and logical reasoning, remain underexplored. To bridge this gap, we introduce OCRBench v2, a large-scale bilingual text-centric benchmark covering 23 tasks across 31 diverse scenarios, with comprehensive task-specific evaluation metrics and 10,000 human-verified question-answering pairs with a high proportion of difficult samples. Moreover, we construct a private test set with 1,500 manually annotated images. The consistent evaluation trends observed across both public and private test sets validate the OCRBench v2&#x27;s reliability. Our initial evaluation of representative LMMs on OCRBench v2 in 2025 revealed that most LMMs score below 50 (100 in total) and suffer from five types of limitations, including less frequently encountered text recognition, fine-grained perception, layout perception, complex element parsing, and logical reasoning. In this updated arXiv version, we further introduce OCRBench v2.2 to keep pace with rapidly advancing frontier LMMs and more accurately evaluate model capabilities across diverse tasks. We retain 3,027 challenging samples through multi-model consensus filtering and human re-verification to mitigate performance saturation and annotation noise, refine task-specific evaluation metrics to reduce formatting-related biases, and provide an updated leaderboard at: https://99franklin.github.io/ocrbench_v2.2</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV, cs.AI · <b>arXiv submitted:</b> 2026-12-30 · <a href='https://arxiv.org/abs/2501.00321'>page</a> · <a href='https://arxiv.org/pdf/2501.00321'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>SpargeAttention: Accurate and Training-free Sparse Attention Accelerating Any Model Inference</title>
+      <link>https://arxiv.org/abs/2502.18137</link>
+      <guid isPermaLink="false">arxiv:2502.18137</guid>
+      <pubDate>Thu, 31 Dec 2026 11:49:12 GMT</pubDate>
+      <category>cs.LG</category>
+      <category>cs.AI</category>
+      <category>cs.CV</category>
+      <category>cs.PF</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> Tsinghua, UC Berkeley — Jintao Zhang</p>
+<p><b>Authors:</b> Jintao Zhang, Chendong Xiang, Haofeng Huang, Jia Wei, Haocheng Xi, Jun Zhu, Jianfei Chen</p>
+<p>An efficient attention implementation is essential for large models due to its quadratic time complexity. Fortunately, attention commonly exhibits sparsity, i.e., many values in the attention map are near zero, allowing for the omission of corresponding computations. Many studies have utilized the sparse pattern to accelerate attention. However, most existing works focus on optimizing attention within specific models by exploiting certain sparse patterns of the attention map. A universal sparse attention that guarantees both the speedup and end-to-end performance of diverse models remains elusive. In this paper, we propose SpargeAttn, a universal sparse and quantized attention for any model. Our method uses a two-stage online filter: in the first stage, we rapidly and accurately predict the attention map, enabling the skip of some matrix multiplications in attention. In the second stage, we design an online softmax-aware filter that incurs no extra overhead and further skips some matrix multiplications. Experiments show that our method significantly accelerates diverse models, including language, image, and video generation, without sacrificing end-to-end metrics. The code is available at https://github.com/thu-ml/SpargeAttn.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.LG, cs.AI, cs.CV, cs.PF · <b>arXiv submitted:</b> 2026-12-30 · <a href='https://arxiv.org/abs/2502.18137'>page</a> · <a href='https://arxiv.org/pdf/2502.18137'>pdf</a></p>]]></description>
+    </item>
     <item>
       <title>Disentangled Multi-modal Learning of Histology and Transcriptomics for Cancer Characterization</title>
       <link>https://arxiv.org/abs/2508.16479</link>
@@ -2535,58 +2588,6 @@
 <p><b>Authors:</b> Xiang Fang, Yuchong Hu, Pan Zhou, Dapeng Oliver Wu</p>
 <p>Multi-view clustering has wide applications in many image processing scenarios. In these scenarios, original image data often contain missing instances and noises, which is ignored by most multi-view clustering methods. However, missing instances may make these methods difficult to use directly and noises will lead to unreliable clustering results. In this paper, we propose a novel Auto-weighted Noisy and Incomplete Multi-view Clustering framework (ANIMC) via a soft auto-weighted strategy and a doubly soft regular regression model. Firstly, by designing adaptive semi-regularized nonnegative matrix factorization (adaptive semi-RNMF), the soft auto-weighted strategy assigns a proper weight to each view and adds a soft boundary to balance the influence of noises and incompleteness. Secondly, by proposingθ-norm, the doubly soft regularized regression model adjusts the sparsity of our model by choosing differentθ. Compared with existing methods, ANIMC has three unique advantages: 1) it is a soft algorithm to adjust our framework in different scenarios, thereby improving its generalization ability; 2) it automatically learns a proper weight for each view, thereby reducing the influence of noises; 3) it performs doubly soft regularized regression that aligns the same instances in different views, thereby decreasing the impact of missing instances. Extensive experimental results demonstrate its superior advantages over other state-of-the-art methods.</p>
 <p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV, cs.LG · <b>arXiv submitted:</b> 2026-05-25 · <a href='https://arxiv.org/abs/2011.10331'>page</a> · <a href='https://arxiv.org/pdf/2011.10331'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>V3H: View Variation and View Heredity for Incomplete Multi-view Clustering</title>
-      <link>https://arxiv.org/abs/2011.11194</link>
-      <guid isPermaLink="false">arxiv:2011.11194</guid>
-      <pubDate>Tue, 26 May 2026 05:21:56 GMT</pubDate>
-      <category>cs.LG</category>
-      <category>cs.CV</category>
-      <category>cs.NE</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> CUHK, Tsinghua — Dapeng Oliver Wu</p>
-<p><b>Authors:</b> Xiang Fang, Yuchong Hu, Pan Zhou, Dapeng Oliver Wu</p>
-<p>Real data often appear in the form of multiple incomplete views. Incomplete multi-view clustering is an effective method to integrate these incomplete views. Previous methods only learn the consistent information between different views and ignore the unique information of each view, which limits their clustering performance and generalizations. To overcome this limitation, we propose a novel View Variation and View Heredity approach (V3H). Inspired by the variation and the heredity in genetics, V3H first decomposes each subspace into a variation matrix for the corresponding view and a heredity matrix for all the views to represent the unique information and the consistent information respectively. Then, by aligning different views based on their cluster indicator matrices, V3H integrates the unique information from different views to improve the clustering performance. Finally, with the help of the adjustable low-rank representation based on the heredity matrix, V3H recovers the underlying true data structure to reduce the influence of the large incompleteness. More importantly, V3H presents possibly the first work to introduce genetics to clustering algorithms for learning simultaneously the consistent information and the unique information from incomplete multi-view data. Extensive experimental results on fifteen benchmark datasets validate its superiority over other state-of-the-arts.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.LG, cs.CV, cs.NE · <b>arXiv submitted:</b> 2026-05-25 · <a href='https://arxiv.org/abs/2011.11194'>page</a> · <a href='https://arxiv.org/pdf/2011.11194'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Visually-Guided Policy Optimization for Multimodal Reasoning</title>
-      <link>https://arxiv.org/abs/2604.09349</link>
-      <guid isPermaLink="false">arxiv:2604.09349</guid>
-      <pubDate>Mon, 25 May 2026 05:34:08 GMT</pubDate>
-      <category>cs.CV</category>
-      <category>cs.AI</category>
-      <category>cs.CL</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Alibaba Qwen / DAMO · <b>Tier-2 senior:</b> Georgia Tech, Tsinghua, UC Berkeley — (senior)</p>
-<p><b>Authors:</b> Zengbin Wang, Feng Xiong, Liang Lin, Xuecai Hu, Yong Wang, Yanlin Wang, Man Zhang, Xiangxiang Chu</p>
-<p>Reinforcement learning with verifiable rewards (RLVR) has significantly advanced the reasoning ability of vision-language models (VLMs). However, the inherent text-dominated nature of VLMs often leads to insufficient visual faithfulness, characterized by sparse attention activation to visual tokens. More importantly, our empirical analysis reveals that temporal visual forgetting along reasoning steps exacerbates this deficiency. To bridge this gap, we propose Visually-Guided Policy Optimization (VGPO), a novel framework to reinforce visual focus during policy optimization. Specifically, VGPO initially introduces a Visual Attention Compensation mechanism that leverages visual similarity to localize and amplify visual cues, while progressively elevating visual expectations in later steps to counteract visual forgetting. Building on this mechanism, we implement a dual-grained advantage re-weighting strategy: the intra-trajectory level highlights tokens exhibiting relatively high visual activation, while the inter-trajectory level prioritizes trajectories demonstrating superior visual accumulation. Extensive experiments demonstrate that VGPO achieves better visual activation and superior performance in mathematical multimodal reasoning and visual-dependent tasks. The code has been released at https://github.com/wzb-bupt/VGPO.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV, cs.AI, cs.CL · <b>arXiv submitted:</b> 2026-05-22 · <a href='https://arxiv.org/abs/2604.09349'>page</a> · <a href='https://arxiv.org/pdf/2604.09349'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>MedExpMem: Adapting Experience Memory for Differential Diagnosis</title>
-      <link>https://arxiv.org/abs/2605.22872</link>
-      <guid isPermaLink="false">arxiv:2605.22872</guid>
-      <pubDate>Mon, 25 May 2026 05:34:08 GMT</pubDate>
-      <category>cs.LG</category>
-      <category>cs.AI</category>
-      <category>cs.CV</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Google DeepMind, Shanghai AI Lab · <b>Tier-2 senior:</b> CUHK, Peking U — Qi Dou</p>
-<p><b>Authors:</b> Qianhan Feng, Zhongzhen Huang, Yakun Zhu, Yannian Gu, Winnie Chiu Wing Chu, Xiaofan Zhang, Qi Dou</p>
-<p>Experienced physicians develop diagnostic expertise through clinical practice, acquiring not only disease knowledge but also the ability to differentiate confusable conditions. Current medical vision-language models (VLMs) lack this capability -- their parameters encode static knowledge that does not evolve across diagnostic encounters. We propose MedExpMem, an experience memory framework enabling VLM-based diagnostic agents to accumulate differential diagnosis expertise. Unlike retrieval-augmented generation, which retrieves encyclopedic disease descriptions, MedExpMem memorizes discriminative experience derived from the agent&#x27;s own diagnostic failures and organizes them as pairwise differential notes encoding key discriminators, actionable decision rules and reasoning error patterns. The framework adopts a two-phase construction process mirroring physician learning: initial practice exposes knowledge gaps, and reflective re-diagnosis refines understanding. When encountering new cases, the agent retrieves experience memory to guide differential reasoning. We evaluate MedExpMem on a radiology benchmark spanning 11 subspecialties. Results demonstrate consistent accuracy improvements, maximum 7.0%, across diverse models and scales. Analytical experiments validate experience quality and robustness, demonstrating MedExpMem as a competitive method addresses medical adaptation needs beyond the reach of parameteric learning.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.LG, cs.AI, cs.CV · <b>arXiv submitted:</b> 2026-05-20 · <a href='https://arxiv.org/abs/2605.22872'>page</a> · <a href='https://arxiv.org/pdf/2605.22872'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Seeing without Looking: Do Vision-Language Benchmarks Really Test Vision?</title>
-      <link>https://arxiv.org/abs/2605.22903</link>
-      <guid isPermaLink="false">arxiv:2605.22903</guid>
-      <pubDate>Mon, 25 May 2026 05:34:08 GMT</pubDate>
-      <category>cs.CV</category>
-      <category>cs.AI</category>
-      <category>cs.CL</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> CUHK — Jiawei Zhou</p>
-<p><b>Authors:</b> Zixuan Lan, Luzhe Sun, Matthew R. Walter, Jiawei Zhou</p>
-<p>Benchmark accuracy is often implicitly assumed to reflect grounded visual understanding in vision-language models (VLMs), yet it remains unclear to what extent such scores truly reflect reliance on visual evidence. Motivated by a surprising observation that removing a substantial fraction of image tokens only degrades model performance very slightly on a widely used hallucination benchmark, we systematically investigate this mismatch in a set of open-source VLMs. Our analysis spans multiple levels of granularity, spanning global visual degradation, localized occlusion, question reformulation, answer-space expansion, and decision-level analyses beyond standard accuracy. We further complement these behavioral results with a layer-wise analysis of vision-token geometry. Throughout the experiments, we find that although VLMs do incorporate visual input, their predictions are less sensitive to the loss of fine-grained visual evidence that standard accuracy should have suggested. Even when the final prediction remains unchanged, the model&#x27;s internal support for the correct answer may already be weakened. We further complement a representation-level analysis, which shows increasing similarity among visual tokens in deeper layers, providing a possible explanation for our findings. Together, these results suggest that current benchmarks are not sufficient to reliably evaluate fine-grained visual grounding in VLMs.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV, cs.AI, cs.CL · <b>arXiv submitted:</b> 2026-05-21 · <a href='https://arxiv.org/abs/2605.22903'>page</a> · <a href='https://arxiv.org/pdf/2605.22903'>pdf</a></p>]]></description>
     </item>
   </channel>
 </rss>
