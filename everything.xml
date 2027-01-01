@@ -5,8 +5,178 @@
     <atom:link href="https://example.github.io/paper-radar/feeds_out/everything.xml" rel="self" type="application/rss+xml" />
     <link>https://example.github.io/paper-radar/feeds_out</link>
     <description>Every accepted paper. Firehose.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 11:49:12 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:02:05 GMT</lastBuildDate>
     <generator>paper-radar 0.1</generator>
+    <item>
+      <title>TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables</title>
+      <link>https://arxiv.org/abs/2402.19072</link>
+      <guid isPermaLink="false">arxiv:2402.19072</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.LG</category>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> NUS, Tsinghua — Yuxuan Wang, Mingsheng Long</p>
+<p><b>Authors:</b> Yuxuan Wang, Haixu Wu, Jiaxiang Dong, Guo Qin, Haoran Zhang, Yong Liu, Yunzhong Qiu, Jianmin Wang, … <i>(+1 more)</i></p>
+<p>Deep models have demonstrated remarkable performance in time series forecasting. However, due to the partially-observed nature of real-world applications, solely focusing on the target of interest, so-called endogenous variables, is usually insufficient to guarantee accurate forecasting. Notably, a system is often recorded into multiple variables, where the exogenous variables can provide valuable external information for endogenous variables. Thus, unlike well-established multivariate or univariate forecasting paradigms that either treat all the variables equally or ignore exogenous information, this paper focuses on a more practical setting: time series forecasting with exogenous variables. We propose a novel approach, TimeXer, to ingest external information to enhance the forecasting of endogenous variables. With deftly designed embedding layers, TimeXer empowers the canonical Transformer with the ability to reconcile endogenous and exogenous information, where patch-wise self-attention and variate-wise cross-attention are used simultaneously. Moreover, global endogenous tokens are learned to effectively bridge the causal information underlying exogenous series into endogenous temporal patches. Experimentally, TimeXer achieves consistent state-of-the-art performance on twelve real-world forecasting benchmarks and exhibits notable generality and scalability. Code is available at this repository: https://github.com/thuml/TimeXer.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.LG, cs.AI · <b>arXiv submitted:</b> 2026-12-31 · <a href='https://arxiv.org/abs/2402.19072'>page</a> · <a href='https://arxiv.org/pdf/2402.19072'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Soft Preference Optimization: Aligning Language Models to Expert Distributions</title>
+      <link>https://arxiv.org/abs/2405.00747</link>
+      <guid isPermaLink="false">arxiv:2405.00747</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.LG</category>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Google DeepMind</p>
+<p><b>Authors:</b> Arsalan Sharifnassab, Saber Salehkaleybar, Dale Schuurmans</p>
+<p>Preference optimization methods such as DPO often yield aligned models that are overly deterministic, reducing output diversity and increasing the risk of mode collapse. This can limit downstream applications that benefit from multiple plausible outputs, such as reasoning and search. We propose Soft Preference Optimization (SPO), a reward-model-free algorithm that controls entropy of the aligned model through a &quot;softness&quot; parameter. SPO minimizes a preference-based loss together with a global KL regularization term, which helps prevent unwanted distribution shifts outside the preference dataset. While the method does not rely on any reward model assumption, we provide theoretical guarantees that under a Bradley-Terry assumption, it converges to a softmax distribution over the expert rewards. We present the methodology, theoretical analysis, and comparative advantages in alignment precision and output diversity.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.LG, cs.AI · <b>arXiv submitted:</b> 2026-12-31 · <a href='https://arxiv.org/abs/2405.00747'>page</a> · <a href='https://arxiv.org/pdf/2405.00747'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>HLM-Cite: Hybrid Language Model Workflow for Text-based Scientific Citation Prediction</title>
+      <link>https://arxiv.org/abs/2410.09112</link>
+      <guid isPermaLink="false">arxiv:2410.09112</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.DL</category>
+      <category>cs.AI</category>
+      <category>cs.CL</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> Tsinghua — Yong Li</p>
+<p><b>Authors:</b> Qianyue Hao, Jingyang Fan, Fengli Xu, Jian Yuan, Yong Li</p>
+<p>Citation networks are critical in modern science, and predicting which previous papers (candidates) will a new paper (query) cite is a critical problem. However, the roles of a paper&#x27;s citations vary significantly, ranging from foundational knowledge basis to superficial contexts. Distinguishing these roles requires a deeper understanding of the logical relationships among papers, beyond simple edges in citation networks. The emergence of LLMs with textual reasoning capabilities offers new possibilities for discerning these relationships, but there are two major challenges. First, in practice, a new paper may select its citations from gigantic existing papers, where the texts exceed the context length of LLMs. Second, logical relationships between papers are implicit, and directly prompting an LLM to predict citations may result in surface-level textual similarities rather than the deeper logical reasoning. In this paper, we introduce the novel concept of core citation, which identifies the critical references that go beyond superficial mentions. Thereby, we elevate the citation prediction task from a simple binary classification to distinguishing core citations from both superficial citations and non-citations. To address this, we propose $\textbf{HLM-Cite}$, a $\textbf{H}$ybrid $\textbf{L}$anguage $\textbf{M}$odel workflow for citation prediction, which combines embedding and generative LMs. We design a curriculum finetune procedure to adapt a pretrained text embedding model to coarsely retrieve high-likelihood core citations from vast candidates and then design an LLM agentic workflow to rank the retrieved papers through one-shot reasoning, revealing the implicit relationships among papers. With the pipeline, we can scale the candidate sets to 100K papers. We evaluate HLM-Cite across 19 scientific fields, demonstrating a 17.6% performance improvement comparing SOTA methods.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.DL, cs.AI, cs.CL · <b>arXiv submitted:</b> 2026-12-31 · <a href='https://arxiv.org/abs/2410.09112'>page</a> · <a href='https://arxiv.org/pdf/2410.09112'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Diffusion Self-Distillation for Zero-Shot Customized Image Generation</title>
+      <link>https://arxiv.org/abs/2411.18616</link>
+      <guid isPermaLink="false">arxiv:2411.18616</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.CV</category>
+      <category>cs.AI</category>
+      <category>cs.GR</category>
+      <category>cs.LG</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> Stanford — Gordon Wetzstein</p>
+<p><b>Authors:</b> Shengqu Cai, Eric Chan, Yunzhi Zhang, Leonidas Guibas, Jiajun Wu, Gordon Wetzstein</p>
+<p>Text-to-image diffusion models produce impressive results but are frustrating tools for artists who desire fine-grained control. For example, a common use case is to create images of a specific instance in novel contexts, i.e., &quot;identity-preserving generation&quot;. This setting, along with many other tasks (e.g., relighting), is a natural fit for image+text-conditional generative models. However, there is insufficient high-quality paired data to train such a model directly. We propose Diffusion Self-Distillation, a method for using a pre-trained text-to-image model to generate its own dataset for text-conditioned image-to-image tasks. We first leverage a text-to-image diffusion model&#x27;s in-context generation ability to create grids of images and curate a large paired dataset with the help of a Visual-Language Model. We then fine-tune the text-to-image model into a text+image-to-image model using the curated paired dataset. We demonstrate that Diffusion Self-Distillation outperforms existing zero-shot methods and is competitive with per-instance tuning techniques on a wide range of identity-preservation generation tasks, without requiring test-time optimization.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV, cs.AI, cs.GR, cs.LG · <b>arXiv submitted:</b> 2026-12-31 · <a href='https://arxiv.org/abs/2411.18616'>page</a> · <a href='https://arxiv.org/pdf/2411.18616'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>VideoGen-of-Thought: Step-by-step generating multi-shot video with minimal manual intervention</title>
+      <link>https://arxiv.org/abs/2412.02259</link>
+      <guid isPermaLink="false">arxiv:2412.02259</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.CV</category>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Alibaba Qwen / DAMO, NVIDIA Research, Shanghai AI Lab · <b>Tier-2 senior:</b> CMU, Georgia Tech, HKUST, NUS, NYU, Peking U — (senior)</p>
+<p><b>Authors:</b> Mingzhe Zheng, Yongqi Xu, Haojian Huang, Xuran Ma, Yexin Liu, Wenjie Shu, Yatian Pang, Feilong Tang, … <i>(+3 more)</i></p>
+<p>Current video generation models excel at short clips but fail to produce cohesive multi-shot narratives due to disjointed visual dynamics and fractured storylines. Existing solutions either rely on extensive manual scripting/editing or prioritize single-shot fidelity over cross-scene continuity, limiting their practicality for movie-like content. We introduce VideoGen-of-Thought (VGoT), a step-by-step framework that automates multi-shot video synthesis from a single sentence by systematically addressing three core challenges: (1) Narrative fragmentation: Existing methods lack structured storytelling. We propose dynamic storyline modeling, which turns the user prompt into concise shot drafts and then expands them into detailed specifications across five domains (character dynamics, background continuity, relationship evolution, camera movements, and HDR lighting) with self-validation to ensure logical progress. (2) Visual inconsistency: previous approaches struggle to maintain consistent appearance across shots. Our identity-aware cross-shot propagation builds identity-preserving portrait (IPP) tokens that keep character identity while allowing controlled trait changes (expressions, aging) required by the story. (3) Transition artifacts: Abrupt shot changes disrupt immersion. Our adjacent latent transition mechanisms implement boundary-aware reset strategies that process adjacent shots&#x27; features at transition points, enabling seamless visual flow while preserving narrative continuity. Combined in a training-free pipeline, VGoT surpasses strong baselines by 20.4\% in within-shot face consistency and 17.4\% in style consistency, while requiring 10x fewer manual adjustments. VGoT bridges the gap between raw visual synthesis and director-level storytelling for automated multi-shot video generation.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV, cs.AI · <b>arXiv submitted:</b> 2026-12-31 · <a href='https://arxiv.org/abs/2412.02259'>page</a> · <a href='https://arxiv.org/pdf/2412.02259'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Grams: Gradient Descent with Adaptive Momentum Scaling</title>
+      <link>https://arxiv.org/abs/2412.17107</link>
+      <guid isPermaLink="false">arxiv:2412.17107</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.LG</category>
+      <category>cs.AI</category>
+      <category>cs.DS</category>
+      <category>math.OC</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> UC Berkeley — Zhao Song</p>
+<p><b>Authors:</b> Yang Cao, Xiaoyu Li, Zhao Song</p>
+<p>When the momentum of an adaptive optimizer and the current gradient disagree in sign on a coordinate, Adam follows the momentum uphill and Cautious optimizers stop moving. We study a third option, Gradient Descent with Adaptive Momentum Scaling (Grams), which takes the direction of each coordinate from the current gradient and its magnitude from the Adam update. We show that Grams is normalized steepest descent in the geometry of the Adam magnitudes: among all updates that move every coordinate by at most as much as Adam, it maximizes the first-order decrease of the loss, in discrete and in continuous time. From a common state, one step of Grams reaches a lower loss than one step of Cautious Adam, which in turn beats Adam, whenever the step size is below an explicit threshold proportional to the conflict between momentum and gradient; the constant is unimprovable, and no such ordering holds for whole trajectories. A momentum-tracking Lyapunov function yields $O(1/T)$ stationarity without bounded gradients, linear convergence under the Polyak-Łojasiewicz condition, and summable total conflict; we also prove $O(1/\sqrt{T})$ and $O(\log T/T)$ rates with horizon-dependent step sizes. With stochastic gradients, Grams converges up to a residual of order $σ^2$ for small step sizes, and we show that this order cannot be improved. In single runs, Grams attains lower validation perplexity than Adam, Lion, and their Cautious variants after 1,000 steps of Llama pre-training and the highest accuracy in a 10-epoch CIFAR-10 run, outperforms Adam and Cautious Adam in full fine-tuning, and matches Adam in parameter-efficient fine-tuning. Code: https://github.com/Gunale0926/Grams</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.LG, cs.AI, cs.DS, math.OC · <b>arXiv submitted:</b> 2026-12-31 · <a href='https://arxiv.org/abs/2412.17107'>page</a> · <a href='https://arxiv.org/pdf/2412.17107'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>StableToolBench-MirrorAPI: Modeling Tool Environments as Mirrors of 7,000+ Real-World APIs</title>
+      <link>https://arxiv.org/abs/2503.20527</link>
+      <guid isPermaLink="false">arxiv:2503.20527</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.CL</category>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Google DeepMind · <b>Tier-2 senior:</b> Tsinghua, U Toronto — (senior)</p>
+<p><b>Authors:</b> Zhicheng Guo, Sijie Cheng, Yuchen Niu, Hao Wang, Sicheng Zhou, Wenbing Huang, Yang Liu</p>
+<p>The rapid advancement of large language models (LLMs) has spurred significant interest in tool learning, where LLMs are augmented with external tools to tackle complex tasks. However, existing tool environments face challenges in balancing stability, scalability, and realness, particularly for benchmarking purposes. To address this problem, we propose MirrorAPI, a novel framework that trains specialized LLMs to accurately simulate real API responses, effectively acting as &quot;mirrors&quot; to tool environments. Using a comprehensive dataset of request-response pairs from 7,000+ APIs, we employ supervised fine-tuning and chain-of-thought reasoning to enhance simulation fidelity. MirrorAPI achieves superior accuracy and stability compared to state-of-the-art methods, as demonstrated by its performance on the newly constructed MirrorAPI-Bench and its integration into StableToolBench.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CL, cs.AI · <b>arXiv submitted:</b> 2026-12-31 · <a href='https://arxiv.org/abs/2503.20527'>page</a> · <a href='https://arxiv.org/pdf/2503.20527'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Inference-Time Scaling for Generalist Reward Modeling</title>
+      <link>https://arxiv.org/abs/2504.02495</link>
+      <guid isPermaLink="false">arxiv:2504.02495</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.CL</category>
+      <category>cs.AI</category>
+      <category>cs.LG</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> DeepSeek · <b>Tier-2 senior:</b> Tsinghua — (senior)</p>
+<p><b>Authors:</b> Zijun Liu, Peiyi Wang, Runxin Xu, Shirong Ma, Chong Ruan, Peng Li, Yang Liu, Yu Wu</p>
+<p>Reinforcement learning (RL) has been widely adopted in post-training for large language models (LLMs) at scale. Recently, the incentivization of reasoning capabilities in LLMs from RL indicates that $\textit{proper learning methods could enable effective inference-time scalability}$. A key challenge of RL is to obtain accurate reward signals for LLMs in various domains beyond verifiable questions or artificial rules. In this work, we investigate how to improve reward modeling (RM) with more inference compute for general queries, i.e. the $\textbf{inference-time scalability of generalist RM}$, and further, how to improve the effectiveness of performance-compute scaling with proper learning methods. For the RM approach, we adopt pointwise generative reward modeling (GRM) to enable flexibility for different input types and potential for inference-time scaling. For the learning method, we propose Self-Principled Critique Tuning (SPCT) to foster scalable reward generation behaviors in GRMs through online RL, to generate principles adaptively and critiques accurately, resulting in $\textbf{DeepSeek-GRM}$ models. Furthermore, for effective inference-time scaling, we use parallel sampling to expand compute usage, and introduce a meta RM to guide voting process for better scaling performance. Empirically, we show that SPCT significantly improves the quality and scalability of GRMs, outperforming existing methods and models in various RM benchmarks without severe biases, and could achieve better performance compared to training-time scaling. DeepSeek-GRM still meets challenges in some tasks, which we believe can be addressed by future efforts in generalist reward systems. The models are released at Hugging Face and ModelScope.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CL, cs.AI, cs.LG · <b>arXiv submitted:</b> 2026-12-31 · <a href='https://arxiv.org/abs/2504.02495'>page</a> · <a href='https://arxiv.org/pdf/2504.02495'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms</title>
+      <link>https://arxiv.org/abs/2612.51061</link>
+      <guid isPermaLink="false">arxiv:2612.51061</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> U Toronto — Jimmy Ba</p>
+<p><b>Authors:</b> Lunjun Zhang, Jimmy Ba</p>
+<p>Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. How can a physics simulator, which expresses such laws in code, learn from data as well? We show that a physics simulator can be evolved by minimizing next-frame prediction error on real-world robot videos, with agent swarms in place of gradient descent. The agents reconstruct a 3D world from past frames, unroll the robot&#x27;s next actions, and rewrite the simulator&#x27;s source code, physics included. After nearly 10,000 agent hours, the evolved simulator and its real-to-sim codebase significantly outperform Cosmos 3 Super (64B) on a held-out validation set, in pixel metrics and AI judge preference. The agents built new solvers for physics beyond MuJoCo and Newton, and the simulator outperforms both on the validation set and 16 of 20 published lab experiments. Finally, across 40 robot tasks in our evolved simulator, including humanoid whole-body control, frontier LLMs can already outperform vision-language-action (VLA) and world-action models (WAM) in model-free control, and by even more in model-based control. From pixels to physics to control, next-frame prediction can evolve a mechanistic world model that science can verify and robots can use. Website: https://www.cs.toronto.edu/~lunjun/evolving-physics-simulators/</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-31 · <a href='https://arxiv.org/abs/2612.51061'>page</a> · <a href='https://arxiv.org/pdf/2612.51061'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Exceptions to Exceptions: How Deep Must a Rule Be Read?</title>
+      <link>https://arxiv.org/abs/2604.23585</link>
+      <guid isPermaLink="false">arxiv:2604.23585</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.CL</category>
+      <category>cs.IR</category>
+      <category>cs.LG</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> CUHK — Siu Ming Yiu</p>
+<p><b>Authors:</b> Betty Guo, Jacob Wu, William Wu, Felicity Zhao, Chris Wu, Ian Liu, Liam Ning, Siu Ming Yiu</p>
+<p>Laws can contain exceptions to exceptions. A provision applies exactly when its condition is met and none of its exceptions applies. A reader follows the exceptions from a rule down to some depth and judges those reached last by their conditions alone. How much must be read if conditions are met independently at random? Let the provisions form a finite tree below the rule. Fix a maximal number of exceptions per provision, at least two, and a maximal probability of a condition, below one. We show that, below a critical value of this probability, the chance of a wrong answer has a bound, common to all such texts, that decreases exponentially with depth. Above it, at every depth some such texts are read wrongly with at least a fixed positive probability. The critical value is known from games on random trees for regular texts, in which every condition has the maximal probability and every provision above the last level has the maximal number of exceptions. Below it, a reader who goes level by level and skips what is settled looks up the exceptions to a bounded number of provisions on average. If each exception is settled completely before the next is opened, this mean grows exponentially with the number of levels in regular texts for some probabilities below it.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CL, cs.IR, cs.LG · <b>arXiv submitted:</b> 2026-12-31 · <a href='https://arxiv.org/abs/2604.23585'>page</a> · <a href='https://arxiv.org/pdf/2604.23585'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models</title>
+      <link>https://huggingface.co/papers/2612.51192</link>
+      <guid isPermaLink="false">arxiv:2612.51192</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Junyu Zhang, Mingtong Zhang, Runpei Dong, Xialin He, Edison Zhu, Yuchen Zhou, Saurabh Gupta, C. Karen Liu, … <i>(+4 more)</i></p>
+<p>We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts. These selected videos are then incorporated into test-time finetuning, without requiring additional action demonstrations or physical interactions. Extensive experiments in simulation and real-world Franka manipulation demonstrate that DreamOne substantially improves generalization to unseen tasks while preserving existing capabilities, with further gains from iterative self-improvement. We further show that video-only training exhibits favorable scaling behavior and enables efficient adaptation without action labels, suggesting a promising direction for training general multimodal models beyond WAMs.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-31 · <a href='https://huggingface.co/papers/2612.51192'>page</a> · <a href='https://arxiv.org/pdf/2612.51192'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?</title>
+      <link>https://huggingface.co/papers/2612.45939</link>
+      <guid isPermaLink="false">arxiv:2612.45939</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Xiaoyang Chen, Zefeng He, Xinyu Zhang, Yunkai Chai, Dehong Zheng, Jingyi Yang, Tong Zhu, Yafu Li, … <i>(+3 more)</i></p>
+<p>Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse. Although recent looped LLMs report higher accuracy alongside shorter Chain-of-Thought (CoT) responses, prior studies do not isolate the effect of parameter reuse, leaving open whether parameter reuse itself yields these gains. Across six open-weight models under an identical long-CoT SFT setup, we test this directly by comparing weight-tied (Shared) pretrained looped models against their untied (Expanded) counterparts, alongside Vanilla, Shared-loop, and untied (Growth) variants on standard backbones. Our analysis observes no accuracy gain or CoT reduction from parameter reuse alone: when per-token computation is strictly matched, untied models outperform Shared in accuracy across all comparison pairs, produce shorter overall responses, and match or exceed its shortening on matched EOS-terminated common-correct traces. Contrary to the common intuition that parameter reuse itself shortens CoT, our results indicate that these accuracy gains and length reductions are driven by the compute scaling that typically accompanies looping. Further analysis of the shortened outputs shows that compute scaling reduces average CoT length primarily as a byproduct of accuracy gains, as long incorrect attempts flip into shorter correct solutions, while also yielding a smaller reduction on matched common-correct traces. Overall, parameter reuse itself yields no observed benefit beyond saving memory; rather, looping serves as a memory-efficient mechanism that delivers higher accuracy and shorter CoT through compute scaling.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-29 · <a href='https://huggingface.co/papers/2612.45939'>page</a> · <a href='https://arxiv.org/pdf/2612.45939'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Learning Motion Correspondence for Generative Line-Art Inbetweening</title>
+      <link>https://huggingface.co/papers/2612.47616</link>
+      <guid isPermaLink="false">arxiv:2612.47616</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Yinhan Zhang, Xuyi Yang, Haoran Mo, Yue Ma, Zeyu Wang, Anyi Rao, Hugging Face Daily Papers (curated)</p>
+<p>Generating intermediate frames from keyframes can reduce the manual workload of hand-drawn animation, but it requires preserving clean lines during the transition to support downstream applications. Sparse line structures make reliable endpoint correspondence challenging, and even correctly matched endpoints leave the motion trajectories. We present SketchInbetween, a generative line-art inbetweening framework that uses the video synthesis objective to train its sparse point trajectory predictor, helping preserve fine strokes and contour continuity across intermediate frames. An endpoint-constrained trajectory predictor separates point matching from trajectory shape, using aligned shape supervision and a shared latent variable to produce multiple plausible motions. To reduce the cost of dense spatiotemporal attention while retaining interactions between corresponding regions across frames, we introduce motion sparse attention, which uses the same trajectories to prioritize motion-linked block pairs within a fixed attention budget. On our synthetic benchmark, SketchInbetween reduces Chamfer Distance by 61% relative to the next-best method and achieves the highest camera consistency. It also reduces attention calculation by 50% without lowering the quality on the ML240 benchmark.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-30 · <a href='https://huggingface.co/papers/2612.47616'>page</a> · <a href='https://arxiv.org/pdf/2612.47616'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?</title>
+      <link>https://huggingface.co/papers/2612.44359</link>
+      <guid isPermaLink="false">arxiv:2612.44359</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Xuanwang Zhang, Yuteng Han, Xinyu Liu, Junze Zhu, Kaiyuan Peng, Yumeng Zhang, Kunze Meng, Yanquan Chen, … <i>(+6 more)</i></p>
+<p>Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench, the first execution-based benchmark for evaluating whether LLMs can reconstruct real-world live applications from scratch through black-box interaction. webProgramBench requires agents to actively explore a live reference application and reconstruct its behavior in a deployable implementation, without access to its source code. To evaluate task performance, we introduce a novel cross-layer protocol that jointly verifies interface, service, and persistence behavior, preventing frontend-only mocks from passing. The benchmark comprises 40 real-world applications spanning six domains, with reference implementations totaling 18,510,582 lines of code. To scale this evaluation, our fully automated pipeline generates 14,302 verified executable tests with 526,229 assertions. Our experiments across five leading LLMs show that frontier LLMs remain far from complete real-world application reconstruction. None of the five models reaches the 95% test pass rate required for near-complete reconstruction on any application. Together, these results establish webProgramBench as a rigorous benchmark for measuring LLM capabilities in autonomous, closed-loop software engineering.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-29 · <a href='https://huggingface.co/papers/2612.44359'>page</a> · <a href='https://arxiv.org/pdf/2612.44359'>pdf</a></p>]]></description>
+    </item>
     <item>
       <title>TIGeR: Unifying Text-to-Image Generation and Retrieval with Large Multimodal Models</title>
       <link>https://arxiv.org/abs/2406.05814</link>
@@ -2122,181 +2292,6 @@
 <p><b>Authors:</b> Tianle Niu, Junjie Chen, Yuhang Han, Qinming Zhou, Delin Mao, Haocong He, Xi Fang, Qingyan Wei, … <i>(+9 more)</i></p>
 <p>We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training. For supervised fine-tuning, failure-guided synthesis creates evidence-grounded instructions for problem types identified from development-set errors. Accepted synthetic examples are combined with original instructions before joint selection using the same curation procedure. Rank-based mixture optimisation then adapts MergeMix&#x27;s model-merging proxy to select proportions for the retained data using within-benchmark ranks. For reinforcement learning, we introduce Visual Evidence-Calibrated Reinforcement Learning (VEC-RL), which applies Outcome-Conditioned Visual Credit (OVC) to redistribute sequence-level advantages across tokens. Across 22 benchmarks, InnovatorVL-v2 achieves average scores of 80.18, 59.71, and 61.56 in general, scientific, and spatial understanding, respectively, leading all compared baselines in every category. Relative to Qwen3.5-9B, InnovatorVL-v2 improves general and scientific averages by 3.32 and 17.70 points, respectively, and outperforms it on 21 of the 22 benchmarks.</p>
 <p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-14 · <a href='https://huggingface.co/papers/2612.21257'>page</a> · <a href='https://arxiv.org/pdf/2612.21257'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation</title>
-      <link>https://huggingface.co/papers/2612.24800</link>
-      <guid isPermaLink="false">arxiv:2612.24800</guid>
-      <pubDate>Wed, 16 Dec 2026 15:01:18 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Guangran Cheng, Youqing Fang, Xincong Hu, Lingkai Kong, Xintian Shen, Hanyu Sun, Yanan Sun, Yinhao Tang, … <i>(+6 more)</i></p>
-<p>Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present  1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to prevent leakage and gaming. Specifically, Sage Atlas shifts evaluation from fixed tests to dynamic item banks, from single benchmarks to capability matrices, and from white-box exposure to black-box isolation, backed by causal consistency checks, fixed anchors, and versioned archival. On the execution side,  turns diagnostics into iterative updates via experiment-tree memory, strict data gates, and cross-round skill distillation. Applied to a 35B-parameter MoE model (3B active), Sage-Evolve-35B-A3B outperforms multi-generation baselines, with gains transferring strongly to public benchmarks---reaching 97.8 on RULER 128K, 95.8 on MRCR v2 256K, and 84.2 on IFBench.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-15 · <a href='https://huggingface.co/papers/2612.24800'>page</a> · <a href='https://arxiv.org/pdf/2612.24800'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation</title>
-      <link>https://huggingface.co/papers/2612.13532</link>
-      <guid isPermaLink="false">arxiv:2612.13532</guid>
-      <pubDate>Wed, 16 Dec 2026 15:01:18 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Moyang Liu, Chen Gao, Yuhang Zheng, Yujie Zang, Qingda Hu, Yupeng Zheng, Yizhou Hong, Zhiwei Yang, … <i>(+4 more)</i></p>
-<p>We introduce TouchAtlas, a large-scale vision-tactile-language-action dataset of 32,081 multimodal trajectories across 105 tasks and 26 contact behaviors, capturing diverse within-task strategies, shared contact behaviors under different task constraints, and outcomes spanning success, recovery, partial success, and failure. We further propose TouchCompass, a hierarchical visuo-tactile world action modeling paradigm that closes the tactile feedback loop at both the execution and prediction levels. Specifically, touch is integrated across three timescales. A slow visuo-tactile world action model jointly predicts future visual observations, tactile signals, and actions. A fast module corrects current actions with live touch. An intermediate module aggregates live touch and the resulting corrections into an Interaction State that modulates the ongoing denoising of the next chunk. In real-world experiments, TouchCompass achieves an average task score of 73.75, outperforming the strongest baseline by 23 points, and additional pretraining on TouchAtlas further raises it to 79.75. Experiments show robustness to contact perturbations, as well as generalization to unseen objects and initial positions. Project Page (Data, Code &amp; Models): https://bl9cksheep.github.io/touch-in-the-loop/</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-08 · <a href='https://huggingface.co/papers/2612.13532'>page</a> · <a href='https://arxiv.org/pdf/2612.13532'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence</title>
-      <link>https://huggingface.co/papers/2612.18693</link>
-      <guid isPermaLink="false">arxiv:2612.18693</guid>
-      <pubDate>Wed, 16 Dec 2026 15:01:18 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Youngbeom Yoo, Seoung Wug Oh, Seon Joo Kim, Hugging Face Daily Papers (curated)</p>
-<p>Wearable assistants and embodied robots must answer spatial questions from continuous video streams, including questions about objects and places no longer in view. Processing the entire observation history for each query is impractical, while uniform frame sampling may miss relevant observations. Moreover, retrieving visual evidence alone may not provide the persistent spatial information needed to reason across time and changing viewpoints. We present LiveSpace, a training-free framework that combines online spatial memory construction with query-aware reasoning. As video arrives, LiveSpace uses monocular geometry and object detection to incrementally build a spatial memory of persistent 3D object instances, their spatial histories, and camera trajectories, alongside a temporal index of scene observations. At query time, a plan-retrieve-answer procedure identifies the evidence required by each question, retrieves relevant temporal windows and spatial memory readouts, and assembles them into a compact context for a frozen MLLM under a bounded answering-input budget. Experiments on UCS-Bench and OVO-S-Bench show that LiveSpace improves accuracy over uniform frame sampling with the same frozen MLLM, while supporting online memory construction at the incoming stream rate and low-latency responses. Further analyses show that temporal evidence retrieval and persistent spatial memory provide complementary benefits for spatial reasoning.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-11 · <a href='https://huggingface.co/papers/2612.18693'>page</a> · <a href='https://arxiv.org/pdf/2612.18693'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks</title>
-      <link>https://huggingface.co/papers/2612.21946</link>
-      <guid isPermaLink="false">arxiv:2612.21946</guid>
-      <pubDate>Wed, 16 Dec 2026 15:01:18 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Yifei Li, Zhehao Yin, Jie Yan, Zhensu Sun, Hugging Face Daily Papers (curated)</p>
-<p>As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. Unlike general software bugs that surface as explicit crashes, quantitative defects often fail silently: code executes and yields plausible outputs while violating mathematical, statistical, or economic assumptions, undermining research validity and capital safety. Yet existing repository-level benchmarks focus on general-purpose software infrastructure, leaving quantitative engineering reliability unmeasured. To fill this gap, we introduce SWE-Quant, a PR-grounded benchmark of 200 real-world 2026 tasks across 12 institutional quantitative repositories and 26,847 executable tests, evaluated offline under fail-closed grading with audited contracts. Across 19 models from 8 families, even the strongest frontier models resolve under 60% of tasks, with 72.0% of failures arising from silent quantitative or regression violations versus 9.7% general SE errors, confirming a persistent reliability gap in quantitative software engineering. The SWE-Quant dataset will be publicly released upon acceptance.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-14 · <a href='https://huggingface.co/papers/2612.21946'>page</a> · <a href='https://arxiv.org/pdf/2612.21946'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Dynamic Bottleneck for Robust Self-Supervised Exploration</title>
-      <link>https://arxiv.org/abs/2110.10735</link>
-      <guid isPermaLink="false">arxiv:2110.10735</guid>
-      <pubDate>Wed, 16 Dec 2026 00:01:02 GMT</pubDate>
-      <category>cs.LG</category>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Tencent AI Lab · <b>Tier-2 senior:</b> U Toronto — (senior)</p>
-<p><b>Authors:</b> Chenjia Bai, Lingxiao Wang, Lei Han, Animesh Garg, Jianye Hao, Peng Liu, Zhaoran Wang</p>
-<p>Exploration methods based on pseudo-count of transitions or curiosity of dynamics have achieved promising results in solving reinforcement learning with sparse rewards. However, such methods are usually sensitive to environmental dynamics-irrelevant information, e.g., white-noise. To handle such dynamics-irrelevant information, we propose a Dynamic Bottleneck (DB) model, which attains a dynamics-relevant representation based on the information-bottleneck principle. Based on the DB model, we further propose DB-bonus, which encourages the agent to explore state-action pairs with high information gain. We establish theoretical connections between the proposed DB-bonus, the upper confidence bound (UCB) for linear case, and the visiting count for tabular case. We evaluate the proposed method on Atari suits with dynamics-irrelevant noises. Our experiments show that exploration with DB bonus outperforms several state-of-the-art exploration methods in noisy environments.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.LG, cs.AI · <b>arXiv submitted:</b> 2026-12-12 · <a href='https://arxiv.org/abs/2110.10735'>page</a> · <a href='https://arxiv.org/pdf/2110.10735'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>PuriDefense: Randomized Local Implicit Adversarial Purification for Defending Black-box Query-based Attacks</title>
-      <link>https://arxiv.org/abs/2401.10586</link>
-      <guid isPermaLink="false">arxiv:2401.10586</guid>
-      <pubDate>Wed, 16 Dec 2026 00:01:02 GMT</pubDate>
-      <category>cs.CR</category>
-      <category>cs.AI</category>
-      <category>cs.CV</category>
-      <category>cs.LG</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> HKUST — Qingfu Zhang</p>
-<p><b>Authors:</b> Ping Guo, Xiang Li, Zhiyuan Yang, Xi Lin, Zhongying Chen, Qingchuan Zhao, Sheng Zheng, Chaoning Zhang, … <i>(+1 more)</i></p>
-<p>Black-box query-based attacks constitute significant threats to Machine Learning as a Service (MLaaS) systems since they can generate adversarial examples without accessing the target model&#x27;s architecture and parameters. Traditional defense mechanisms, such as adversarial training, gradient masking, and input transformations, either impose substantial computational costs or compromise the test accuracy of non-adversarial inputs. To address these challenges, we propose an efficient defense mechanism, PuriDefense, that employs random patch-wise purifications with an ensemble of lightweight purification models at a low level of inference cost. These models leverage the local implicit function and rebuild the natural image manifold. Our theoretical analysis suggests that this approach slows down the convergence of query-based attacks by incorporating randomness into purifications. Extensive experiments on CIFAR-10 and ImageNet validate the effectiveness of our proposed purifier-based defense mechanism, demonstrating significant improvements in robustness against query-based attacks.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CR, cs.AI, cs.CV, cs.LG · <b>arXiv submitted:</b> 2026-12-14 · <a href='https://arxiv.org/abs/2401.10586'>page</a> · <a href='https://arxiv.org/pdf/2401.10586'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>PPReg: Prior-Guided Photometric Registration of 3D Gaussian Splats in Low-Overlap Scenes</title>
-      <link>https://arxiv.org/abs/2410.05044</link>
-      <guid isPermaLink="false">arxiv:2410.05044</guid>
-      <pubDate>Wed, 16 Dec 2026 00:01:02 GMT</pubDate>
-      <category>cs.RO</category>
-      <category>cs.AI</category>
-      <category>cs.CV</category>
-      <category>cs.LG</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Shanghai AI Lab · <b>Tier-2 senior:</b> CMU — (senior)</p>
-<p><b>Authors:</b> Ziwen Yuan, Tianyi Zhang, Matthew Johnson-Roberson, Weiming Zhi</p>
-<p>Robots require environment representations that are both accurate for planning and intuitive for human operators. Recent advances in 3D Gaussian Splatting (3DGS) provide such capability, offering lightweight yet photorealistic reconstructions that can be rendered in real time. However, fusing multiple 3DGS scenes into a single coherent map remains unsolved. This challenge is central to robotics: teams of agents often build separate local scenes from disjoint viewpoints, and robust fusion is essential for creating a global map that supports navigation, coordination, and human inspection. To address this challenge, we propose PPReg, a framework that leverages the inherent biases of visual and 3D foundation models: the former favoring semantic consistency from large-scale image data, the latter enforcing geometric plausibility from 3D prediction tasks. PPReg aligns these biases through multi-stage image matching, maximum-likelihood scale estimation, and confidence-aware photometric refinement, producing high-quality fused 3DGS models even under minimal overlap. We validate PPReg on benchmark datasets and multi-robot experiments, demonstrating significant improvements over classical and recent baselines. Code is available at https://github.com/ziweny11/PhotoRegCodes.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.RO, cs.AI, cs.CV, cs.LG · <b>arXiv submitted:</b> 2026-12-11 · <a href='https://arxiv.org/abs/2410.05044'>page</a> · <a href='https://arxiv.org/pdf/2410.05044'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Interpretable Machine Learning in Physics: A Review</title>
-      <link>https://arxiv.org/abs/2503.23616</link>
-      <guid isPermaLink="false">arxiv:2503.23616</guid>
-      <pubDate>Wed, 16 Dec 2026 00:01:02 GMT</pubDate>
-      <category>physics.comp-ph</category>
-      <category>cs.AI</category>
-      <category>cs.LG</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> ETH Zürich, MIT — Ziming Liu</p>
-<p><b>Authors:</b> Sebastian Johann Wetzel, Seungwoong Ha, Raban Iten, Miriam Klopotek, Ziming Liu</p>
-<p>Machine learning is increasingly transforming various scientific fields, enabled by advancements in computational power and access to large data sets from experiments and simulations. As artificial intelligence (AI) continues to grow in capability, these algorithms will enable many scientific discoveries beyond human capabilities. Since the primary goal of science is to understand the world around us, fully leveraging machine learning in scientific discovery requires models that are interpretable -- allowing experts to comprehend the concepts underlying machine-learned predictions. Successful interpretations increase trust in black-box methods, help reduce errors, allow for the improvement of the underlying models, enhance human-AI collaboration, and ultimately enable fully automated scientific discoveries that remain understandable to human scientists. This review examines the role of interpretability in machine learning applied to physics. We categorize different aspects of interpretability, discuss machine learning models in terms of both interpretability and performance, and explore the philosophical implications of interpretability in scientific inquiry. Additionally, we highlight recent advances in interpretable machine learning across many subfields of physics. By bridging boundaries between disciplines -- each with its own unique insights and challenges -- we aim to establish interpretable machine learning as a core research focus in science.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> physics.comp-ph, cs.AI, cs.LG · <b>arXiv submitted:</b> 2026-12-12 · <a href='https://arxiv.org/abs/2503.23616'>page</a> · <a href='https://arxiv.org/pdf/2503.23616'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>PLANET: A Collection of Benchmarks for Evaluating LLMs&#x27; Planning Capabilities</title>
-      <link>https://arxiv.org/abs/2504.14773</link>
-      <guid isPermaLink="false">arxiv:2504.14773</guid>
-      <pubDate>Wed, 16 Dec 2026 00:01:02 GMT</pubDate>
-      <category>cs.AI</category>
-      <category>cs.CL</category>
-      <category>cs.LG</category>
-      <category>cs.MA</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> Harvard — Andrew Zhang</p>
-<p><b>Authors:</b> Andrew Zhang, Haoming Li, Zhaoliang Chen, Jonathan Zhang, Fei Liu</p>
-<p>Planning is central to agents and agentic AI. The ability to plan, e.g., creating travel itineraries within a budget, holds immense potential in both scientific and commercial contexts. Moreover, optimal plans tend to require fewer resources compared to ad-hoc methods. To date, a comprehensive understanding of existing planning benchmarks appears to be lacking. Without it, comparing planning algorithms&#x27; performance across domains or selecting suitable algorithms for new scenarios remains challenging. In this paper, we examine a range of planning benchmarks to identify commonly used testbeds for algorithm development and highlight potential gaps. These benchmarks are categorized into embodied environments, web navigation, scheduling, games and puzzles, and everyday task automation. Our study recommends the most appropriate benchmarks for various algorithms and offers insights to guide future benchmark development.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI, cs.CL, cs.LG, cs.MA · <b>arXiv submitted:</b> 2026-12-12 · <a href='https://arxiv.org/abs/2504.14773'>page</a> · <a href='https://arxiv.org/pdf/2504.14773'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Detecting Reading-Induced Confusion Using EEG and Eye Tracking</title>
-      <link>https://arxiv.org/abs/2508.14442</link>
-      <guid isPermaLink="false">arxiv:2508.14442</guid>
-      <pubDate>Wed, 16 Dec 2026 00:01:02 GMT</pubDate>
-      <category>cs.HC</category>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> MIT, Princeton, UC Berkeley — Pattie Maes</p>
-<p><b>Authors:</b> Haojun Zhuang, Dünya Baradari, Nataliya Kosmyna, Arnav Balyan, Constanze Albrecht, Stephanie Chen, Pattie Maes</p>
-<p>Humans regularly navigate an overwhelming amount of information via text media, whether reading articles, browsing social media, or interacting with chatbots. Confusion naturally arises when new information conflicts with or exceeds a reader&#x27;s comprehension or prior knowledge, posing a challenge for learning. In this study, we present a multimodal investigation of reading-induced confusion using EEG and eye tracking. We collected neural and gaze data from 11 adult participants as they read short paragraphs sampled from diverse, real-world sources. By isolating the N400 event-related potential (ERP), a well-established neural marker of semantic incongruence, and integrating behavioral markers from eye tracking, we provide a detailed analysis of the neural and behavioral correlates of confusion during naturalistic reading. Using machine learning, we show that multimodal (EEG + eye tracking) models improve classification accuracy by 4-22% over unimodal baselines, reaching an average weighted participant accuracy of 77.3% and a best accuracy of 89.6%. Our results highlight the dominance of the brain&#x27;s temporal regions in these neural signatures of confusion, suggesting avenues for wearable, low-electrode brain-computer interfaces (BCI) for real-time monitoring. These findings lay the foundation for developing adaptive systems that dynamically detect and respond to user confusion, with potential applications in personalized learning, human-computer interaction, and accessibility.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.HC, cs.AI · <b>arXiv submitted:</b> 2025-08-20 · <a href='https://arxiv.org/abs/2508.14442'>page</a> · <a href='https://arxiv.org/pdf/2508.14442'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Generative AI Meets Wireless Sensing: Towards Wireless Foundation Model</title>
-      <link>https://arxiv.org/abs/2509.15258</link>
-      <guid isPermaLink="false">arxiv:2509.15258</guid>
-      <pubDate>Wed, 16 Dec 2026 00:01:02 GMT</pubDate>
-      <category>cs.LG</category>
-      <category>cs.AI</category>
-      <category>eess.SP</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> CUHK, Tsinghua — Zheng Yang</p>
-<p><b>Authors:</b> Zheng Yang, Guoxuan Chi, Chenshu Wu, Hanyu Liu, Yuchong Gao, Yunhao Liu, Jie Xu, Tony Xiao Han</p>
-<p>Generative Artificial Intelligence (GenAI) has made significant advancements in fields such as computer vision (CV) and natural language processing (NLP), demonstrating its capability to synthesize high-fidelity data and improve generalization. Recently, there has been growing interest in integrating GenAI into wireless sensing systems. By leveraging generative techniques such as data augmentation, domain adaptation, and denoising, wireless sensing applications, including device localization, human activity recognition, and environmental monitoring, can be significantly improved. This survey investigates the convergence of GenAI and wireless sensing from two complementary perspectives. First, we explore how GenAI can be integrated into wireless sensing pipelines, focusing on two modes of integration: as a plugin to augment task-specific models and as a solver to directly address sensing tasks. Second, we analyze the characteristics of mainstream generative models, such as Generative Adversarial Networks (GANs), Variational Autoencoders (VAEs), and diffusion models, and discuss their applicability and unique advantages across various wireless sensing tasks. We further identify key challenges in applying GenAI to wireless sensing and outline a future direction toward a wireless foundation model: a unified, pre-trained design capable of scalable, adaptable, and efficient signal understanding across diverse sensing tasks.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.LG, cs.AI, eess.SP · <b>arXiv submitted:</b> 2025-09-18 · <a href='https://arxiv.org/abs/2509.15258'>page</a> · <a href='https://arxiv.org/pdf/2509.15258'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Deterministic Policy Gradient for Reinforcement Learning with Continuous Time and Space</title>
-      <link>https://arxiv.org/abs/2509.23711</link>
-      <guid isPermaLink="false">arxiv:2509.23711</guid>
-      <pubDate>Wed, 16 Dec 2026 00:01:02 GMT</pubDate>
-      <category>cs.LG</category>
-      <category>cs.AI</category>
-      <category>math.OC</category>
-      <category>stat.ML</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> Imperial College, UC Berkeley — Yufei Zhang</p>
-<p><b>Authors:</b> Ziheng Cheng, Xin Guo, Yufei Zhang</p>
-<p>The theory of continuous-time reinforcement learning (RL) has progressed rapidly in recent years. While the ultimate objective of RL is typically to learn deterministic control policies, most existing continuous-time RL methods rely on stochastic policies. Such approaches often require sampling actions at very high frequencies, and involve computationally expensive expectations over continuous action spaces, resulting in high-variance gradient estimates and slow convergence. In this paper, we introduce and develop deterministic policy gradient (DPG) methods for continuous-time RL. We derive a continuous-time policy gradient formula expressed as the expected gradient of an advantage rate function and establish a martingale characterization for both the value function and the advantage rate. These theoretical results provide tractable estimators for deterministic policy gradients in continuous-time RL. Building on this foundation, we propose a model-free continuous-time Deep Deterministic Policy Gradient (CT-DDPG) algorithm that enables stable learning for general reinforcement learning problems with continuous time-and-state. Numerical experiments show that CT-DDPG achieves superior stability and faster convergence compared to existing stochastic-policy methods, across a wide range of learning tasks with varying time discretizations and noise levels.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.LG, cs.AI, math.OC, stat.ML · <b>arXiv submitted:</b> 2026-12-13 · <a href='https://arxiv.org/abs/2509.23711'>page</a> · <a href='https://arxiv.org/pdf/2509.23711'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>SID: Multi-LLM Debate Driven by Self Signals</title>
-      <link>https://arxiv.org/abs/2510.06843</link>
-      <guid isPermaLink="false">arxiv:2510.06843</guid>
-      <pubDate>Wed, 16 Dec 2026 00:01:02 GMT</pubDate>
-      <category>cs.CL</category>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Tencent AI Lab · <b>Tier-2 senior:</b> Tsinghua — (senior)</p>
-<p><b>Authors:</b> Yichen An, Xuhang Chen, Zhifan Song, Deyi Ji, Lanyun Zhu</p>
-<p>Large Language Models (LLMs) have exhibited impressive capabilities across diverse application domains. Recent work has explored Multi-LLM Agent Debate (MAD) as a way to enhance performance by enabling multiple LLMs to discuss and refine responses iteratively. Nevertheless, existing MAD methods predominantly focus on utilizing external structures, such as debate graphs, using LLM-as-a-Judge, while neglecting the application of self signals, such as token logits and attention, that arise during generation. This omission leads to redundant computation and potential performance degradation. In this paper, we shift the focus to the self signals of multi-LLM debate and introduce a Self-Signals Driven Multi-LLM Debate (SID), which leverages two types of self-signals: model-level confidence and token-level semantic focus, to adaptively guide the debate process. Our approach enables high-confidence agents to exit early at the model level and compress the redundant debate contents based on the attention mechanism. We evaluate our method on various LLMs and Multimodal LLMs across multiple challenging benchmarks. Experimental results demonstrate that our method not only outperforms existing MAD techniques in accuracy but also reduces token consumption, highlighting the effectiveness of utilizing self signals in enhancing both the performance and efficiency of multi-agent debate systems. Our code is available at https://github.com/xuhang2019/SID.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CL, cs.AI · <b>arXiv submitted:</b> 2026-12-14 · <a href='https://arxiv.org/abs/2510.06843'>page</a> · <a href='https://arxiv.org/pdf/2510.06843'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Exploring Collatz Dynamics with Human-LLM Collaboration</title>
-      <link>https://arxiv.org/abs/2603.11066</link>
-      <guid isPermaLink="false">arxiv:2603.11066</guid>
-      <pubDate>Wed, 16 Dec 2026 00:01:02 GMT</pubDate>
-      <category>math.DS</category>
-      <category>cs.AI</category>
-      <category>cs.HC</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> Stanford — Edward Y. Chang</p>
-<p><b>Authors:</b> Edward Y. Chang</p>
-<p>We present a comprehensive structural analysis of the Collatz conjecture through ~1014 computational experiments yielding 630 formal results. By systematically deploying 29 distinct mathematical paradigms--including transfer operator spectral theory, S-unit equations, p-adic interpolation, martingale methods, modular sieving, formal language theory, cascade algebra, discrete logarithm obstruction, and Diophantine approximation--we establish a Paradigm Exhaustion Theorem: every known framework for promoting distributional convergence (&quot;almost all orbits descend&quot;) to pointwise convergence (&quot;all orbits descend&quot;) encounters an irreducible structural obstruction when applied to the Syracuse map. On the unconditional side, we prove: (i) the Syracuse transfer operator has a uniform spectral gap for all M, implying equidistribution modulo any power of 2; (ii) any nontrivial cycle of length L satisfies D &gt; 2^F for all L &gt;= 3, giving ord_D(2) &gt; F and F+1 distinct residues mod D; (iii) divergent starting points have natural density 0 and Hausdorff dimension ~0.68; (iv) the formal language of divergent-compatible v-sequences is not context-free; (v) cylinder-averaged density-1 convergence is proved unconditionally via spectral contraction on the invariant core I_2; (vi) a discrete logarithm triple filter achieves 100% cycle blockage for all L tested. We identify the Distributional-to-Pointwise Gap as the irreducible core and prove it equivalent to the divergence component. The modular sieve is permanently nonempty via the Mersenne Bypass. The present work is not a proof of the Collatz conjecture; it characterizes why the conjecture resists proof. The 29-paradigm exhaustion constitutes the most comprehensive structural survey of Collatz attack surfaces to date. Produced through human-LLM collaboration; see Section 12. (12/14/2026: Proposition C.48 and Theorem C.39 updated.)</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> math.DS, cs.AI, cs.HC · <b>arXiv submitted:</b> 2026-12-14 · <a href='https://arxiv.org/abs/2603.11066'>page</a> · <a href='https://arxiv.org/pdf/2603.11066'>pdf</a></p>]]></description>
     </item>
   </channel>
 </rss>

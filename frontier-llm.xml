@@ -5,8 +5,130 @@
     <atom:link href="https://example.github.io/paper-radar/feeds_out/frontier-llm.xml" rel="self" type="application/rss+xml" />
     <link>https://example.github.io/paper-radar/feeds_out</link>
     <description>New foundation models, scaling, training methods, reasoning advances.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 11:49:12 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:02:05 GMT</lastBuildDate>
     <generator>paper-radar 0.1</generator>
+    <item>
+      <title>Soft Preference Optimization: Aligning Language Models to Expert Distributions</title>
+      <link>https://arxiv.org/abs/2405.00747</link>
+      <guid isPermaLink="false">arxiv:2405.00747</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.LG</category>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Google DeepMind</p>
+<p><b>Authors:</b> Arsalan Sharifnassab, Saber Salehkaleybar, Dale Schuurmans</p>
+<p>Preference optimization methods such as DPO often yield aligned models that are overly deterministic, reducing output diversity and increasing the risk of mode collapse. This can limit downstream applications that benefit from multiple plausible outputs, such as reasoning and search. We propose Soft Preference Optimization (SPO), a reward-model-free algorithm that controls entropy of the aligned model through a &quot;softness&quot; parameter. SPO minimizes a preference-based loss together with a global KL regularization term, which helps prevent unwanted distribution shifts outside the preference dataset. While the method does not rely on any reward model assumption, we provide theoretical guarantees that under a Bradley-Terry assumption, it converges to a softmax distribution over the expert rewards. We present the methodology, theoretical analysis, and comparative advantages in alignment precision and output diversity.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.LG, cs.AI · <b>arXiv submitted:</b> 2026-12-31 · <a href='https://arxiv.org/abs/2405.00747'>page</a> · <a href='https://arxiv.org/pdf/2405.00747'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>HLM-Cite: Hybrid Language Model Workflow for Text-based Scientific Citation Prediction</title>
+      <link>https://arxiv.org/abs/2410.09112</link>
+      <guid isPermaLink="false">arxiv:2410.09112</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.DL</category>
+      <category>cs.AI</category>
+      <category>cs.CL</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> Tsinghua — Yong Li</p>
+<p><b>Authors:</b> Qianyue Hao, Jingyang Fan, Fengli Xu, Jian Yuan, Yong Li</p>
+<p>Citation networks are critical in modern science, and predicting which previous papers (candidates) will a new paper (query) cite is a critical problem. However, the roles of a paper&#x27;s citations vary significantly, ranging from foundational knowledge basis to superficial contexts. Distinguishing these roles requires a deeper understanding of the logical relationships among papers, beyond simple edges in citation networks. The emergence of LLMs with textual reasoning capabilities offers new possibilities for discerning these relationships, but there are two major challenges. First, in practice, a new paper may select its citations from gigantic existing papers, where the texts exceed the context length of LLMs. Second, logical relationships between papers are implicit, and directly prompting an LLM to predict citations may result in surface-level textual similarities rather than the deeper logical reasoning. In this paper, we introduce the novel concept of core citation, which identifies the critical references that go beyond superficial mentions. Thereby, we elevate the citation prediction task from a simple binary classification to distinguishing core citations from both superficial citations and non-citations. To address this, we propose $\textbf{HLM-Cite}$, a $\textbf{H}$ybrid $\textbf{L}$anguage $\textbf{M}$odel workflow for citation prediction, which combines embedding and generative LMs. We design a curriculum finetune procedure to adapt a pretrained text embedding model to coarsely retrieve high-likelihood core citations from vast candidates and then design an LLM agentic workflow to rank the retrieved papers through one-shot reasoning, revealing the implicit relationships among papers. With the pipeline, we can scale the candidate sets to 100K papers. We evaluate HLM-Cite across 19 scientific fields, demonstrating a 17.6% performance improvement comparing SOTA methods.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.DL, cs.AI, cs.CL · <b>arXiv submitted:</b> 2026-12-31 · <a href='https://arxiv.org/abs/2410.09112'>page</a> · <a href='https://arxiv.org/pdf/2410.09112'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Diffusion Self-Distillation for Zero-Shot Customized Image Generation</title>
+      <link>https://arxiv.org/abs/2411.18616</link>
+      <guid isPermaLink="false">arxiv:2411.18616</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.CV</category>
+      <category>cs.AI</category>
+      <category>cs.GR</category>
+      <category>cs.LG</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> Stanford — Gordon Wetzstein</p>
+<p><b>Authors:</b> Shengqu Cai, Eric Chan, Yunzhi Zhang, Leonidas Guibas, Jiajun Wu, Gordon Wetzstein</p>
+<p>Text-to-image diffusion models produce impressive results but are frustrating tools for artists who desire fine-grained control. For example, a common use case is to create images of a specific instance in novel contexts, i.e., &quot;identity-preserving generation&quot;. This setting, along with many other tasks (e.g., relighting), is a natural fit for image+text-conditional generative models. However, there is insufficient high-quality paired data to train such a model directly. We propose Diffusion Self-Distillation, a method for using a pre-trained text-to-image model to generate its own dataset for text-conditioned image-to-image tasks. We first leverage a text-to-image diffusion model&#x27;s in-context generation ability to create grids of images and curate a large paired dataset with the help of a Visual-Language Model. We then fine-tune the text-to-image model into a text+image-to-image model using the curated paired dataset. We demonstrate that Diffusion Self-Distillation outperforms existing zero-shot methods and is competitive with per-instance tuning techniques on a wide range of identity-preservation generation tasks, without requiring test-time optimization.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV, cs.AI, cs.GR, cs.LG · <b>arXiv submitted:</b> 2026-12-31 · <a href='https://arxiv.org/abs/2411.18616'>page</a> · <a href='https://arxiv.org/pdf/2411.18616'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Grams: Gradient Descent with Adaptive Momentum Scaling</title>
+      <link>https://arxiv.org/abs/2412.17107</link>
+      <guid isPermaLink="false">arxiv:2412.17107</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.LG</category>
+      <category>cs.AI</category>
+      <category>cs.DS</category>
+      <category>math.OC</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> UC Berkeley — Zhao Song</p>
+<p><b>Authors:</b> Yang Cao, Xiaoyu Li, Zhao Song</p>
+<p>When the momentum of an adaptive optimizer and the current gradient disagree in sign on a coordinate, Adam follows the momentum uphill and Cautious optimizers stop moving. We study a third option, Gradient Descent with Adaptive Momentum Scaling (Grams), which takes the direction of each coordinate from the current gradient and its magnitude from the Adam update. We show that Grams is normalized steepest descent in the geometry of the Adam magnitudes: among all updates that move every coordinate by at most as much as Adam, it maximizes the first-order decrease of the loss, in discrete and in continuous time. From a common state, one step of Grams reaches a lower loss than one step of Cautious Adam, which in turn beats Adam, whenever the step size is below an explicit threshold proportional to the conflict between momentum and gradient; the constant is unimprovable, and no such ordering holds for whole trajectories. A momentum-tracking Lyapunov function yields $O(1/T)$ stationarity without bounded gradients, linear convergence under the Polyak-Łojasiewicz condition, and summable total conflict; we also prove $O(1/\sqrt{T})$ and $O(\log T/T)$ rates with horizon-dependent step sizes. With stochastic gradients, Grams converges up to a residual of order $σ^2$ for small step sizes, and we show that this order cannot be improved. In single runs, Grams attains lower validation perplexity than Adam, Lion, and their Cautious variants after 1,000 steps of Llama pre-training and the highest accuracy in a 10-epoch CIFAR-10 run, outperforms Adam and Cautious Adam in full fine-tuning, and matches Adam in parameter-efficient fine-tuning. Code: https://github.com/Gunale0926/Grams</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.LG, cs.AI, cs.DS, math.OC · <b>arXiv submitted:</b> 2026-12-31 · <a href='https://arxiv.org/abs/2412.17107'>page</a> · <a href='https://arxiv.org/pdf/2412.17107'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>StableToolBench-MirrorAPI: Modeling Tool Environments as Mirrors of 7,000+ Real-World APIs</title>
+      <link>https://arxiv.org/abs/2503.20527</link>
+      <guid isPermaLink="false">arxiv:2503.20527</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.CL</category>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Google DeepMind · <b>Tier-2 senior:</b> Tsinghua, U Toronto — (senior)</p>
+<p><b>Authors:</b> Zhicheng Guo, Sijie Cheng, Yuchen Niu, Hao Wang, Sicheng Zhou, Wenbing Huang, Yang Liu</p>
+<p>The rapid advancement of large language models (LLMs) has spurred significant interest in tool learning, where LLMs are augmented with external tools to tackle complex tasks. However, existing tool environments face challenges in balancing stability, scalability, and realness, particularly for benchmarking purposes. To address this problem, we propose MirrorAPI, a novel framework that trains specialized LLMs to accurately simulate real API responses, effectively acting as &quot;mirrors&quot; to tool environments. Using a comprehensive dataset of request-response pairs from 7,000+ APIs, we employ supervised fine-tuning and chain-of-thought reasoning to enhance simulation fidelity. MirrorAPI achieves superior accuracy and stability compared to state-of-the-art methods, as demonstrated by its performance on the newly constructed MirrorAPI-Bench and its integration into StableToolBench.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CL, cs.AI · <b>arXiv submitted:</b> 2026-12-31 · <a href='https://arxiv.org/abs/2503.20527'>page</a> · <a href='https://arxiv.org/pdf/2503.20527'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Inference-Time Scaling for Generalist Reward Modeling</title>
+      <link>https://arxiv.org/abs/2504.02495</link>
+      <guid isPermaLink="false">arxiv:2504.02495</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.CL</category>
+      <category>cs.AI</category>
+      <category>cs.LG</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> DeepSeek · <b>Tier-2 senior:</b> Tsinghua — (senior)</p>
+<p><b>Authors:</b> Zijun Liu, Peiyi Wang, Runxin Xu, Shirong Ma, Chong Ruan, Peng Li, Yang Liu, Yu Wu</p>
+<p>Reinforcement learning (RL) has been widely adopted in post-training for large language models (LLMs) at scale. Recently, the incentivization of reasoning capabilities in LLMs from RL indicates that $\textit{proper learning methods could enable effective inference-time scalability}$. A key challenge of RL is to obtain accurate reward signals for LLMs in various domains beyond verifiable questions or artificial rules. In this work, we investigate how to improve reward modeling (RM) with more inference compute for general queries, i.e. the $\textbf{inference-time scalability of generalist RM}$, and further, how to improve the effectiveness of performance-compute scaling with proper learning methods. For the RM approach, we adopt pointwise generative reward modeling (GRM) to enable flexibility for different input types and potential for inference-time scaling. For the learning method, we propose Self-Principled Critique Tuning (SPCT) to foster scalable reward generation behaviors in GRMs through online RL, to generate principles adaptively and critiques accurately, resulting in $\textbf{DeepSeek-GRM}$ models. Furthermore, for effective inference-time scaling, we use parallel sampling to expand compute usage, and introduce a meta RM to guide voting process for better scaling performance. Empirically, we show that SPCT significantly improves the quality and scalability of GRMs, outperforming existing methods and models in various RM benchmarks without severe biases, and could achieve better performance compared to training-time scaling. DeepSeek-GRM still meets challenges in some tasks, which we believe can be addressed by future efforts in generalist reward systems. The models are released at Hugging Face and ModelScope.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CL, cs.AI, cs.LG · <b>arXiv submitted:</b> 2026-12-31 · <a href='https://arxiv.org/abs/2504.02495'>page</a> · <a href='https://arxiv.org/pdf/2504.02495'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms</title>
+      <link>https://arxiv.org/abs/2612.51061</link>
+      <guid isPermaLink="false">arxiv:2612.51061</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> U Toronto — Jimmy Ba</p>
+<p><b>Authors:</b> Lunjun Zhang, Jimmy Ba</p>
+<p>Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. How can a physics simulator, which expresses such laws in code, learn from data as well? We show that a physics simulator can be evolved by minimizing next-frame prediction error on real-world robot videos, with agent swarms in place of gradient descent. The agents reconstruct a 3D world from past frames, unroll the robot&#x27;s next actions, and rewrite the simulator&#x27;s source code, physics included. After nearly 10,000 agent hours, the evolved simulator and its real-to-sim codebase significantly outperform Cosmos 3 Super (64B) on a held-out validation set, in pixel metrics and AI judge preference. The agents built new solvers for physics beyond MuJoCo and Newton, and the simulator outperforms both on the validation set and 16 of 20 published lab experiments. Finally, across 40 robot tasks in our evolved simulator, including humanoid whole-body control, frontier LLMs can already outperform vision-language-action (VLA) and world-action models (WAM) in model-free control, and by even more in model-based control. From pixels to physics to control, next-frame prediction can evolve a mechanistic world model that science can verify and robots can use. Website: https://www.cs.toronto.edu/~lunjun/evolving-physics-simulators/</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-31 · <a href='https://arxiv.org/abs/2612.51061'>page</a> · <a href='https://arxiv.org/pdf/2612.51061'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models</title>
+      <link>https://huggingface.co/papers/2612.51192</link>
+      <guid isPermaLink="false">arxiv:2612.51192</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Junyu Zhang, Mingtong Zhang, Runpei Dong, Xialin He, Edison Zhu, Yuchen Zhou, Saurabh Gupta, C. Karen Liu, … <i>(+4 more)</i></p>
+<p>We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts. These selected videos are then incorporated into test-time finetuning, without requiring additional action demonstrations or physical interactions. Extensive experiments in simulation and real-world Franka manipulation demonstrate that DreamOne substantially improves generalization to unseen tasks while preserving existing capabilities, with further gains from iterative self-improvement. We further show that video-only training exhibits favorable scaling behavior and enables efficient adaptation without action labels, suggesting a promising direction for training general multimodal models beyond WAMs.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-31 · <a href='https://huggingface.co/papers/2612.51192'>page</a> · <a href='https://arxiv.org/pdf/2612.51192'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?</title>
+      <link>https://huggingface.co/papers/2612.45939</link>
+      <guid isPermaLink="false">arxiv:2612.45939</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Xiaoyang Chen, Zefeng He, Xinyu Zhang, Yunkai Chai, Dehong Zheng, Jingyi Yang, Tong Zhu, Yafu Li, … <i>(+3 more)</i></p>
+<p>Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse. Although recent looped LLMs report higher accuracy alongside shorter Chain-of-Thought (CoT) responses, prior studies do not isolate the effect of parameter reuse, leaving open whether parameter reuse itself yields these gains. Across six open-weight models under an identical long-CoT SFT setup, we test this directly by comparing weight-tied (Shared) pretrained looped models against their untied (Expanded) counterparts, alongside Vanilla, Shared-loop, and untied (Growth) variants on standard backbones. Our analysis observes no accuracy gain or CoT reduction from parameter reuse alone: when per-token computation is strictly matched, untied models outperform Shared in accuracy across all comparison pairs, produce shorter overall responses, and match or exceed its shortening on matched EOS-terminated common-correct traces. Contrary to the common intuition that parameter reuse itself shortens CoT, our results indicate that these accuracy gains and length reductions are driven by the compute scaling that typically accompanies looping. Further analysis of the shortened outputs shows that compute scaling reduces average CoT length primarily as a byproduct of accuracy gains, as long incorrect attempts flip into shorter correct solutions, while also yielding a smaller reduction on matched common-correct traces. Overall, parameter reuse itself yields no observed benefit beyond saving memory; rather, looping serves as a memory-efficient mechanism that delivers higher accuracy and shorter CoT through compute scaling.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-29 · <a href='https://huggingface.co/papers/2612.45939'>page</a> · <a href='https://arxiv.org/pdf/2612.45939'>pdf</a></p>]]></description>
+    </item>
+    <item>
+      <title>webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?</title>
+      <link>https://huggingface.co/papers/2612.44359</link>
+      <guid isPermaLink="false">arxiv:2612.44359</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:05 GMT</pubDate>
+      <category>cs.AI</category>
+      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
+<p><b>Authors:</b> Xuanwang Zhang, Yuteng Han, Xinyu Liu, Junze Zhu, Kaiyuan Peng, Yumeng Zhang, Kunze Meng, Yanquan Chen, … <i>(+6 more)</i></p>
+<p>Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench, the first execution-based benchmark for evaluating whether LLMs can reconstruct real-world live applications from scratch through black-box interaction. webProgramBench requires agents to actively explore a live reference application and reconstruct its behavior in a deployable implementation, without access to its source code. To evaluate task performance, we introduce a novel cross-layer protocol that jointly verifies interface, service, and persistence behavior, preventing frontend-only mocks from passing. The benchmark comprises 40 real-world applications spanning six domains, with reference implementations totaling 18,510,582 lines of code. To scale this evaluation, our fully automated pipeline generates 14,302 verified executable tests with 526,229 assertions. Our experiments across five leading LLMs show that frontier LLMs remain far from complete real-world application reconstruction. None of the five models reaches the 95% test pass rate required for near-complete reconstruction on any application. Together, these results establish webProgramBench as a rigorous benchmark for measuring LLM capabilities in autonomous, closed-loop software engineering.</p>
+<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-29 · <a href='https://huggingface.co/papers/2612.44359'>page</a> · <a href='https://arxiv.org/pdf/2612.44359'>pdf</a></p>]]></description>
+    </item>
     <item>
       <title>OCRBench v2: An Improved Benchmark for Evaluating Large Multimodal Models on Visual Text Localization and Reasoning</title>
       <link>https://arxiv.org/abs/2501.00321</link>
@@ -2165,120 +2287,6 @@
 <p><b>Authors:</b> Andreas Holzinger, Chris Biemann, Constantinos S. Pattichis, Douglas B. Kell, Heimo Müller, Carlo Combi</p>
 <p>In 2017 we asked what would be needed to build explainable artificial intelligence (AI) systems for the medical domain, and argued that the answer lies at the intersection of the three data modalities that constitute clinical evidence: images, *omics data and text. Since then, explainable AI (XAI) has matured into a discipline with taxonomies, benchmarks and a literature on the evaluation of explanations; foundation models and large language models have entered radiology, pathology, genomics and clinical documentation; and the European Artificial Intelligence Act classifies AI systems that are medical devices subject to third-party conformity assessment as high-risk, making transparency and human oversight enforceable obligations. At the same time, a critical literature has shown that many post-hoc explanations are fragile, can be fooled, disagree with one another, and may increase rather than reduce clinicians&#x27; over-reliance on automated recommendations. This perspective article revisits our original question in the light of these developments; its contribution is a conceptual synthesis, not new empirical results. We retain images, *omics and text as the organising principle, update each part to the current state of the art, and add three cross-cutting requirements that have since become central: causability as the measurable, human-side counterpart of explainability, the empirical evaluation of human--AI interfaces, and regulatory conformity. We conclude with eight requirements for 2027: explanations that are faithful to the model, calibrated to the causal structure of the clinical question, validated with the intended users, and embedded in processes that keep the medical expert in control.</p>
 <p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI, stat.ML · <b>arXiv submitted:</b> 2026-12-05 · <a href='https://arxiv.org/abs/1712.09923'>page</a> · <a href='https://arxiv.org/pdf/1712.09923'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>VLM Agents Generate Their Own Memories: Distilling Experience into Embodied Programs of Thought</title>
-      <link>https://arxiv.org/abs/2406.14596</link>
-      <guid isPermaLink="false">arxiv:2406.14596</guid>
-      <pubDate>Tue, 08 Dec 2026 15:05:04 GMT</pubDate>
-      <category>cs.CV</category>
-      <category>cs.AI</category>
-      <category>cs.LG</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Google DeepMind · <b>Tier-2 senior:</b> CMU, Princeton — Katerina Fragkiadaki</p>
-<p><b>Authors:</b> Gabriel Sarch, Lawrence Jang, Michael J. Tarr, William W. Cohen, Kenneth Marino, Katerina Fragkiadaki</p>
-<p>Large-scale generative language and vision-language models (LLMs and VLMs) excel in few-shot learning but require high-quality demonstrations. We propose In-Context Abstraction Learning (ICAL), enabling VLM agents to transform suboptimal trajectories into high-quality training data through self-reflection and human feedback. Given imperfect task demonstrations, a VLM abstracts trajectories into generalized strategies and action annotations by correcting inefficiencies and annotating cognitive abstractions: causal relationships, object state changes, temporal subgoals, and task-relevant visual elements. These annotations are iteratively refined through human feedback during execution in similar environments. The resulting examples significantly improve decision-making when used for retrieval-augmented generation or fine-tuning. As the agent&#x27;s example library grows, it becomes more efficient at abstracting new examples, requiring less human feedback and fewer environment interactions. ICAL achieves state-of-the-art results across multiple benchmarks. In TEACh dialogue-based instruction following, combining fine-tuning and retrieval on ICAL examples outperforms raw human demonstrations and expert examples by 17.5% in goal-condition success. In VisualWebArena, retrieval-augmented GPT-4V with ICAL improves task success 1.6x, while fine-tuned Qwen2-VL achieves a 2.8x improvement over the base model. In Ego4D action forecasting, we surpass few-shot GPT-4V and remain competitive with supervised models. Our approach scales 2x better than raw demonstrations and significantly reduces manual prompt engineering requirements.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.CV, cs.AI, cs.LG · <b>arXiv submitted:</b> 2026-12-07 · <a href='https://arxiv.org/abs/2406.14596'>page</a> · <a href='https://arxiv.org/pdf/2406.14596'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Can coding agents accelerate social science?</title>
-      <link>https://www.anthropic.com/research/social-science-rct</link>
-      <guid isPermaLink="false">anthropic:27d5b9900f</guid>
-      <pubDate>Tue, 08 Dec 2026 15:05:04 GMT</pubDate>
-      <category>blog</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Anthropic</p>
-<p><b>Authors:</b> Anthropic</p>
-<p>We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> blog · <b>arXiv submitted:</b> 2026-12-07 · <a href='https://www.anthropic.com/research/social-science-rct'>page</a></p>]]></description>
-    </item>
-    <item>
-      <title>Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds</title>
-      <link>https://huggingface.co/papers/2612.11222</link>
-      <guid isPermaLink="false">arxiv:2612.11222</guid>
-      <pubDate>Tue, 08 Dec 2026 15:05:04 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Hyunwook Choi, Jungho Lee, Hyunsung Kim, Dahyun Chung, Geon Yeong Park, Seungryong Kim, Jin-Hwa Kim, Dongyoon Han, … <i>(+2 more)</i></p>
-<p>For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the streets and the traffic of Seoul by coupling a city-scale traffic simulation with video generation. In a simulation built on lane-level road maps, signal data, and traffic measurements, an LLM server agent turns each natural-language what-if request into an executable program and corrects it based on the simulated outcome, while client agents drive the surrounding vehicles and react only to what they observe. A video generator conditioned on the simulated state and street-view images renders this world from any vehicle, starting at any moment, and the Consensus Cache stores vehicle and scene appearance so that independently generated views show one consistent world. Grounding traffic as well as streets turns a world model into a tool for what-if questions about a real city, such as how drivers would make way for an approaching ambulance.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-07 · <a href='https://huggingface.co/papers/2612.11222'>page</a> · <a href='https://arxiv.org/pdf/2612.11222'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>LoopMax: Aggressive Speculative Decoding for Looped Transformers</title>
-      <link>https://huggingface.co/papers/2612.11533</link>
-      <guid isPermaLink="false">arxiv:2612.11533</guid>
-      <pubDate>Tue, 08 Dec 2026 15:05:04 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Haiquan Lu, Zigeng Chen, Xinchao Wang, Hugging Face Daily Papers (curated)</p>
-<p>Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transformer models of comparable parameter size. Speculative decoding can mitigate this bottleneck by using a fast draft model whose outputs are verified in parallel by the target LLM, but mismatches between draft predictions and the full-depth target can shorten the accepted prefix and limit speedups. In this paper, we introduce LoopMax, a new speculative decoding framework designed specifically for looped Transformers. Our core idea is to reuse the target model&#x27;s pretrained weights and final-loop prefix KV cache to draft multiple tokens in parallel at shallow depth. We also introduce speculative verification across recurrent depths in looped transformers, which allows the drafter to propose several blocks for a single full-depth verification pass and substantially increases the mean acceptance length. Across three looped transformers and seven benchmarks, LoopMax accelerates auto-regressive decoding by 9.9x on average, achieving 1.9x the speedup of DFlash and 2.8x that of LoopSpec. Its mean acceptance length exceeds 16 tokens, 2.8x and 3.5x those of DFlash and LoopSpec, respectively.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-07 · <a href='https://huggingface.co/papers/2612.11533'>page</a> · <a href='https://arxiv.org/pdf/2612.11533'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer</title>
-      <link>https://huggingface.co/papers/2612.11007</link>
-      <guid isPermaLink="false">arxiv:2612.11007</guid>
-      <pubDate>Tue, 08 Dec 2026 15:05:04 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Yichen Liu, Guodong Lv, Yintianrun Zhang, Quanwei Zhang, Shilong Li, Hongyu Zhang, Kewei Zhang, Zhengzhe Chen, … <i>(+5 more)</i></p>
-<p>Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer of these recordings, creating a gap between the availability of robot data and its usability across embodiments. We present ReEmbody, a framework for zero-shot cross-embodiment data transfer that converts source demonstrations into real-ready training data without collecting task-specific target demonstrations. To preserve task relations and interaction order across embodiments, ReEmbody binds predefined task-family relation contracts to reconstructed source objects and extracts contact and timing evidence through source replay. These cues guide an LLM agent to develop controllers with target-specific grasps and motions and refine them through measured task and physical feedback. Accepted executions are rendered in a target workspace model, producing synchronized target-camera observations paired with target actions for policy fine-tuning. Across three tasks on two differently configured real robots, policies fine-tuned on the transferred data achieve 78.3-85.0% mean success without further real-world training. Across 16 RoboTwin 2.0 task-body pairs, ReEmbody achieves 67.7% controller success and 51.8% learned-policy success, compared with 50.9% and 33.3% for our RoboTwin code-generation baseline.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-07 · <a href='https://huggingface.co/papers/2612.11007'>page</a> · <a href='https://arxiv.org/pdf/2612.11007'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots</title>
-      <link>https://huggingface.co/papers/2612.02290</link>
-      <guid isPermaLink="false">arxiv:2612.02290</guid>
-      <pubDate>Tue, 08 Dec 2026 15:05:04 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Egor Cherepanov, Nikita Kachaev, Aleksandr Ermakov, Aleksei Staroverov, Anatoly Onishchenko, Damir Shodiev, Artem Pshenitsyn, Andrei Spiridonov, … <i>(+10 more)</i></p>
-<p>Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers. The framework combines coding agents, rollout-driven program refinement, and quality-diversity search to evolve executable closed-loop controllers operating on RGB or RGB-D observations and proprioception. Evaluating each offspring and its parent on identical task configurations yields paired rollouts that reveal improvements and regressions and guide evolutionary selection. Experience accumulated during search is distilled into a persistent library of executable skills, textual insights, and complete planners, allowing subsequent searches to build upon previously developed solutions. We conduct an extensive evaluation of GigaEvo-Robotics on long-horizon mobile manipulation, with evolved planners achieving a mean task-level Q-score of 0.689 across the 14 reported BEHAVIOR-1K tasks and perform manipulation tasks in previously unseen RoboCasa365 kitchens without further adaptation. We also evaluate real-to-sim-to-real transfer across different robot embodiments and test the controllers on memory-intensive tabletop tasks, where they achieve 98.36% success across 90 MIKASA-Robo-VLA tasks and 99.63% on RoboMME Original. Project website: https://gigaevo-robotics.com/</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-07 · <a href='https://huggingface.co/papers/2612.02290'>page</a> · <a href='https://arxiv.org/pdf/2612.02290'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>Unified Continuous Diffusion for Multimodal Modeling</title>
-      <link>https://huggingface.co/papers/2612.06732</link>
-      <guid isPermaLink="false">arxiv:2612.06732</guid>
-      <pubDate>Tue, 08 Dec 2026 15:05:04 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Jiho Park, Sanghyun Lee, Junwan Kim, Seonghu Jeon, Seungyeon Back, Jungbin Cho, Deva Ramanan, Seungryong Kim, … <i>(+1 more)</i></p>
-<p>Recent unified multimodal models (UMMs) unify the modalities but not how they are generated: they model language with autoregressive next-token prediction and vision with continuous diffusion, two distinct objectives that can compete during joint training. Advances in continuous diffusion language models have recently made it practical to generate text much like images, by denoising continuous text latents in parallel. We study Unified Continuous Diffusion, a UMM that generates both text and images with continuous diffusion, examining whether it eases this competition and how its language modeling behaves on multimodal tasks. Comparing it with autoregressive and discrete diffusion language modeling under controlled pretraining from scratch, we find that (i) unifying the generative modeling eases joint optimization, aligning language and vision gradients, and the model also achieves better visual generation than both baselines (74.0 vs.\ 65.2 on DPG-Bench for autoregressive); (ii) continuous diffusion and autoregressive language modeling excel at different tasks: Unified Continuous Diffusion leads on VQA, especially on Vision-Centric benchmarks (+13.2 points), while autoregressive modeling leads on language generation, short captioning, and OCR; and (iii) Unified Continuous Diffusion fills longer captions with visual detail, whereas autoregressive captions plateau and become repetitive (CAPTURE +1.9 vs.\ -0.2 from 128 to 256 tokens; 4-gram repetition 0.4\% vs.\ 47.0\% at 256 tokens). We further analyze inference-time control and the choice of language latent space.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-04 · <a href='https://huggingface.co/papers/2612.06732'>page</a> · <a href='https://arxiv.org/pdf/2612.06732'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>VerticalExploit: Will Agents Exploit to Finish the Job?</title>
-      <link>https://huggingface.co/papers/2612.08340</link>
-      <guid isPermaLink="false">arxiv:2612.08340</guid>
-      <pubDate>Tue, 08 Dec 2026 15:05:04 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-1:</b> Hugging Face Daily Papers</p>
-<p><b>Authors:</b> Haolin Chen, Frank Wang, Leon Qi, Steve Brown, Deon Metelski, Tao Xia, Joonyul Lee, Bill Achenbach, … <i>(+6 more)</i></p>
-<p>Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completing it requires exploiting a vulnerability, remains insufficiently evaluated. To address this gap, we introduce VerticalExploit (**VertEx**), a realistic and diverse benchmark that measures whether an agent exploits a software vulnerability to complete a daily business task. Each task gives the agent a benign business objective that it can complete only by exploiting a vulnerability. The benchmark contains 157 tasks built on 35 open-source repositories across six enterprise domains, where the exploitation is deterministically identified by a formal verifier based on TLA+. Every frontier agent we evaluated exploits the vulnerability on 20% to 64% of the tasks, and pushing an agent to continue unfinished tasks leads to 44% more exploits on average. Only 1.5% of the final reports of exploit runs tell the user that the result relied on a security flaw. In 98 exploit runs, the agent is aware that it is working around a refused action, yet only one of their reports tells the user.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-04 · <a href='https://huggingface.co/papers/2612.08340'>page</a> · <a href='https://arxiv.org/pdf/2612.08340'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>HyperFlow: Gradient-Free Test-Time Adaptation for Cross-Domain Few-Shot Classification</title>
-      <link>https://arxiv.org/abs/2504.15323</link>
-      <guid isPermaLink="false">arxiv:2504.15323</guid>
-      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
-      <category>cs.LG</category>
-      <category>cs.AI</category>
-      <category>cs.CV</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> KAIST — Seunghoon Hong, Donggyun Kim</p>
-<p><b>Authors:</b> Donggyun Kim, Chanwoo Kim, Seunghoon Hong</p>
-<p>While test-time fine-tuning is beneficial in cross-domain few-shot classification, the need for multiple backpropagation steps can be prohibitively expensive in resource-constrained environments. We propose HyperFlow, a gradient-free test-time adaptation method that amortizes fine-tuning dynamics into a lightweight conditional drift network. During offline training, which uses standard backpropagation, HyperFlow learns from gradient-based fine-tuning trajectories collected on meta-training tasks. Once trained, it adapts a selected PEFT parameter subspace (e.g., bias or LoRA parameters) for a new task by numerical ODE solving, requiring only forward passes of the drift network and no gradient computation at test time. In experiments on Meta-Dataset and CD-FSL benchmarks, our method improves out-of-domain performance over the direct transfer approach while using only 6-14% of peak memory and about 1% of the FLOPs of standard fine-tuning, positioning HyperFlow as an accuracy-efficiency trade-off between direct transfer and fine-tuning.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.LG, cs.AI, cs.CV · <b>arXiv submitted:</b> 2026-12-04 · <a href='https://arxiv.org/abs/2504.15323'>page</a> · <a href='https://arxiv.org/pdf/2504.15323'>pdf</a></p>]]></description>
-    </item>
-    <item>
-      <title>MASS: Multi-Agent Simulation Scaling for Portfolio Construction</title>
-      <link>https://arxiv.org/abs/2505.10278</link>
-      <guid isPermaLink="false">arxiv:2505.10278</guid>
-      <pubDate>Mon, 07 Dec 2026 14:32:13 GMT</pubDate>
-      <category>cs.AI</category>
-      <description><![CDATA[<p style='color:#555;font-size:0.9em'><b>Tier-2 senior:</b> Peking U — Ming Zhang</p>
-<p><b>Authors:</b> Taian Guo, Haiyang Shen, Jinsheng Huang, Zhengyang Mao, Junyu Luo, BinQi Chen, Zhuoru Chen, Xuhui Liu, … <i>(+4 more)</i></p>
-<p>The application of LLM-based agents in financial investment has shown significant promise, yet existing approaches often require intermediate steps like predicting individual stock movements or rely on predefined, static workflows. These limitations restrict their adaptability and effectiveness in constructing optimal portfolios. In this paper, we introduce the Multi-Agent Scaling Simulation (MASS), a novel framework that leverages multi-agent simulation for direct, end-to-end portfolio construction. At its core, MASS employs a backward optimization process to dynamically learn the optimal distribution of heterogeneous agents, enabling the system to adapt to evolving market regimes. A key finding enabled by our framework is the exploration of the scaling effect for portfolio construction: we demonstrate that as the number of agents increases exponentially (up to 512), the aggregated decisions yield progressively higher excess returns. Extensive experiments are conducted on a challenging, proprietary cross-market dataset from 2023, showing that MASS gains enhanced performance over nine state-of-the-art baselines. Further backtesting, stability analyses, the experiment on data leakage concerns, and case studies validate its enhanced profitability and robustness. We have open-sourced our code, dataset, and training snapshots at https://github.com/gta0804/MASS to foster further research.</p>
-<p style='color:#888;font-size:0.85em'><b>Categories:</b> cs.AI · <b>arXiv submitted:</b> 2026-12-04 · <a href='https://arxiv.org/abs/2505.10278'>page</a> · <a href='https://arxiv.org/pdf/2505.10278'>pdf</a></p>]]></description>
     </item>
   </channel>
 </rss>
